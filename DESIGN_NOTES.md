@@ -36,3 +36,7 @@ Native dialog focus handling, Escape dismissal, keyboard gallery navigation, vis
 ## Copy self-audit
 
 Specific budgets and dates carry the pitch. No invented urgency, claims of verified sample offers, inflated travel promises or decorative jargon. The text states what is included, what is unknown and what to check. Tagore editorial score: 65/80. Biggest limitation: illustrative data, explicitly labelled throughout.
+
+## Live QA
+
+Verified live at exact viewport widths 390 and 1440 using an isolated context connected to the managed Chrome browser. Fixed intrinsic image heights overriding the intended mobile aspect ratio and increased mobile hero image space. Filters, budget-only selection, sort order, four-way comparison, gallery buttons and keyboard navigation passed. No horizontal page overflow or browser errors. Full-page captures and a rerunnable browser QA script are in ../site-qa/.
