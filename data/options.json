@@ -2,8 +2,8 @@
  "meta": {
   "title": "Budget Escape: Feb 13 to 20, 2027",
   "sample": false,
-  "researchedAt": "2026-12-06T06:42:22Z",
-  "researchWindow": "Dec 6, 2026, about 00:25 to 01:42 EST (round 2 added all-inclusive packages)",
+  "researchedAt": "2026-12-06T07:13:17Z",
+  "researchWindow": "Dec 6, 2026, about 00:25 to 02:13 EST (round 2 added all-inclusive packages)",
   "budgets": {
    "stayCAD": 1500,
    "flightsCAD": 600,
@@ -11,7 +11,7 @@
   },
   "fx": {
    "usdToCad": 1.4229,
-   "source": "https://open.er-api.com/v6/latest/USD (cruises); xe.com 1.4235 (hotels, BUF parking)"
+   "source": "https://open.er-api.com/v6/latest/USD (cruises); xe.com 1.4235 (hotels, BUF parking); round 2: 1.422929 (https://open.er-api.com/v6/latest/USD (rates updated Sun 06 Dec 2026 00:02 UTC); xe.com and Google Finance pages did not render through web_fetch), 1.4235 (https://www.xe.com/currencyconverter/convert/?Amount=1&From=USD&To=CAD)"
   },
   "window": {
    "start": "2027-02-13",
@@ -19,28 +19,29 @@
   },
   "previousGuideUrl": "https://arnauvgilotra.github.io/mexico-feb-2027/",
   "travellers": "2 adults per room, prices are totals for the couple",
-  "inclusionsRule": "Group wants all-inclusive: food, drinks and lodging in the price. Cruises are shown with food included and drinks extra. Room-only hotels are hidden by default."
+  "inclusionsRule": "Group wants all-inclusive: food, drinks and lodging in the price. Cruises are shown with food included and drinks extra. Room-only hotels are hidden by default.",
+  "summary": "No 4-night all-inclusive or cruise hits both the CA$1,500 stay and CA$600 flight caps today. Five options land under the CA$2,100 combined number: four cruises (food included, drinks extra) and one all-inclusive booked with your own flights."
  },
  "picks": {
   "topPick": {
    "id": "rc-brilliance-fort-lauderdale-2027-02-15",
-   "rationale": "Cheapest trip that feeds you: Brilliance of the Seas 4-night Costa Maya (Royal Caribbean), 4 nights, CA$1,598 for two including CA$651 of flights from YYZ, CA$502 under the CA$2,100 combined target. Meals in the main dining room and buffet are included; soda, alcohol and specialty dining are extra. Add a pre-cruise hotel night (not priced) and bag fees on Basic fares."
+   "rationale": "Cheapest trip on the board that feeds you: CA$1,598 for two (CA$947 interior cabin with taxes, port fees and gratuities, plus CA$651 flights YYZ to Fort Lauderdale), CA$502 under the combined target. Flights are CA$51 over the CA$600 cap. Meals are included; soda, alcohol and specialty dining are extra (Royal Caribbean drinks package price not verified, Carnival Cheers is about CA$820 for two for 4 nights). Add a Fort Lauderdale hotel night on Feb 14 (not priced). If the group wants a true all-inclusive with drinks, the cheapest is El Cozumeleno at CA$1,966 with a long layover, or Krystal Vallarta at CA$2,123 as a package."
   },
   "bestPackage": {
-   "id": "playabachata-puerto-plata-transat-feb15-4n",
-   "rationale": "Cheapest 4-night (or longer) all-inclusive package with flights found today: Playabachata Resort (Transat package via redtag), 4 nights, CA$2,478 for two, CA$378 over the CA$2,100 combined target. Next: Viva Tangerine by Wyndham (Transat package via redtag) at CA$2,698. Watch: Still CA$378 over the CA$2,100 package target."
+   "id": "krystal-vallarta-ai-expedia-feb15",
+   "rationale": "Expedia.ca flight + hotel, Feb 15 to 19, CA$2,123 for two with taxes: CA$23 over the CA$2,100 target, and CA$579 cheaper than the same hotel through WestJet Vacations on redtag. Trade-offs: Expedia 6.8/10, Google 3.9, transfers not included, and the base fare is probably a 1-stop US connection (flight and bag allowance not verified for this listing). Runners up: Costa Club Punta Arena CA$2,222 and Dos Playas Cancun CA$2,223 (verified to the flight step, American 1 stop via Dallas, Visitax extra). Cheapest tour-operator package stays Playabachata at CA$2,478."
   },
   "bestCruise": {
    "id": "rc-brilliance-fort-lauderdale-2027-02-15",
-   "rationale": "Brilliance of the Seas 4-night Costa Maya (Royal Caribbean), 4 nights, CA$1,598 for two: CA$947 cabin with taxes, port fees and gratuities plus CA$651 flights (YYZ to FLL), CA$502 under the CA$2,100 combined target. Food is included, drinks are not. Fly in the day before (hotel night not priced)."
+   "rationale": "Brilliance of the Seas, 4 nights Fort Lauderdale to Costa Maya, Feb 15 to 19: CA$1,598 for two all in, CA$502 under the combined target. Carnival Conquest from Miami has a cheaper cabin (CA$783) but Miami flights are CA$961, so it ends at CA$1,744. Food included, drinks extra. Fly in the day before (hotel night not priced), budget for bags on Basic fares."
   },
   "bestSeparate": {
-   "id": "occidental-costa-cancun-ai-feb14",
-   "rationale": "Occidental Costa Cancun, All Inclusive: CA$1,426 for the all-inclusive stay plus CA$1,071 flights = CA$2,497 for two, CA$397 over the CA$2,100 combined target. Booked separately, so no transfers and you carry the fare rules yourself."
+   "id": "el-cozumeleno-cozumel-booking-separate-flights",
+   "rationale": "All-inclusive room on Booking.com, CA$1,007 for 4 nights (Feb 14 to 18), plus CA$959 United flights to Cancun = CA$1,966 for two, CA$134 under the combined target. The catch: the cheap outbound has a 15-hour overnight layover in Washington (nonstop Flair is CA$1,775 for two), and Cozumel needs a bus plus ferry from Cancun airport each way (not priced). Playabachata Puerto Plata is the same idea at CA$2,196 with 19-hour layovers. Neither hits the CA$600 flight cap."
   },
   "bestRoomOnly": {
    "id": "rosen-inn-lake-buena-vista-feb16",
-   "rationale": "Only if the group drops the all-inclusive rule: Rosen Inn Lake Buena Vista is the cheapest room-only trip at CA$1,173 for two (CA$927 under the CA$2,100 combined target), with every meal and drink on top of that."
+   "rationale": "Only if the group drops the all-inclusive rule: Rosen Inn Lake Buena Vista is the cheapest room-only trip at CA$1,173 for two (CA$927 under the combined target), with every meal and drink on top of that. Harbourside Resort near Tampa at CA$1,440 is the only trip that clears both caps, and it is room only."
   }
  },
  "options": [
@@ -1306,6 +1307,12 @@
       "amountCAD": 193.52,
       "mandatory": true,
       "includedInPriceCAD": false
+     },
+     {
+      "label": "CHEERS! drinks package for two, 4 nights (optional, pre-cruise price, 20% gratuity included)",
+      "amountCAD": 819.8,
+      "mandatory": false,
+      "includedInPriceCAD": false
      }
     ],
     "priceCADAllIn": 782.61,
@@ -1433,7 +1440,16 @@
     "underBoth": false,
     "flightsNotPriced": false
    },
-   "includes": "cruise"
+   "includes": "cruise",
+   "drinksPackage": {
+    "label": "CHEERS!",
+    "cadFor2": 819.8,
+    "pricePerPersonPerDayUSD": 59.99,
+    "gratuityPct": 20,
+    "url": "https://www.carnival.com/drink-packages/cheers-package/cheers-SUM",
+    "checkedAt": "2026-12-06T01:54:40-05:00",
+    "note": "Live page shows 'Starting at $59.99 / Person per Day' (pre-cruise, dynamic by sailing) and 'a 20% service charge will be added to all drink package purchases'. CAD figures = (59.99 x 1.20) x 2 adults x nights x 1.4235. Up to 15 alcoholic drinks per day, drinks up to USD 20 menu price; all adults in the cabin must buy it."
+   }
   },
   {
    "id": "carnival-glory-port-canaveral-2027-02-15",
@@ -1463,6 +1479,12 @@
       "label": "Gratuities USD 17.00/person/day x 2 x 4 = USD 136.00",
       "amountCAD": 193.52,
       "mandatory": true,
+      "includedInPriceCAD": false
+     },
+     {
+      "label": "CHEERS! drinks package for two, 4 nights (optional, pre-cruise price, 20% gratuity included)",
+      "amountCAD": 819.8,
+      "mandatory": false,
       "includedInPriceCAD": false
      }
     ],
@@ -1579,7 +1601,139 @@
     "underBoth": false,
     "flightsNotPriced": false
    },
-   "includes": "cruise"
+   "includes": "cruise",
+   "drinksPackage": {
+    "label": "CHEERS!",
+    "cadFor2": 819.8,
+    "pricePerPersonPerDayUSD": 59.99,
+    "gratuityPct": 20,
+    "url": "https://www.carnival.com/drink-packages/cheers-package/cheers-SUM",
+    "checkedAt": "2026-12-06T01:54:40-05:00",
+    "note": "Live page shows 'Starting at $59.99 / Person per Day' (pre-cruise, dynamic by sailing) and 'a 20% service charge will be added to all drink package purchases'. CAD figures = (59.99 x 1.20) x 2 adults x nights x 1.4235. Up to 15 alcoholic drinks per day, drinks up to USD 20 menu price; all adults in the cabin must buy it."
+   }
+  },
+  {
+   "type": "hotel",
+   "includes": "all-inclusive",
+   "seller": "Booking.com",
+   "flightsIncluded": false,
+   "transfersIncluded": false,
+   "startDate": "2027-02-14",
+   "endDate": "2027-02-18",
+   "nights": 4,
+   "region": "Mexico",
+   "id": "el-cozumeleno-cozumel-booking-separate-flights",
+   "name": "El Cozumeleno Beach Resort (Booking.com room rate + separate flights to Cancun)",
+   "operator": "El Cozumeleno",
+   "destination": "Cozumel (Riviera Maya search result)",
+   "country": "Mexico",
+   "gatewayAirport": "CUN",
+   "adultsOnly": false,
+   "stay": {
+    "priceCAD": 1007,
+    "priceOriginal": 1007,
+    "currency": "CAD",
+    "fxRate": null,
+    "roomType": "Standard room, All-inclusive (room name not shown in list view)",
+    "includes": [
+     "all-inclusive (food and drinks)",
+     "CA$832 rate + CA$175 taxes and fees as shown on Booking.com"
+    ],
+    "hiddenCosts": [],
+    "priceCADAllIn": 1007,
+    "source": "booking.com",
+    "url": "https://www.booking.com/hotel/mx/el-cozumeleno-beach-resort-all-inclusive.html?checkin=2027-02-14&checkout=2027-02-18&group_adults=2&no_rooms=1&group_children=0&selected_currency=CAD",
+    "checkedAt": "2026-12-06T01:44:04-05:00",
+    "mealPlan": "All-inclusive"
+   },
+   "flights": {
+    "priceCADFor2": 959,
+    "from": "YYZ",
+    "to": "CUN",
+    "outDate": "2027-02-14",
+    "backDate": "2027-02-18",
+    "airlines": "United (Republic/United Express, 1 stop IAD) out, dep 7:44 PM arr 4:55 PM next day / United (1 stop) back, dep 4:42 PM arr 11:59 PM",
+    "nonstop": false,
+    "fareNote": "Cheapest = CA$531 out + CA$428 back (Google Flights, taxes included for 2). Out leg has a 15h32m overnight layover in IAD. Nonstop alternative: Flair out CA$1,089 (7:45 AM to 12:10 PM) + Flair back CA$686 (2:45 PM to 6:55 PM) = CA$1,775 for 2; Flair base fare includes only a personal item, carry-on and checked bags extra. Bag allowance not verified on United Basic Economy.",
+    "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20from%20YYZ%20to%20CUN%20on%202027-02-14%202%20adults&hl=en&curr=CAD&gl=ca and https://www.google.com/travel/flights?q=One%20way%20flights%20from%20CUN%20to%20YYZ%20on%202027-02-18%202%20adults&hl=en&curr=CAD&gl=ca",
+    "checkedAt": "2026-12-06T01:38:05-05:00",
+    "driveNote": null
+   },
+   "flightDetails": {
+    "airline": "United out / United back (cheapest, connecting)",
+    "out": "Feb 14 7:44 PM YYZ, arr CUN 4:55 PM Feb 15 (1 stop IAD, 15h layover)",
+    "back": "Feb 18 4:42 PM CUN, arr YYZ 11:59 PM (1 stop)",
+    "bags": "bag allowance not verified"
+   },
+   "touristTax": "Quintana Roo Visitax about USD 20 per person, not included (amount not verified live). Cozumel is an island: CUN airport to Playa del Carmen bus (ADO) plus Ultramar ferry, about 2.5 to 3 h, cost not verified.",
+   "images": [
+    {
+     "url": "img/el-cozumeleno-cozumel-booking-separate-flights-1.jpg",
+     "caption": "Aerial of the resort, beach and pier",
+     "credit": "booking.com",
+     "verified": true
+    },
+    {
+     "url": "img/el-cozumeleno-cozumel-booking-separate-flights-2.jpg",
+     "caption": "Resort at night from the water",
+     "credit": "booking.com",
+     "verified": true
+    },
+    {
+     "url": "img/el-cozumeleno-cozumel-booking-separate-flights-3.jpg",
+     "caption": "Snorkelling off the resort",
+     "credit": "booking.com",
+     "verified": true
+    }
+   ],
+   "ratings": [
+    {
+     "source": "Booking.com",
+     "score": 7,
+     "scale": 10,
+     "count": 516,
+     "url": "https://www.booking.com/hotel/mx/el-cozumeleno-beach-resort-all-inclusive.html?checkin=2027-02-14&checkout=2027-02-18&group_adults=2&no_rooms=1&group_children=0&selected_currency=CAD"
+    },
+    {
+     "source": "Google",
+     "score": 3.9,
+     "scale": 5,
+     "count": 4664,
+     "url": "https://www.google.com/maps/place/?q=place_id:ChIJVVVVVUFYTo8R0V6CE4_AgHI"
+    }
+   ],
+   "pros": [
+    "Lowest total of the slice (about CA$1,966 for 2) and under the CA$2,100 combo target",
+    "Beachfront with pier and snorkelling right off the resort",
+    "Cozumel is quieter than the Cancun Hotel Zone"
+   ],
+   "cons": [
+    "Island logistics: bus + ferry from Cancun airport each way (time and cost not verified)",
+    "Cheapest flights have a 15h overnight layover in Washington; nonstop Flair is CA$1,775",
+    "Booking.com 7.0 and Google 3.9: dated 3.5 star property"
+   ],
+   "notes": [
+    "Flights: United out / United back (cheapest, connecting), out Feb 14 7:44 PM YYZ, arr CUN 4:55 PM Feb 15 (1 stop IAD, 15h layover), back Feb 18 4:42 PM CUN, arr YYZ 11:59 PM (1 stop), bags: bag allowance not verified",
+    "Found under the Riviera Maya search; it is on Cozumel island, not the mainland.",
+    "Visitax and ferry costs would add roughly CA$100 to 150 for 2 (not verified).",
+    "Airport transfers not included.",
+    "Tourist tax: Quintana Roo Visitax about USD 20 per person, not included (amount not verified live). Cozumel is an island: CUN airport to Playa del Carmen bus (ADO) plus Ultramar ferry, about 2.5 to 3 h, cost not verified."
+   ],
+   "bookingUrl": "https://www.booking.com/hotel/mx/el-cozumeleno-beach-resort-all-inclusive.html?checkin=2027-02-14&checkout=2027-02-18&group_adults=2&no_rooms=1&group_children=0&selected_currency=CAD",
+   "notVerified": [
+    "room type for the CA$832 rate",
+    "Visitax amount",
+    "ferry and bus cost"
+   ],
+   "totalCAD": 1966,
+   "budget": {
+    "stayOverCAD": -493,
+    "flightsOverCAD": 359,
+    "totalOverCAD": -134,
+    "underBoth": false,
+    "flightsNotPriced": false
+   },
+   "researchRound": 2
   },
   {
    "type": "hotel",
@@ -2026,6 +2180,131 @@
    "includes": "cruise"
   },
   {
+   "type": "package",
+   "country": "Mexico",
+   "region": "Mexico",
+   "gatewayAirport": "YYZ",
+   "flights": null,
+   "flightsIncluded": true,
+   "includes": "all-inclusive",
+   "transfersIncluded": false,
+   "touristTax": "No Quintana Roo Visitax (Jalisco). No separate tourist tax shown on the page.",
+   "notVerified": [
+    "Specific flight in the base price (airline, times, bags) for this listing",
+    "Room type name beyond the cheapest listed rate"
+   ],
+   "notes": [
+    "Flights: not verified for this listing (same Expedia search engine as the Cancun listing; cheapest option there was American Airlines 1 stop), bags: bag allowance not verified",
+    "Price CA$1,061 per traveller x 2 = CA$2,123 package total, taxes and fees included, listed on the Expedia search page for 2 travellers, 1 room",
+    "Expedia warns prices are not final until purchase completes",
+    "Airport transfers not included.",
+    "Tourist tax: No Quintana Roo Visitax (Jalisco). No separate tourist tax shown on the page."
+   ],
+   "images": [
+    {
+     "url": "img/krystal-vallarta-ai-expedia-feb15-1.jpg",
+     "caption": "Guest room with mountain view",
+     "credit": "expedia.ca",
+     "verified": true
+    },
+    {
+     "url": "img/krystal-vallarta-ai-expedia-feb15-2.jpg",
+     "caption": "Beach with palapas",
+     "credit": "expedia.ca",
+     "verified": true
+    },
+    {
+     "url": "img/krystal-vallarta-ai-expedia-feb15-3.jpg",
+     "caption": "Pool with water slide and beach",
+     "credit": "expedia.ca",
+     "verified": true
+    }
+   ],
+   "ratings": [
+    {
+     "source": "Expedia",
+     "score": 6.8,
+     "scale": 10,
+     "count": 1011,
+     "url": "https://www.expedia.ca/Puerto-Vallarta-Hotels-Krystal-Vallarta-All-Inclusive.h37260169.Hotel-Information"
+    },
+    {
+     "source": "Google",
+     "score": 3.9,
+     "scale": 5,
+     "count": 11243,
+     "url": "https://www.google.com/maps/place/?q=place_id:ChIJx3pjS0NFIYQRFPmaxY83PDo"
+    }
+   ],
+   "pros": [
+    "Cheapest 4-night all-inclusive package found anywhere today: CA$2,123 for two, only CA$23 over the CA$2,100 target",
+    "Beachfront in the Puerto Vallarta hotel zone, close to the Malecon and airport",
+    "Same hotel costs CA$2,702 via WestJet Vacations on redtag.ca, so Expedia is CA$579 cheaper"
+   ],
+   "cons": [
+    "Expedia guest score only 6.8/10 and Google 3.9/5, older property with mixed reviews",
+    "Airport transfers not included (taxi about 15 min)",
+    "Flight in the base price is likely a 1 stop US connection; nonstop costs more"
+   ],
+   "id": "krystal-vallarta-ai-expedia-feb15",
+   "name": "Krystal Vallarta All Inclusive (Expedia flight + hotel)",
+   "operator": "Expedia.ca package",
+   "seller": "expedia.ca",
+   "destination": "Puerto Vallarta, Jalisco",
+   "startDate": "2027-02-15",
+   "endDate": "2027-02-19",
+   "nights": 4,
+   "stay": {
+    "priceCAD": 2123,
+    "priceOriginal": 2123,
+    "currency": "CAD",
+    "fxRate": null,
+    "roomType": "Standard room (cheapest listed), all inclusive",
+    "includes": [
+     "roundtrip flight YYZ to destination",
+     "4 nights hotel",
+     "all inclusive meal plan",
+     "taxes and fees (per Expedia: package prices include roundtrip flight + stay, taxes and fees)"
+    ],
+    "hiddenCosts": [
+     {
+      "label": "Checked bag on the base airfare (not verified)",
+      "amountCAD": null,
+      "mandatory": false,
+      "includedInPriceCAD": false
+     },
+     {
+      "label": "Airport transfers not included",
+      "amountCAD": null,
+      "mandatory": false,
+      "includedInPriceCAD": false
+     }
+    ],
+    "priceCADAllIn": 2123,
+    "source": "expedia.ca",
+    "url": "https://www.expedia.ca/Hotel-Search?misId=Agjfk4mY7NqNpl0QsseImaKrnsmFARgBIIiBsHc~ARIIGgIIAiCw_goaMggBEhYKA1lZWhjZsukCKgoyMDI3LTAyLTE1EhYKA1BWUhjQrMkCKgoyMDI3LTAyLTE5&packageType=fh&searchProduct=hotel&adults=2&tripType=ROUND_TRIP&cabinClass=COACH&startDate=2027-02-15&endDate=2027-02-19&regionId=180016&destination=Puerto%20Vallarta%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico&origin=Toronto%20Pearson%20Intl.%20Airport%20%28YYZ%29%2C%20Canada&paandi=true&theme=&userIntent=&semdtl=&categorySearch=&useRewards=false&partialStay=false&sort=PRICE_LOW_TO_HIGH&mealPlan=ALL_INCLUSIVE&directFlights=false&infantsInSeats=0",
+    "checkedAt": "2026-12-06T02:01:07-05:00",
+    "mealPlan": "All Inclusive"
+   },
+   "adultsOnly": false,
+   "flightDetails": {
+    "airline": "not verified for this listing (same Expedia search engine as the Cancun listing; cheapest option there was American Airlines 1 stop)",
+    "out": null,
+    "back": null,
+    "bags": "bag allowance not verified"
+   },
+   "bookingUrl": "https://www.expedia.ca/Hotel-Search?misId=Agjfk4mY7NqNpl0QsseImaKrnsmFARgBIIiBsHc~ARIIGgIIAiCw_goaMggBEhYKA1lZWhjZsukCKgoyMDI3LTAyLTE1EhYKA1BWUhjQrMkCKgoyMDI3LTAyLTE5&packageType=fh&searchProduct=hotel&adults=2&tripType=ROUND_TRIP&cabinClass=COACH&startDate=2027-02-15&endDate=2027-02-19&regionId=180016&destination=Puerto%20Vallarta%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico&origin=Toronto%20Pearson%20Intl.%20Airport%20%28YYZ%29%2C%20Canada&paandi=true&theme=&userIntent=&semdtl=&categorySearch=&useRewards=false&partialStay=false&sort=PRICE_LOW_TO_HIGH&mealPlan=ALL_INCLUSIVE&directFlights=false&infantsInSeats=0",
+   "researchRound": 2,
+   "totalCAD": 2123,
+   "budget": {
+    "stayOverCAD": 23,
+    "flightsOverCAD": 0,
+    "totalOverCAD": 23,
+    "underBoth": false,
+    "combinedOnly": true
+   }
+  },
+  {
    "id": "carnival-sunrise-miami-2027-02-15",
    "type": "cruise",
    "name": "Carnival Sunrise 5-night Bahamas (Half Moon Cay, Celebration Key, Nassau)",
@@ -2053,6 +2332,12 @@
       "label": "Gratuities USD 17.00/person/day x 2 x 5 = USD 170.00",
       "amountCAD": 241.9,
       "mandatory": true,
+      "includedInPriceCAD": false
+     },
+     {
+      "label": "CHEERS! drinks package for two, 5 nights (optional, pre-cruise price, 20% gratuity included)",
+      "amountCAD": 1024.75,
+      "mandatory": false,
       "includedInPriceCAD": false
      }
     ],
@@ -2175,7 +2460,16 @@
     "underBoth": false,
     "flightsNotPriced": false
    },
-   "includes": "cruise"
+   "includes": "cruise",
+   "drinksPackage": {
+    "label": "CHEERS!",
+    "cadFor2": 1024.75,
+    "pricePerPersonPerDayUSD": 59.99,
+    "gratuityPct": 20,
+    "url": "https://www.carnival.com/drink-packages/cheers-package/cheers-SUM",
+    "checkedAt": "2026-12-06T01:54:40-05:00",
+    "note": "Live page shows 'Starting at $59.99 / Person per Day' (pre-cruise, dynamic by sailing) and 'a 20% service charge will be added to all drink package purchases'. CAD figures = (59.99 x 1.20) x 2 adults x nights x 1.4235. Up to 15 alcoholic drinks per day, drinks up to USD 20 menu price; all adults in the cabin must buy it."
+   }
   },
   {
    "type": "hotel",
@@ -2324,6 +2618,516 @@
     "flightsNotPriced": false
    },
    "includes": "room-only"
+  },
+  {
+   "type": "hotel",
+   "includes": "all-inclusive",
+   "seller": "Booking.com",
+   "flightsIncluded": false,
+   "transfersIncluded": false,
+   "startDate": "2027-02-14",
+   "endDate": "2027-02-18",
+   "nights": 4,
+   "region": "Caribbean",
+   "id": "playabachata-puerto-plata-booking-separate-flights",
+   "name": "Playabachata (Booking.com room rate + separate flights)",
+   "operator": "Playabachata",
+   "destination": "Bahia de Maimon, Puerto Plata",
+   "country": "Dominican Republic",
+   "gatewayAirport": "POP",
+   "adultsOnly": false,
+   "stay": {
+    "priceCAD": 845,
+    "priceOriginal": 845,
+    "currency": "CAD",
+    "fxRate": null,
+    "roomType": "Doble Near Beach, 2 full beds, All-inclusive",
+    "includes": [
+     "all-inclusive (food and drinks)",
+     "taxes and fees (Booking.com shows 'Includes taxes and fees')"
+    ],
+    "hiddenCosts": [],
+    "priceCADAllIn": 845,
+    "source": "booking.com",
+    "url": "https://www.booking.com/hotel/do/merengue-village.html?checkin=2027-02-14&checkout=2027-02-18&group_adults=2&no_rooms=1&group_children=0&selected_currency=CAD",
+    "checkedAt": "2026-12-06T01:43:41-05:00",
+    "mealPlan": "All-inclusive"
+   },
+   "flights": {
+    "priceCADFor2": 1351,
+    "from": "YYZ",
+    "to": "POP",
+    "outDate": "2027-02-14",
+    "backDate": "2027-02-18",
+    "airlines": "American (Envoy/Piedmont, 2 stops PHL+MIA) out, dep 6:15 PM arr 3:09 PM next day / American (PSA, 1 stop CLT) back, dep 5:00 PM arr 11:11 AM next day",
+    "nonstop": false,
+    "fareNote": "Cheapest = sum of cheapest one-way legs (CA$640 out + CA$711 back, Google Flights, taxes included for 2). Connecting via the US (ESTA not needed for Canadians, but long layovers: 19h54m out, 19h11m back). Nonstop alternative: WestJet out CA$1,134 (11:15 AM to 4:30 PM) + WestJet back CA$1,198 (5:30 PM to 9:00 PM) = CA$2,332 for 2. Bag allowance not verified; cheapest US-carrier fares are usually Basic Economy (carry-on ok, checked bag extra).",
+    "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20from%20YYZ%20to%20POP%20on%202027-02-14%202%20adults&hl=en&curr=CAD&gl=ca and https://www.google.com/travel/flights?q=One%20way%20flights%20from%20POP%20to%20YYZ%20on%202027-02-18%202%20adults&hl=en&curr=CAD&gl=ca",
+    "checkedAt": "2026-12-06T01:38:45-05:00",
+    "driveNote": null
+   },
+   "flightDetails": {
+    "airline": "American out / American back (cheapest); WestJet nonstop alternative",
+    "out": "Feb 14 6:15 PM YYZ, arr POP 3:09 PM Feb 15 (2 stops)",
+    "back": "Feb 18 5:00 PM POP, arr YYZ 11:11 AM Feb 19 (1 stop)",
+    "bags": "bag allowance not verified"
+   },
+   "touristTax": "Dominican Republic tourist card is included in airfare for Canadians (brief); no departure tax shown on the Booking page.",
+   "images": [
+    {
+     "url": "img/playabachata-puerto-plata-booking-separate-flights-1.jpg",
+     "caption": "Aerial view of beach, pools and bungalows",
+     "credit": "booking.com",
+     "verified": true
+    },
+    {
+     "url": "img/playabachata-puerto-plata-booking-separate-flights-2.jpg",
+     "caption": "Aerial of the resort and Maimon bay",
+     "credit": "booking.com",
+     "verified": true
+    },
+    {
+     "url": "img/playabachata-puerto-plata-booking-separate-flights-3.jpg",
+     "caption": "Main pool from above",
+     "credit": "booking.com",
+     "verified": true
+    }
+   ],
+   "ratings": [
+    {
+     "source": "Booking.com",
+     "score": 7.1,
+     "scale": 10,
+     "count": 1740,
+     "url": "https://www.booking.com/hotel/do/merengue-village.html?checkin=2027-02-14&checkout=2027-02-18&group_adults=2&no_rooms=1&group_children=0&selected_currency=CAD"
+    },
+    {
+     "source": "Google",
+     "score": 3.9,
+     "scale": 5,
+     "count": 9450,
+     "url": "https://www.google.com/maps/place/?q=place_id:ChIJK_KuZIHysY4RD6mOcooZ8ws"
+    }
+   ],
+   "pros": [
+    "Cheapest genuine all-inclusive room found in any destination (CA$845 for 4 nights, taxes in)",
+    "Beachfront on Maimon bay with two pools and large palm garden",
+    "Beats the redtag Playabachata package (CA$2,478) by about CA$280 even with connecting flights"
+   ],
+   "cons": [
+    "Cheapest flights route through the US with ~19h layovers each way; nonstop WestJet adds about CA$980",
+    "Booking.com guest score 7.1, Google 3.9: a budget 3.5 to 4 star property",
+    "No transfers included; airport taxi about 20 min, cost not verified"
+   ],
+   "notes": [
+    "Flights: American out / American back (cheapest); WestJet nonstop alternative, out Feb 14 6:15 PM YYZ, arr POP 3:09 PM Feb 15 (2 stops), back Feb 18 5:00 PM POP, arr YYZ 11:11 AM Feb 19 (1 stop), bags: bag allowance not verified",
+    "Same hotel as the redtag package at CA$2,478; this is the room-only + Google Flights route.",
+    "Flights out Feb 14 evening arrive Feb 15 afternoon, so effectively 3 nights on property.",
+    "Airport transfers not included.",
+    "Tourist tax: Dominican Republic tourist card is included in airfare for Canadians (brief); no departure tax shown on the Booking page."
+   ],
+   "bookingUrl": "https://www.booking.com/hotel/do/merengue-village.html?checkin=2027-02-14&checkout=2027-02-18&group_adults=2&no_rooms=1&group_children=0&selected_currency=CAD",
+   "notVerified": [
+    "airport transfer cost",
+    "checked bag fees on American Basic Economy"
+   ],
+   "totalCAD": 2196,
+   "budget": {
+    "stayOverCAD": -655,
+    "flightsOverCAD": 751,
+    "totalOverCAD": 96,
+    "underBoth": false,
+    "flightsNotPriced": false
+   },
+   "researchRound": 2
+  },
+  {
+   "type": "package",
+   "country": "Mexico",
+   "region": "Mexico",
+   "gatewayAirport": "YYZ",
+   "flights": null,
+   "flightsIncluded": true,
+   "includes": "all-inclusive",
+   "transfersIncluded": false,
+   "touristTax": "No Quintana Roo Visitax (Jalisco).",
+   "notVerified": [
+    "Flight in base price",
+    "Bag allowance"
+   ],
+   "notes": [
+    "Flights: not verified for this listing, bags: bag allowance not verified",
+    "CA$1,111 per traveller x 2 = CA$2,222 package total on the Expedia search page",
+    "Airport transfers not included.",
+    "Tourist tax: No Quintana Roo Visitax (Jalisco)."
+   ],
+   "images": [
+    {
+     "url": "img/costa-club-punta-arena-expedia-feb15-1.jpg",
+     "caption": "Lobby",
+     "credit": "expedia.ca",
+     "verified": true
+    },
+    {
+     "url": "img/costa-club-punta-arena-expedia-feb15-2.jpg",
+     "caption": "Main pool at dusk",
+     "credit": "expedia.ca",
+     "verified": true
+    },
+    {
+     "url": "img/costa-club-punta-arena-expedia-feb15-3.jpg",
+     "caption": "Beachside restaurant terrace",
+     "credit": "expedia.ca",
+     "verified": true
+    }
+   ],
+   "ratings": [
+    {
+     "source": "Expedia",
+     "score": 6.8,
+     "scale": 10,
+     "count": 902,
+     "url": "https://www.expedia.ca/Puerto-Vallarta-Hotels-Costa-Club-Punta-Arena-Hotel.h425287.Hotel-Information"
+    },
+    {
+     "source": "Google",
+     "score": 4,
+     "scale": 5,
+     "count": 7085,
+     "url": "https://www.google.com/maps/place/?q=place_id:ChIJKa2gP2ZFIYQRezn4zA2O82w"
+    }
+   ],
+   "pros": [
+    "CA$2,222 for 2, close to the combined CA$2,100 target",
+    "Beachfront, hotel zone location near Marina Vallarta",
+    "Google 4.0 from over 7,000 reviews"
+   ],
+   "cons": [
+    "Expedia score 6.8/10, basic 3 star all inclusive",
+    "Transfers not included",
+    "Flight details and bags not verified"
+   ],
+   "id": "costa-club-punta-arena-expedia-feb15",
+   "name": "Costa Club Punta Arena Hotel All Inclusive (Expedia flight + hotel)",
+   "operator": "Expedia.ca package",
+   "seller": "expedia.ca",
+   "destination": "Puerto Vallarta, Jalisco",
+   "startDate": "2027-02-15",
+   "endDate": "2027-02-19",
+   "nights": 4,
+   "stay": {
+    "priceCAD": 2222,
+    "priceOriginal": 2222,
+    "currency": "CAD",
+    "fxRate": null,
+    "roomType": "Standard room (cheapest listed), all inclusive",
+    "includes": [
+     "roundtrip flight YYZ to destination",
+     "4 nights hotel",
+     "all inclusive meal plan",
+     "taxes and fees (per Expedia: package prices include roundtrip flight + stay, taxes and fees)"
+    ],
+    "hiddenCosts": [
+     {
+      "label": "Checked bag on the base airfare (not verified)",
+      "amountCAD": null,
+      "mandatory": false,
+      "includedInPriceCAD": false
+     },
+     {
+      "label": "Airport transfers not included",
+      "amountCAD": null,
+      "mandatory": false,
+      "includedInPriceCAD": false
+     }
+    ],
+    "priceCADAllIn": 2222,
+    "source": "expedia.ca",
+    "url": "https://www.expedia.ca/Hotel-Search?misId=Agjfk4mY7NqNpl0QsseImaKrnsmFARgBIIiBsHc~ARIIGgIIAiCw_goaMggBEhYKA1lZWhjZsukCKgoyMDI3LTAyLTE1EhYKA1BWUhjQrMkCKgoyMDI3LTAyLTE5&packageType=fh&searchProduct=hotel&adults=2&tripType=ROUND_TRIP&cabinClass=COACH&startDate=2027-02-15&endDate=2027-02-19&regionId=180016&destination=Puerto%20Vallarta%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico&origin=Toronto%20Pearson%20Intl.%20Airport%20%28YYZ%29%2C%20Canada&paandi=true&theme=&userIntent=&semdtl=&categorySearch=&useRewards=false&partialStay=false&sort=PRICE_LOW_TO_HIGH&mealPlan=ALL_INCLUSIVE&directFlights=false&infantsInSeats=0",
+    "checkedAt": "2026-12-06T02:01:07-05:00",
+    "mealPlan": "All Inclusive"
+   },
+   "adultsOnly": false,
+   "flightDetails": {
+    "airline": "not verified for this listing",
+    "out": null,
+    "back": null,
+    "bags": "bag allowance not verified"
+   },
+   "bookingUrl": "https://www.expedia.ca/Hotel-Search?misId=Agjfk4mY7NqNpl0QsseImaKrnsmFARgBIIiBsHc~ARIIGgIIAiCw_goaMggBEhYKA1lZWhjZsukCKgoyMDI3LTAyLTE1EhYKA1BWUhjQrMkCKgoyMDI3LTAyLTE5&packageType=fh&searchProduct=hotel&adults=2&tripType=ROUND_TRIP&cabinClass=COACH&startDate=2027-02-15&endDate=2027-02-19&regionId=180016&destination=Puerto%20Vallarta%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico&origin=Toronto%20Pearson%20Intl.%20Airport%20%28YYZ%29%2C%20Canada&paandi=true&theme=&userIntent=&semdtl=&categorySearch=&useRewards=false&partialStay=false&sort=PRICE_LOW_TO_HIGH&mealPlan=ALL_INCLUSIVE&directFlights=false&infantsInSeats=0",
+   "researchRound": 2,
+   "totalCAD": 2222,
+   "budget": {
+    "stayOverCAD": 122,
+    "flightsOverCAD": 0,
+    "totalOverCAD": 122,
+    "underBoth": false,
+    "combinedOnly": true
+   }
+  },
+  {
+   "type": "package",
+   "country": "Mexico",
+   "region": "Mexico",
+   "gatewayAirport": "YYZ",
+   "flights": null,
+   "flightsIncluded": true,
+   "includes": "all-inclusive",
+   "transfersIncluded": false,
+   "touristTax": "Quintana Roo Visitax applies (Cancun, Riviera Maya). Not included in the package. Official amount on visitax.gob.mx could not be loaded tonight (site returned 404/blank); third-party sites checked Dec 6, 2026 report 2.5 UMA, about MXN 285 to 294 (roughly USD 15 to 18) per person for 2026. 2027 amount not verified. Pay online before departure; it is not the same as the airport fee.",
+   "notVerified": [
+    "Return flight time",
+    "Checked bag fee",
+    "Visitax amount for Feb 2027"
+   ],
+   "notes": [
+    "Flights: American Airlines (cheapest option at the base price), out Feb 15, YYZ 2:07 PM to CUN 9:13 PM, 1 stop, 41 min in Dallas DFW, 7h 6m, back Feb 19, not captured, bags: Expedia flight filter shows 'Carry-on bag included' at the base price; checked bag not verified",
+    "Expedia package base price uses the cheapest flight offered at step 3: American Airlines, 1 stop via Dallas (DFW), YYZ 2:07 PM to CUN 9:13 PM on Feb 15 (7h 6m); return leg not captured. Nonstop adds about CA$143 pp (Flair +143, Porter +146, Air Transat +244, Air Canada +322, WestJet +808 pp). Flights via the USA need US transit entry. Expedia flight filter shows 'Carry-on bag included' at the base price; checked bag allowance not verified.",
+    "Expedia page: CA$1,112 per traveller (includes 1 room), was CA$1,752. Search page shows CA$2,223 package total; hotel page top_dp 2223.37",
+    "Airport transfers not included.",
+    "Tourist tax: Quintana Roo Visitax applies (Cancun, Riviera Maya). Not included in the package. Official amount on visitax.gob.mx could not be loaded tonight (site returned 404/blank); third-party sites checked Dec 6, 2026 report 2.5 UMA, about MXN 285 to 294 (roughly USD 15 to 18) per person for 2026. 2027 amount not verified. Pay online before departure; it is not the same as the airport fee."
+   ],
+   "images": [
+    {
+     "url": "img/dos-playas-faranda-expedia-feb15-1.jpg",
+     "caption": "Oceanside spa cabana",
+     "credit": "expedia.ca",
+     "verified": true
+    },
+    {
+     "url": "img/dos-playas-faranda-expedia-feb15-2.jpg",
+     "caption": "Aerial view of resort and beach",
+     "credit": "expedia.ca",
+     "verified": true
+    },
+    {
+     "url": "img/dos-playas-faranda-expedia-feb15-3.jpg",
+     "caption": "Beach and clear water",
+     "credit": "expedia.ca",
+     "verified": true
+    }
+   ],
+   "ratings": [
+    {
+     "source": "Expedia",
+     "score": 7.6,
+     "scale": 10,
+     "count": 672,
+     "url": "https://www.expedia.ca/Cancun-Hotels-Dos-Playas-By-Faranda-All-Inclusive.h23972556.Hotel-Information"
+    },
+    {
+     "source": "Google",
+     "score": 4.1,
+     "scale": 5,
+     "count": 8684,
+     "url": "https://www.google.com/maps/place/?q=place_id:ChIJbZpEnMMoTI8RNlzYW27wANw"
+    }
+   ],
+   "pros": [
+    "Cheapest Cancun all inclusive package found: CA$2,223 for 2, 4 nights, taxes in",
+    "Beachfront on the calm side of the hotel zone (Km 6.5), 2 pools, 'Highly rated by couples' per Expedia",
+    "Verified down to the room and flight step on Expedia"
+   ],
+   "cons": [
+    "Base flight is a 1 stop via Dallas on American Airlines; nonstop adds about CA$143 pp",
+    "Visitax and transfers extra",
+    "Smaller 3.5 star property, Expedia 7.6/10"
+   ],
+   "id": "dos-playas-faranda-expedia-feb15",
+   "name": "Dos Playas by Faranda All Inclusive, Cancun (Expedia flight + hotel)",
+   "operator": "Expedia.ca package",
+   "seller": "expedia.ca",
+   "destination": "Cancun, Quintana Roo",
+   "startDate": "2027-02-15",
+   "endDate": "2027-02-19",
+   "nights": 4,
+   "stay": {
+    "priceCAD": 2223.37,
+    "priceOriginal": 2223.37,
+    "currency": "CAD",
+    "fxRate": null,
+    "roomType": "Standard Room, 1 Bedroom, all inclusive",
+    "includes": [
+     "roundtrip flight YYZ to destination",
+     "4 nights hotel",
+     "all inclusive meal plan",
+     "taxes and fees (per Expedia: package prices include roundtrip flight + stay, taxes and fees)"
+    ],
+    "hiddenCosts": [
+     {
+      "label": "Quintana Roo Visitax, per person, amount not verified (third parties report about MXN 285 to 294 pp for 2026)",
+      "amountCAD": null,
+      "mandatory": true,
+      "includedInPriceCAD": false
+     },
+     {
+      "label": "Checked bag on American Airlines base fare (not verified; carry-on shown as included)",
+      "amountCAD": null,
+      "mandatory": false,
+      "includedInPriceCAD": false
+     },
+     {
+      "label": "Airport transfers not included",
+      "amountCAD": null,
+      "mandatory": false,
+      "includedInPriceCAD": false
+     }
+    ],
+    "priceCADAllIn": 2223.37,
+    "source": "expedia.ca",
+    "url": "https://www.expedia.ca/Cancun-Hotels-Dos-Playas-By-Faranda-All-Inclusive.h23972556.Hotel-Information?startDate=2027-02-15&endDate=2027-02-19&rm1=a2&packageType=fh&mealPlan=ALL_INCLUSIVE",
+    "checkedAt": "2026-12-06T02:05:26-05:00",
+    "mealPlan": "All Inclusive"
+   },
+   "adultsOnly": false,
+   "flightDetails": {
+    "airline": "American Airlines (cheapest option at the base price)",
+    "out": "Feb 15, YYZ 2:07 PM to CUN 9:13 PM, 1 stop, 41 min in Dallas DFW, 7h 6m",
+    "back": "Feb 19, not captured",
+    "bags": "Expedia flight filter shows 'Carry-on bag included' at the base price; checked bag not verified"
+   },
+   "bookingUrl": "https://www.expedia.ca/Hotel-Search?misId=AgjMh7WwtuHXm7YBELfTr87Y3oeFtQEYASCu_q93~ARIIGgIIAiCb_goaMggBEhYKA1lZWhjZsukCKgoyMDI3LTAyLTE1EhYKA0NVThjDqrkCKgoyMDI3LTAyLTE5&packageType=fh&searchProduct=hotel&adults=2&sort=PRICE_LOW_TO_HIGH&tripType=ROUND_TRIP&cabinClass=COACH&startDate=2027-02-15&endDate=2027-02-19&regionId=179995&destination=Cancun%2C%20Quintana%20Roo%2C%20Mexico&origin=Toronto%2C%20ON%2C%20Canada%20%28YYZ-Pearson%20Intl.%29&paandi=true&useRewards=false&partialStay=false&mealPlan=ALL_INCLUSIVE",
+   "researchRound": 2,
+   "totalCAD": 2223.37,
+   "budget": {
+    "stayOverCAD": 123.37,
+    "flightsOverCAD": 0,
+    "totalOverCAD": 123.37,
+    "underBoth": false,
+    "combinedOnly": true
+   }
+  },
+  {
+   "type": "package",
+   "country": "Mexico",
+   "region": "Mexico",
+   "gatewayAirport": "YYZ",
+   "flights": null,
+   "flightsIncluded": true,
+   "includes": "all-inclusive",
+   "transfersIncluded": false,
+   "touristTax": "No Quintana Roo Visitax (Jalisco).",
+   "notVerified": [
+    "Flight in base price",
+    "Bag allowance"
+   ],
+   "notes": [
+    "Flights: not verified for this listing, bags: bag allowance not verified",
+    "CA$1,116 per traveller x 2 = CA$2,231 package total on the Expedia search page",
+    "redtag.ca WestJet Vacations price Feb 15, 4 days, all inclusive, transfers included: CA$1,391 pp = CA$2,782 for 2 (checked about 01:47 EST)",
+    "Airport transfers not included.",
+    "Tourist tax: No Quintana Roo Visitax (Jalisco)."
+   ],
+   "images": [
+    {
+     "url": "img/plaza-pelicanos-club-expedia-feb15-1.jpg",
+     "caption": "Lounge",
+     "credit": "expedia.ca",
+     "verified": true
+    },
+    {
+     "url": "img/plaza-pelicanos-club-expedia-feb15-2.jpg",
+     "caption": "Pool at night",
+     "credit": "expedia.ca",
+     "verified": true
+    },
+    {
+     "url": "img/plaza-pelicanos-club-expedia-feb15-3.jpg",
+     "caption": "Beach loungers and ocean",
+     "credit": "expedia.ca",
+     "verified": true
+    }
+   ],
+   "ratings": [
+    {
+     "source": "Expedia",
+     "score": 7,
+     "scale": 10,
+     "count": 1005,
+     "url": "https://www.expedia.ca/Puerto-Vallarta-Hotels-Plaza-Pelicanos-Club-Beach-Resort-All-Inclusive.h889508.Hotel-Information"
+    },
+    {
+     "source": "Google",
+     "score": 4.1,
+     "scale": 5,
+     "count": 6050,
+     "url": "https://www.google.com/maps/place/?q=place_id:ChIJ63gPPnBFIYQROMiPR3D8kUI"
+    },
+    {
+     "source": "redtag.ca",
+     "score": 3.9,
+     "scale": 5,
+     "count": 218,
+     "url": "https://secure-res.redtag.ca/vacations/search?dest_dep=2%2C7%2C17%2C44%2C69%2C254%2C3049105%2C277%2C2478%2C9%2C24%2C77%2C156%2C3049111&sentdest=Mexico&gateway_dep=yyz%2Cytz&remember_dep=Toronto&date=20270215&duration=4days&dura_name=4%20days&numberOfRooms=1&numberOfAdults=2&numberOfChildren=0&all_inclusive=y&date_format=Ymd&hotel_no=&alias=engine&sentalias=api&lang=en"
+    }
+   ],
+   "pros": [
+    "CA$2,231 for 2 via Expedia vs CA$2,782 for the same hotel via WestJet Vacations on redtag.ca",
+    "Beachfront hotel zone, Google 4.1",
+    "Access to sister Plaza Pelicanos Grand facilities (per hotel marketing, not verified)"
+   ],
+   "cons": [
+    "Expedia score 7.0/10",
+    "Transfers not included (redtag/WestJet version includes them)",
+    "Flight details not verified"
+   ],
+   "id": "plaza-pelicanos-club-expedia-feb15",
+   "name": "Plaza Pelicanos Club Beach Resort All Inclusive (Expedia flight + hotel)",
+   "operator": "Expedia.ca package",
+   "seller": "expedia.ca",
+   "destination": "Puerto Vallarta, Jalisco",
+   "startDate": "2027-02-15",
+   "endDate": "2027-02-19",
+   "nights": 4,
+   "stay": {
+    "priceCAD": 2231,
+    "priceOriginal": 2231,
+    "currency": "CAD",
+    "fxRate": null,
+    "roomType": "Standard room (cheapest listed), all inclusive",
+    "includes": [
+     "roundtrip flight YYZ to destination",
+     "4 nights hotel",
+     "all inclusive meal plan",
+     "taxes and fees (per Expedia: package prices include roundtrip flight + stay, taxes and fees)"
+    ],
+    "hiddenCosts": [
+     {
+      "label": "Checked bag on the base airfare (not verified)",
+      "amountCAD": null,
+      "mandatory": false,
+      "includedInPriceCAD": false
+     },
+     {
+      "label": "Airport transfers not included",
+      "amountCAD": null,
+      "mandatory": false,
+      "includedInPriceCAD": false
+     }
+    ],
+    "priceCADAllIn": 2231,
+    "source": "expedia.ca",
+    "url": "https://www.expedia.ca/Hotel-Search?misId=Agjfk4mY7NqNpl0QsseImaKrnsmFARgBIIiBsHc~ARIIGgIIAiCw_goaMggBEhYKA1lZWhjZsukCKgoyMDI3LTAyLTE1EhYKA1BWUhjQrMkCKgoyMDI3LTAyLTE5&packageType=fh&searchProduct=hotel&adults=2&tripType=ROUND_TRIP&cabinClass=COACH&startDate=2027-02-15&endDate=2027-02-19&regionId=180016&destination=Puerto%20Vallarta%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico&origin=Toronto%20Pearson%20Intl.%20Airport%20%28YYZ%29%2C%20Canada&paandi=true&theme=&userIntent=&semdtl=&categorySearch=&useRewards=false&partialStay=false&sort=PRICE_LOW_TO_HIGH&mealPlan=ALL_INCLUSIVE&directFlights=false&infantsInSeats=0",
+    "checkedAt": "2026-12-06T02:01:07-05:00",
+    "mealPlan": "All Inclusive"
+   },
+   "adultsOnly": false,
+   "flightDetails": {
+    "airline": "not verified for this listing",
+    "out": null,
+    "back": null,
+    "bags": "bag allowance not verified"
+   },
+   "bookingUrl": "https://www.expedia.ca/Hotel-Search?misId=Agjfk4mY7NqNpl0QsseImaKrnsmFARgBIIiBsHc~ARIIGgIIAiCw_goaMggBEhYKA1lZWhjZsukCKgoyMDI3LTAyLTE1EhYKA1BWUhjQrMkCKgoyMDI3LTAyLTE5&packageType=fh&searchProduct=hotel&adults=2&tripType=ROUND_TRIP&cabinClass=COACH&startDate=2027-02-15&endDate=2027-02-19&regionId=180016&destination=Puerto%20Vallarta%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico&origin=Toronto%20Pearson%20Intl.%20Airport%20%28YYZ%29%2C%20Canada&paandi=true&theme=&userIntent=&semdtl=&categorySearch=&useRewards=false&partialStay=false&sort=PRICE_LOW_TO_HIGH&mealPlan=ALL_INCLUSIVE&directFlights=false&infantsInSeats=0",
+   "researchRound": 2,
+   "totalCAD": 2231,
+   "budget": {
+    "stayOverCAD": 131,
+    "flightsOverCAD": 0,
+    "totalOverCAD": 131,
+    "underBoth": false,
+    "combinedOnly": true
+   }
   },
   {
    "id": "msc-seaside-miami-2027-02-15",
@@ -2476,6 +3280,251 @@
    "includes": "cruise"
   },
   {
+   "type": "package",
+   "country": "Mexico",
+   "region": "Mexico",
+   "gatewayAirport": "YYZ",
+   "flights": null,
+   "flightsIncluded": true,
+   "includes": "all-inclusive",
+   "transfersIncluded": false,
+   "touristTax": "No Quintana Roo Visitax (Jalisco).",
+   "notVerified": [
+    "Flight in base price",
+    "Bag allowance"
+   ],
+   "notes": [
+    "Flights: not verified for this listing, bags: bag allowance not verified",
+    "CA$1,120 per traveller x 2 = CA$2,240 package total",
+    "Airport transfers not included.",
+    "Tourist tax: No Quintana Roo Visitax (Jalisco)."
+   ],
+   "images": [
+    {
+     "url": "img/vamar-vallarta-expedia-feb15-1.jpg",
+     "caption": "Beach event setup at sunset",
+     "credit": "expedia.ca",
+     "verified": true
+    },
+    {
+     "url": "img/vamar-vallarta-expedia-feb15-2.jpg",
+     "caption": "Main pool",
+     "credit": "expedia.ca",
+     "verified": true
+    },
+    {
+     "url": "img/vamar-vallarta-expedia-feb15-3.jpg",
+     "caption": "Lobby",
+     "credit": "expedia.ca",
+     "verified": true
+    }
+   ],
+   "ratings": [
+    {
+     "source": "Expedia",
+     "score": 7.2,
+     "scale": 10,
+     "count": 1005,
+     "url": "https://www.expedia.ca/Puerto-Vallarta-Hotels-Vamar-Vallarta-All-Inclusive-Marina-And-Beach-Resort.h185902.Hotel-Information"
+    },
+    {
+     "source": "Google",
+     "score": 4,
+     "scale": 5,
+     "count": 6390,
+     "url": "https://www.google.com/maps/place/?q=place_id:ChIJQeZGv7tFIYQRyijpbMAWMTI"
+    }
+   ],
+   "pros": [
+    "CA$2,240 for 2, 4 nights, all inclusive",
+    "Marina Vallarta location, about 5 min from the airport (cheap taxi)",
+    "Large pool area, Google 4.0"
+   ],
+   "cons": [
+    "Expedia 7.2/10, dated property per reviews",
+    "Transfers not included",
+    "Flight details not verified"
+   ],
+   "id": "vamar-vallarta-expedia-feb15",
+   "name": "Vamar Vallarta All Inclusive Marina and Beach Resort (Expedia flight + hotel)",
+   "operator": "Expedia.ca package",
+   "seller": "expedia.ca",
+   "destination": "Puerto Vallarta (Marina Vallarta), Jalisco",
+   "startDate": "2027-02-15",
+   "endDate": "2027-02-19",
+   "nights": 4,
+   "stay": {
+    "priceCAD": 2240,
+    "priceOriginal": 2240,
+    "currency": "CAD",
+    "fxRate": null,
+    "roomType": "Standard room (cheapest listed), all inclusive",
+    "includes": [
+     "roundtrip flight YYZ to destination",
+     "4 nights hotel",
+     "all inclusive meal plan",
+     "taxes and fees (per Expedia: package prices include roundtrip flight + stay, taxes and fees)"
+    ],
+    "hiddenCosts": [
+     {
+      "label": "Checked bag on the base airfare (not verified)",
+      "amountCAD": null,
+      "mandatory": false,
+      "includedInPriceCAD": false
+     },
+     {
+      "label": "Airport transfers not included",
+      "amountCAD": null,
+      "mandatory": false,
+      "includedInPriceCAD": false
+     }
+    ],
+    "priceCADAllIn": 2240,
+    "source": "expedia.ca",
+    "url": "https://www.expedia.ca/Hotel-Search?misId=Agjfk4mY7NqNpl0QsseImaKrnsmFARgBIIiBsHc~ARIIGgIIAiCw_goaMggBEhYKA1lZWhjZsukCKgoyMDI3LTAyLTE1EhYKA1BWUhjQrMkCKgoyMDI3LTAyLTE5&packageType=fh&searchProduct=hotel&adults=2&tripType=ROUND_TRIP&cabinClass=COACH&startDate=2027-02-15&endDate=2027-02-19&regionId=180016&destination=Puerto%20Vallarta%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico&origin=Toronto%20Pearson%20Intl.%20Airport%20%28YYZ%29%2C%20Canada&paandi=true&theme=&userIntent=&semdtl=&categorySearch=&useRewards=false&partialStay=false&sort=PRICE_LOW_TO_HIGH&mealPlan=ALL_INCLUSIVE&directFlights=false&infantsInSeats=0",
+    "checkedAt": "2026-12-06T02:01:07-05:00",
+    "mealPlan": "All Inclusive"
+   },
+   "adultsOnly": false,
+   "flightDetails": {
+    "airline": "not verified for this listing",
+    "out": null,
+    "back": null,
+    "bags": "bag allowance not verified"
+   },
+   "bookingUrl": "https://www.expedia.ca/Hotel-Search?misId=Agjfk4mY7NqNpl0QsseImaKrnsmFARgBIIiBsHc~ARIIGgIIAiCw_goaMggBEhYKA1lZWhjZsukCKgoyMDI3LTAyLTE1EhYKA1BWUhjQrMkCKgoyMDI3LTAyLTE5&packageType=fh&searchProduct=hotel&adults=2&tripType=ROUND_TRIP&cabinClass=COACH&startDate=2027-02-15&endDate=2027-02-19&regionId=180016&destination=Puerto%20Vallarta%2C%20Puerto%20Vallarta%2C%20Jalisco%2C%20Mexico&origin=Toronto%20Pearson%20Intl.%20Airport%20%28YYZ%29%2C%20Canada&paandi=true&theme=&userIntent=&semdtl=&categorySearch=&useRewards=false&partialStay=false&sort=PRICE_LOW_TO_HIGH&mealPlan=ALL_INCLUSIVE&directFlights=false&infantsInSeats=0",
+   "researchRound": 2,
+   "totalCAD": 2240,
+   "budget": {
+    "stayOverCAD": 140,
+    "flightsOverCAD": 0,
+    "totalOverCAD": 140,
+    "underBoth": false,
+    "combinedOnly": true
+   }
+  },
+  {
+   "type": "hotel",
+   "includes": "all-inclusive",
+   "seller": "Booking.com",
+   "flightsIncluded": false,
+   "transfersIncluded": false,
+   "startDate": "2027-02-14",
+   "endDate": "2027-02-18",
+   "nights": 4,
+   "region": "Mexico",
+   "id": "cancun-bay-booking-separate-flights",
+   "name": "Cancun Bay All Inclusive Hotel (Booking.com room rate + separate flights)",
+   "operator": "Cancun Bay",
+   "destination": "Cancun Hotel Zone (Km 3.5)",
+   "country": "Mexico",
+   "gatewayAirport": "CUN",
+   "adultsOnly": false,
+   "stay": {
+    "priceCAD": 1305,
+    "priceOriginal": 1305,
+    "currency": "CAD",
+    "fxRate": null,
+    "roomType": "Standard Double Room, All-inclusive",
+    "includes": [
+     "all-inclusive (food and drinks)",
+     "CA$1,107 rate + CA$198 taxes and fees as shown on Booking.com"
+    ],
+    "hiddenCosts": [],
+    "priceCADAllIn": 1305,
+    "source": "booking.com",
+    "url": "https://www.booking.com/hotel/mx/qbay-cancun-suites.html?checkin=2027-02-14&checkout=2027-02-18&group_adults=2&no_rooms=1&group_children=0&selected_currency=CAD",
+    "checkedAt": "2026-12-06T01:43:55-05:00",
+    "mealPlan": "All-inclusive"
+   },
+   "flights": {
+    "priceCADFor2": 959,
+    "from": "YYZ",
+    "to": "CUN",
+    "outDate": "2027-02-14",
+    "backDate": "2027-02-18",
+    "airlines": "United (Republic/United Express, 1 stop IAD) out, dep 7:44 PM arr 4:55 PM next day / United (1 stop) back, dep 4:42 PM arr 11:59 PM",
+    "nonstop": false,
+    "fareNote": "Cheapest = CA$531 out + CA$428 back (Google Flights, taxes included for 2). Out leg has a 15h32m overnight layover in IAD. Nonstop alternative: Flair out CA$1,089 (7:45 AM to 12:10 PM) + Flair back CA$686 (2:45 PM to 6:55 PM) = CA$1,775 for 2; Flair base fare includes only a personal item, carry-on and checked bags extra. Bag allowance not verified on United Basic Economy.",
+    "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20from%20YYZ%20to%20CUN%20on%202027-02-14%202%20adults&hl=en&curr=CAD&gl=ca and https://www.google.com/travel/flights?q=One%20way%20flights%20from%20CUN%20to%20YYZ%20on%202027-02-18%202%20adults&hl=en&curr=CAD&gl=ca",
+    "checkedAt": "2026-12-06T01:38:05-05:00",
+    "driveNote": null
+   },
+   "flightDetails": {
+    "airline": "United out / United back (cheapest, connecting)",
+    "out": "Feb 14 7:44 PM YYZ, arr CUN 4:55 PM Feb 15 (1 stop IAD, 15h layover)",
+    "back": "Feb 18 4:42 PM CUN, arr YYZ 11:59 PM (1 stop)",
+    "bags": "bag allowance not verified"
+   },
+   "touristTax": "Quintana Roo Visitax about USD 20 per person, not included (amount not verified live).",
+   "images": [
+    {
+     "url": "img/cancun-bay-booking-separate-flights-1.jpg",
+     "caption": "Pool and palapa bar from above",
+     "credit": "booking.com",
+     "verified": true
+    },
+    {
+     "url": "img/cancun-bay-booking-separate-flights-2.jpg",
+     "caption": "Pool and La Vista restaurant",
+     "credit": "booking.com",
+     "verified": true
+    },
+    {
+     "url": "img/cancun-bay-booking-separate-flights-3.jpg",
+     "caption": "Room with sea view",
+     "credit": "booking.com",
+     "verified": true
+    }
+   ],
+   "ratings": [
+    {
+     "source": "Booking.com",
+     "score": 8,
+     "scale": 10,
+     "count": 2309,
+     "url": "https://www.booking.com/hotel/mx/qbay-cancun-suites.html?checkin=2027-02-14&checkout=2027-02-18&group_adults=2&no_rooms=1&group_children=0&selected_currency=CAD"
+    },
+    {
+     "source": "Google",
+     "score": 4.2,
+     "scale": 5,
+     "count": 4843,
+     "url": "https://www.google.com/maps/place/?q=place_id:ChIJFRiNTjApTI8RXh6kkRE1_qU"
+    }
+   ],
+   "pros": [
+    "Best guest scores of the Cancun budget set (Booking 8.0, Google 4.2)",
+    "Cheapest all-inclusive in Cancun on Booking.com for these dates",
+    "Hotel Zone location, 4.5 km from downtown, calm lagoon-side beach"
+   ],
+   "cons": [
+    "Total about CA$2,264 with the cheapest (connecting) flights; nonstop Flair pushes it past CA$3,000",
+    "Cheapest flights lose most of Feb 14 and 15 to layovers",
+    "Small 3 star property, not a mega resort"
+   ],
+   "notes": [
+    "Flights: United out / United back (cheapest, connecting), out Feb 14 7:44 PM YYZ, arr CUN 4:55 PM Feb 15 (1 stop IAD, 15h layover), back Feb 18 4:42 PM CUN, arr YYZ 11:59 PM (1 stop), bags: bag allowance not verified",
+    "Other Cancun all-inclusive rates on Booking.com for Feb 14 to 18, 2 adults, taxes in: Crown Paradise Club CA$1,556, GR Solaris CA$1,661, Seadust CA$1,708.",
+    "Airport transfers not included.",
+    "Tourist tax: Quintana Roo Visitax about USD 20 per person, not included (amount not verified live)."
+   ],
+   "bookingUrl": "https://www.booking.com/hotel/mx/qbay-cancun-suites.html?checkin=2027-02-14&checkout=2027-02-18&group_adults=2&no_rooms=1&group_children=0&selected_currency=CAD",
+   "notVerified": [
+    "Visitax amount",
+    "United Basic Economy bag fees"
+   ],
+   "totalCAD": 2264,
+   "budget": {
+    "stayOverCAD": -195,
+    "flightsOverCAD": 359,
+    "totalOverCAD": 164,
+    "underBoth": false,
+    "flightsNotPriced": false
+   },
+   "researchRound": 2
+  },
+  {
    "id": "msc-seashore-port-canaveral-2027-02-14",
    "type": "cruise",
    "name": "MSC Seashore 4-night Bahamas (Nassau + Ocean Cay)",
@@ -2617,6 +3666,645 @@
     "flightsNotPriced": false
    },
    "includes": "cruise"
+  },
+  {
+   "type": "package",
+   "country": "Mexico",
+   "region": "Mexico",
+   "gatewayAirport": "YYZ",
+   "flights": null,
+   "flightsIncluded": true,
+   "includes": "all-inclusive",
+   "transfersIncluded": false,
+   "touristTax": "Quintana Roo Visitax applies (Cancun, Riviera Maya). Not included in the package. Official amount on visitax.gob.mx could not be loaded tonight (site returned 404/blank); third-party sites checked Dec 6, 2026 report 2.5 UMA, about MXN 285 to 294 (roughly USD 15 to 18) per person for 2026. 2027 amount not verified. Pay online before departure; it is not the same as the airport fee.",
+   "notVerified": [
+    "Flight in base price",
+    "Bag allowance",
+    "Visitax amount"
+   ],
+   "notes": [
+    "Flights: same Expedia search as Dos Playas; cheapest flight there was American Airlines 1 stop via DFW, not re-verified for this hotel, bags: carry-on shown included on base fare; checked bag not verified",
+    "CA$1,154 per traveller x 2 = CA$2,308 package total",
+    "Airport transfers not included.",
+    "Tourist tax: Quintana Roo Visitax applies (Cancun, Riviera Maya). Not included in the package. Official amount on visitax.gob.mx could not be loaded tonight (site returned 404/blank); third-party sites checked Dec 6, 2026 report 2.5 UMA, about MXN 285 to 294 (roughly USD 15 to 18) per person for 2026. 2027 amount not verified. Pay online before departure; it is not the same as the airport fee."
+   ],
+   "images": [
+    {
+     "url": "img/oasis-palm-cancun-expedia-feb15-1.jpg",
+     "caption": "Beach bar",
+     "credit": "expedia.ca",
+     "verified": true
+    },
+    {
+     "url": "img/oasis-palm-cancun-expedia-feb15-2.jpg",
+     "caption": "Guest room",
+     "credit": "expedia.ca",
+     "verified": true
+    },
+    {
+     "url": "img/oasis-palm-cancun-expedia-feb15-3.jpg",
+     "caption": "Aerial of resort and beach",
+     "credit": "expedia.ca",
+     "verified": true
+    }
+   ],
+   "ratings": [
+    {
+     "source": "Expedia",
+     "score": 6.6,
+     "scale": 10,
+     "count": 1018,
+     "url": "https://www.expedia.ca/Cancun-Hotels-Oasis-Palm-All-Inclusive.h8238.Hotel-Information"
+    },
+    {
+     "source": "Google",
+     "score": 4,
+     "scale": 5,
+     "count": 14531,
+     "url": "https://www.google.com/maps/place/?q=place_id:ChIJG9FseHcsTI8R4-6AtkdgIds"
+    }
+   ],
+   "pros": [
+    "CA$2,308 for 2, large resort with water park and calm beach at Km 4.5",
+    "Google 4.0 from 14,500 reviews",
+    "Close to downtown Cancun and the airport"
+   ],
+   "cons": [
+    "Expedia 6.6/10, family oriented and loud",
+    "Visitax and transfers extra",
+    "Flight not re-verified for this listing"
+   ],
+   "id": "oasis-palm-cancun-expedia-feb15",
+   "name": "Oasis Palm All Inclusive, Cancun (Expedia flight + hotel)",
+   "operator": "Expedia.ca package",
+   "seller": "expedia.ca",
+   "destination": "Cancun, Quintana Roo",
+   "startDate": "2027-02-15",
+   "endDate": "2027-02-19",
+   "nights": 4,
+   "stay": {
+    "priceCAD": 2308,
+    "priceOriginal": 2308,
+    "currency": "CAD",
+    "fxRate": null,
+    "roomType": "Standard room (cheapest listed), all inclusive",
+    "includes": [
+     "roundtrip flight YYZ to destination",
+     "4 nights hotel",
+     "all inclusive meal plan",
+     "taxes and fees (per Expedia: package prices include roundtrip flight + stay, taxes and fees)"
+    ],
+    "hiddenCosts": [
+     {
+      "label": "Quintana Roo Visitax per person, amount not verified",
+      "amountCAD": null,
+      "mandatory": true,
+      "includedInPriceCAD": false
+     },
+     {
+      "label": "Checked bag (not verified)",
+      "amountCAD": null,
+      "mandatory": false,
+      "includedInPriceCAD": false
+     },
+     {
+      "label": "Transfers not included",
+      "amountCAD": null,
+      "mandatory": false,
+      "includedInPriceCAD": false
+     }
+    ],
+    "priceCADAllIn": 2308,
+    "source": "expedia.ca",
+    "url": "https://www.expedia.ca/Hotel-Search?misId=AgjMh7WwtuHXm7YBELfTr87Y3oeFtQEYASCu_q93~ARIIGgIIAiCb_goaMggBEhYKA1lZWhjZsukCKgoyMDI3LTAyLTE1EhYKA0NVThjDqrkCKgoyMDI3LTAyLTE5&packageType=fh&searchProduct=hotel&adults=2&sort=PRICE_LOW_TO_HIGH&tripType=ROUND_TRIP&cabinClass=COACH&startDate=2027-02-15&endDate=2027-02-19&regionId=179995&destination=Cancun%2C%20Quintana%20Roo%2C%20Mexico&origin=Toronto%2C%20ON%2C%20Canada%20%28YYZ-Pearson%20Intl.%29&paandi=true&useRewards=false&partialStay=false&mealPlan=ALL_INCLUSIVE",
+    "checkedAt": "2026-12-06T01:55:35-05:00",
+    "mealPlan": "All Inclusive"
+   },
+   "adultsOnly": false,
+   "flightDetails": {
+    "airline": "same Expedia search as Dos Playas; cheapest flight there was American Airlines 1 stop via DFW, not re-verified for this hotel",
+    "out": null,
+    "back": null,
+    "bags": "carry-on shown included on base fare; checked bag not verified"
+   },
+   "bookingUrl": "https://www.expedia.ca/Hotel-Search?misId=AgjMh7WwtuHXm7YBELfTr87Y3oeFtQEYASCu_q93~ARIIGgIIAiCb_goaMggBEhYKA1lZWhjZsukCKgoyMDI3LTAyLTE1EhYKA0NVThjDqrkCKgoyMDI3LTAyLTE5&packageType=fh&searchProduct=hotel&adults=2&sort=PRICE_LOW_TO_HIGH&tripType=ROUND_TRIP&cabinClass=COACH&startDate=2027-02-15&endDate=2027-02-19&regionId=179995&destination=Cancun%2C%20Quintana%20Roo%2C%20Mexico&origin=Toronto%2C%20ON%2C%20Canada%20%28YYZ-Pearson%20Intl.%29&paandi=true&useRewards=false&partialStay=false&mealPlan=ALL_INCLUSIVE",
+   "researchRound": 2,
+   "totalCAD": 2308,
+   "budget": {
+    "stayOverCAD": 208,
+    "flightsOverCAD": 0,
+    "totalOverCAD": 208,
+    "underBoth": false,
+    "combinedOnly": true
+   }
+  },
+  {
+   "type": "package",
+   "country": "Mexico",
+   "region": "Mexico",
+   "gatewayAirport": "YYZ",
+   "flights": null,
+   "flightsIncluded": true,
+   "includes": "all-inclusive",
+   "transfersIncluded": false,
+   "touristTax": "Quintana Roo Visitax applies (Cancun, Riviera Maya). Not included in the package. Official amount on visitax.gob.mx could not be loaded tonight (site returned 404/blank); third-party sites checked Dec 6, 2026 report 2.5 UMA, about MXN 285 to 294 (roughly USD 15 to 18) per person for 2026. 2027 amount not verified. Pay online before departure; it is not the same as the airport fee.",
+   "notVerified": [
+    "Flight in base price",
+    "Bag allowance",
+    "Visitax amount"
+   ],
+   "notes": [
+    "Flights: same Expedia search as Dos Playas (cheapest flight American Airlines 1 stop via DFW), not re-verified for this hotel, bags: carry-on shown included on base fare; checked bag not verified",
+    "CA$1,175 per traveller x 2 = CA$2,351 package total",
+    "Airport transfers not included.",
+    "Tourist tax: Quintana Roo Visitax applies (Cancun, Riviera Maya). Not included in the package. Official amount on visitax.gob.mx could not be loaded tonight (site returned 404/blank); third-party sites checked Dec 6, 2026 report 2.5 UMA, about MXN 285 to 294 (roughly USD 15 to 18) per person for 2026. 2027 amount not verified. Pay online before departure; it is not the same as the airport fee."
+   ],
+   "images": [
+    {
+     "url": "img/occidental-costa-cancun-expedia-feb15-1.jpg",
+     "caption": "Resort exterior and beach from the water",
+     "credit": "expedia.ca",
+     "verified": true
+    },
+    {
+     "url": "img/occidental-costa-cancun-expedia-feb15-2.jpg",
+     "caption": "Main pool",
+     "credit": "expedia.ca",
+     "verified": true
+    },
+    {
+     "url": "img/occidental-costa-cancun-expedia-feb15-3.jpg",
+     "caption": "Balcony hammock with ocean view",
+     "credit": "expedia.ca",
+     "verified": true
+    }
+   ],
+   "ratings": [
+    {
+     "source": "Expedia",
+     "score": 8.2,
+     "scale": 10,
+     "count": 3066,
+     "url": "https://www.expedia.ca/Cancun-Hotels-Occidental-Costa-Cancun-All-Inclusive.h197382.Hotel-Information"
+    },
+    {
+     "source": "Google",
+     "score": 4.4,
+     "scale": 5,
+     "count": 11372,
+     "url": "https://www.google.com/maps/place/?q=place_id:ChIJZV2wvCUpTI8RDT6OKRiPEOw"
+    }
+   ],
+   "pros": [
+    "Best rated Cancun option under CA$2,500: Expedia 8.2 (3,066 reviews), Google 4.4 (11,372)",
+    "CA$2,351 for 2 via Expedia vs CA$3,298 pp-based Transat price via redtag.ca (CA$1,649 pp Feb 14)",
+    "Calm beach at Km 4.5, Barcelo managed"
+   ],
+   "cons": [
+    "Over the CA$2,100 target by CA$251 before Visitax",
+    "Transfers extra",
+    "Flight not re-verified for this listing"
+   ],
+   "id": "occidental-costa-cancun-expedia-feb15",
+   "name": "Occidental Costa Cancun All Inclusive (Expedia flight + hotel)",
+   "operator": "Expedia.ca package",
+   "seller": "expedia.ca",
+   "destination": "Cancun, Quintana Roo",
+   "startDate": "2027-02-15",
+   "endDate": "2027-02-19",
+   "nights": 4,
+   "stay": {
+    "priceCAD": 2351,
+    "priceOriginal": 2351,
+    "currency": "CAD",
+    "fxRate": null,
+    "roomType": "Standard room (cheapest listed), all inclusive",
+    "includes": [
+     "roundtrip flight YYZ to destination",
+     "4 nights hotel",
+     "all inclusive meal plan",
+     "taxes and fees (per Expedia: package prices include roundtrip flight + stay, taxes and fees)"
+    ],
+    "hiddenCosts": [
+     {
+      "label": "Quintana Roo Visitax per person, amount not verified",
+      "amountCAD": null,
+      "mandatory": true,
+      "includedInPriceCAD": false
+     },
+     {
+      "label": "Checked bag (not verified)",
+      "amountCAD": null,
+      "mandatory": false,
+      "includedInPriceCAD": false
+     },
+     {
+      "label": "Transfers not included",
+      "amountCAD": null,
+      "mandatory": false,
+      "includedInPriceCAD": false
+     }
+    ],
+    "priceCADAllIn": 2351,
+    "source": "expedia.ca",
+    "url": "https://www.expedia.ca/Hotel-Search?misId=AgjMh7WwtuHXm7YBELfTr87Y3oeFtQEYASCu_q93~ARIIGgIIAiCb_goaMggBEhYKA1lZWhjZsukCKgoyMDI3LTAyLTE1EhYKA0NVThjDqrkCKgoyMDI3LTAyLTE5&packageType=fh&searchProduct=hotel&adults=2&sort=PRICE_LOW_TO_HIGH&tripType=ROUND_TRIP&cabinClass=COACH&startDate=2027-02-15&endDate=2027-02-19&regionId=179995&destination=Cancun%2C%20Quintana%20Roo%2C%20Mexico&origin=Toronto%2C%20ON%2C%20Canada%20%28YYZ-Pearson%20Intl.%29&paandi=true&useRewards=false&partialStay=false&mealPlan=ALL_INCLUSIVE",
+    "checkedAt": "2026-12-06T01:55:35-05:00",
+    "mealPlan": "All Inclusive"
+   },
+   "adultsOnly": false,
+   "flightDetails": {
+    "airline": "same Expedia search as Dos Playas (cheapest flight American Airlines 1 stop via DFW), not re-verified for this hotel",
+    "out": null,
+    "back": null,
+    "bags": "carry-on shown included on base fare; checked bag not verified"
+   },
+   "bookingUrl": "https://www.expedia.ca/Hotel-Search?misId=AgjMh7WwtuHXm7YBELfTr87Y3oeFtQEYASCu_q93~ARIIGgIIAiCb_goaMggBEhYKA1lZWhjZsukCKgoyMDI3LTAyLTE1EhYKA0NVThjDqrkCKgoyMDI3LTAyLTE5&packageType=fh&searchProduct=hotel&adults=2&sort=PRICE_LOW_TO_HIGH&tripType=ROUND_TRIP&cabinClass=COACH&startDate=2027-02-15&endDate=2027-02-19&regionId=179995&destination=Cancun%2C%20Quintana%20Roo%2C%20Mexico&origin=Toronto%2C%20ON%2C%20Canada%20%28YYZ-Pearson%20Intl.%29&paandi=true&useRewards=false&partialStay=false&mealPlan=ALL_INCLUSIVE",
+   "researchRound": 2,
+   "totalCAD": 2351,
+   "budget": {
+    "stayOverCAD": 251,
+    "flightsOverCAD": 0,
+    "totalOverCAD": 251,
+    "underBoth": false,
+    "combinedOnly": true
+   }
+  },
+  {
+   "type": "package",
+   "country": "Mexico",
+   "region": "Mexico",
+   "gatewayAirport": "YYZ",
+   "flights": null,
+   "flightsIncluded": true,
+   "includes": "all-inclusive",
+   "transfersIncluded": false,
+   "touristTax": "Quintana Roo Visitax applies (Cancun, Riviera Maya). Not included in the package. Official amount on visitax.gob.mx could not be loaded tonight (site returned 404/blank); third-party sites checked Dec 6, 2026 report 2.5 UMA, about MXN 285 to 294 (roughly USD 15 to 18) per person for 2026. 2027 amount not verified. Pay online before departure; it is not the same as the airport fee.",
+   "notVerified": [
+    "Flight in base price",
+    "Bag allowance",
+    "Visitax amount"
+   ],
+   "notes": [
+    "Flights: same Expedia search as Dos Playas, not re-verified for this hotel, bags: carry-on shown included on base fare; checked bag not verified",
+    "CA$1,204 per traveller x 2 = CA$2,408 package total",
+    "Airport transfers not included.",
+    "Tourist tax: Quintana Roo Visitax applies (Cancun, Riviera Maya). Not included in the package. Official amount on visitax.gob.mx could not be loaded tonight (site returned 404/blank); third-party sites checked Dec 6, 2026 report 2.5 UMA, about MXN 285 to 294 (roughly USD 15 to 18) per person for 2026. 2027 amount not verified. Pay online before departure; it is not the same as the airport fee."
+   ],
+   "images": [
+    {
+     "url": "img/occidental-tucancun-expedia-feb15-1.jpg",
+     "caption": "Open air lobby with sea view",
+     "credit": "expedia.ca",
+     "verified": true
+    },
+    {
+     "url": "img/occidental-tucancun-expedia-feb15-2.jpg",
+     "caption": "Pool with sunbeds and ocean",
+     "credit": "expedia.ca",
+     "verified": true
+    },
+    {
+     "url": "img/occidental-tucancun-expedia-feb15-3.jpg",
+     "caption": "Beach at sunrise",
+     "credit": "expedia.ca",
+     "verified": true
+    }
+   ],
+   "ratings": [
+    {
+     "source": "Expedia",
+     "score": 7.8,
+     "scale": 10,
+     "count": 1397,
+     "url": "https://www.expedia.ca/Cancun-Hotels-Occidental-Tucancun-All-Inclusive.h21544.Hotel-Information"
+    },
+    {
+     "source": "Google",
+     "score": 4.3,
+     "scale": 5,
+     "count": 9565,
+     "url": "https://www.google.com/maps/place/?q=place_id:ChIJRX9YrV0oTI8RCbSJlWvwAzc"
+    }
+   ],
+   "pros": [
+    "Caribbean-side beach at Km 13.5 in the hotel zone (open sea, real waves)",
+    "Expedia 7.8, Google 4.3",
+    "CA$2,408 for 2, still under the previous best Mexico package (CA$2,418 for only 3 nights)"
+   ],
+   "cons": [
+    "CA$308 over the combined target before Visitax",
+    "Transfers extra",
+    "Flight not re-verified for this listing"
+   ],
+   "id": "occidental-tucancun-expedia-feb15",
+   "name": "Occidental Tucancun All Inclusive (Expedia flight + hotel)",
+   "operator": "Expedia.ca package",
+   "seller": "expedia.ca",
+   "destination": "Cancun, Quintana Roo",
+   "startDate": "2027-02-15",
+   "endDate": "2027-02-19",
+   "nights": 4,
+   "stay": {
+    "priceCAD": 2408,
+    "priceOriginal": 2408,
+    "currency": "CAD",
+    "fxRate": null,
+    "roomType": "Standard room (cheapest listed), all inclusive",
+    "includes": [
+     "roundtrip flight YYZ to destination",
+     "4 nights hotel",
+     "all inclusive meal plan",
+     "taxes and fees (per Expedia: package prices include roundtrip flight + stay, taxes and fees)"
+    ],
+    "hiddenCosts": [
+     {
+      "label": "Quintana Roo Visitax per person, amount not verified",
+      "amountCAD": null,
+      "mandatory": true,
+      "includedInPriceCAD": false
+     },
+     {
+      "label": "Checked bag (not verified)",
+      "amountCAD": null,
+      "mandatory": false,
+      "includedInPriceCAD": false
+     },
+     {
+      "label": "Transfers not included",
+      "amountCAD": null,
+      "mandatory": false,
+      "includedInPriceCAD": false
+     }
+    ],
+    "priceCADAllIn": 2408,
+    "source": "expedia.ca",
+    "url": "https://www.expedia.ca/Hotel-Search?misId=AgjMh7WwtuHXm7YBELfTr87Y3oeFtQEYASCu_q93~ARIIGgIIAiCb_goaMggBEhYKA1lZWhjZsukCKgoyMDI3LTAyLTE1EhYKA0NVThjDqrkCKgoyMDI3LTAyLTE5&packageType=fh&searchProduct=hotel&adults=2&sort=PRICE_LOW_TO_HIGH&tripType=ROUND_TRIP&cabinClass=COACH&startDate=2027-02-15&endDate=2027-02-19&regionId=179995&destination=Cancun%2C%20Quintana%20Roo%2C%20Mexico&origin=Toronto%2C%20ON%2C%20Canada%20%28YYZ-Pearson%20Intl.%29&paandi=true&useRewards=false&partialStay=false&mealPlan=ALL_INCLUSIVE",
+    "checkedAt": "2026-12-06T01:55:35-05:00",
+    "mealPlan": "All Inclusive"
+   },
+   "adultsOnly": false,
+   "flightDetails": {
+    "airline": "same Expedia search as Dos Playas, not re-verified for this hotel",
+    "out": null,
+    "back": null,
+    "bags": "carry-on shown included on base fare; checked bag not verified"
+   },
+   "bookingUrl": "https://www.expedia.ca/Hotel-Search?misId=AgjMh7WwtuHXm7YBELfTr87Y3oeFtQEYASCu_q93~ARIIGgIIAiCb_goaMggBEhYKA1lZWhjZsukCKgoyMDI3LTAyLTE1EhYKA0NVThjDqrkCKgoyMDI3LTAyLTE5&packageType=fh&searchProduct=hotel&adults=2&sort=PRICE_LOW_TO_HIGH&tripType=ROUND_TRIP&cabinClass=COACH&startDate=2027-02-15&endDate=2027-02-19&regionId=179995&destination=Cancun%2C%20Quintana%20Roo%2C%20Mexico&origin=Toronto%2C%20ON%2C%20Canada%20%28YYZ-Pearson%20Intl.%29&paandi=true&useRewards=false&partialStay=false&mealPlan=ALL_INCLUSIVE",
+   "researchRound": 2,
+   "totalCAD": 2408,
+   "budget": {
+    "stayOverCAD": 308,
+    "flightsOverCAD": 0,
+    "totalOverCAD": 308,
+    "underBoth": false,
+    "combinedOnly": true
+   }
+  },
+  {
+   "type": "hotel",
+   "includes": "all-inclusive",
+   "seller": "Booking.com",
+   "flightsIncluded": false,
+   "transfersIncluded": false,
+   "startDate": "2027-02-14",
+   "endDate": "2027-02-18",
+   "nights": 4,
+   "region": "Caribbean",
+   "id": "senator-puerto-plata-booking-separate-flights",
+   "name": "Senator Puerto Plata Spa Resort (Booking.com room rate + separate flights)",
+   "operator": "Senator Hotels",
+   "destination": "Playa Dorada, Puerto Plata",
+   "country": "Dominican Republic",
+   "gatewayAirport": "POP",
+   "adultsOnly": false,
+   "stay": {
+    "priceCAD": 1071,
+    "priceOriginal": 1071,
+    "currency": "CAD",
+    "fxRate": null,
+    "roomType": "Senator Junior Suite, 2 full beds, 25 m2, All-inclusive",
+    "includes": [
+     "all-inclusive (food and drinks)",
+     "taxes and fees (Booking.com shows 'Includes taxes and fees')"
+    ],
+    "hiddenCosts": [],
+    "priceCADAllIn": 1071,
+    "source": "booking.com",
+    "url": "https://www.booking.com/hotel/do/senator-puerto-plata-spa-resort.html?checkin=2027-02-14&checkout=2027-02-18&group_adults=2&no_rooms=1&group_children=0&selected_currency=CAD",
+    "checkedAt": "2026-12-06T01:43:41-05:00",
+    "mealPlan": "All-inclusive"
+   },
+   "flights": {
+    "priceCADFor2": 1351,
+    "from": "YYZ",
+    "to": "POP",
+    "outDate": "2027-02-14",
+    "backDate": "2027-02-18",
+    "airlines": "American (Envoy/Piedmont, 2 stops PHL+MIA) out, dep 6:15 PM arr 3:09 PM next day / American (PSA, 1 stop CLT) back, dep 5:00 PM arr 11:11 AM next day",
+    "nonstop": false,
+    "fareNote": "Cheapest = sum of cheapest one-way legs (CA$640 out + CA$711 back, Google Flights, taxes included for 2). Connecting via the US (ESTA not needed for Canadians, but long layovers: 19h54m out, 19h11m back). Nonstop alternative: WestJet out CA$1,134 (11:15 AM to 4:30 PM) + WestJet back CA$1,198 (5:30 PM to 9:00 PM) = CA$2,332 for 2. Bag allowance not verified; cheapest US-carrier fares are usually Basic Economy (carry-on ok, checked bag extra).",
+    "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20from%20YYZ%20to%20POP%20on%202027-02-14%202%20adults&hl=en&curr=CAD&gl=ca and https://www.google.com/travel/flights?q=One%20way%20flights%20from%20POP%20to%20YYZ%20on%202027-02-18%202%20adults&hl=en&curr=CAD&gl=ca",
+    "checkedAt": "2026-12-06T01:38:45-05:00",
+    "driveNote": null
+   },
+   "flightDetails": {
+    "airline": "American out / American back (cheapest); WestJet nonstop alternative",
+    "out": "Feb 14 6:15 PM YYZ, arr POP 3:09 PM Feb 15 (2 stops)",
+    "back": "Feb 18 5:00 PM POP, arr YYZ 11:11 AM Feb 19 (1 stop)",
+    "bags": "bag allowance not verified"
+   },
+   "touristTax": "Dominican Republic tourist card is included in airfare for Canadians (brief).",
+   "images": [
+    {
+     "url": "img/senator-puerto-plata-booking-separate-flights-1.jpg",
+     "caption": "Aerial of resort and beach",
+     "credit": "booking.com",
+     "verified": true
+    },
+    {
+     "url": "img/senator-puerto-plata-booking-separate-flights-2.jpg",
+     "caption": "Junior suite with ocean view",
+     "credit": "booking.com",
+     "verified": true
+    },
+    {
+     "url": "img/senator-puerto-plata-booking-separate-flights-3.jpg",
+     "caption": "Main pool from above",
+     "credit": "booking.com",
+     "verified": true
+    },
+    {
+     "url": "img/senator-puerto-plata-booking-separate-flights-4.jpg",
+     "caption": "Swim-up terrace",
+     "credit": "booking.com",
+     "verified": true
+    }
+   ],
+   "ratings": [
+    {
+     "source": "Booking.com",
+     "score": 7.7,
+     "scale": 10,
+     "count": 871,
+     "url": "https://www.booking.com/hotel/do/senator-puerto-plata-spa-resort.html?checkin=2027-02-14&checkout=2027-02-18&group_adults=2&no_rooms=1&group_children=0&selected_currency=CAD"
+    },
+    {
+     "source": "Google",
+     "score": 4.4,
+     "scale": 5,
+     "count": 6998,
+     "url": "https://www.google.com/maps/place/?q=place_id:ChIJBT-nEoHysY4Rroag2NHu_yo"
+    }
+   ],
+   "pros": [
+    "Junior suite with modern white rooms for CA$1,071 all in",
+    "Google 4.4 on about 7,000 reviews, the best rated DR pick here",
+    "Beachfront in the gated Playa Dorada complex, 20 min from POP"
+   ],
+   "cons": [
+    "Total about CA$2,422 with cheapest flights, over the CA$2,100 target",
+    "POP flights are the expensive leg: connecting CA$1,351, nonstop WestJet CA$2,332",
+    "TripAdvisor reviews mention inconsistent service at busy times (from search snippet, not verified)"
+   ],
+   "notes": [
+    "Flights: American out / American back (cheapest); WestJet nonstop alternative, out Feb 14 6:15 PM YYZ, arr POP 3:09 PM Feb 15 (2 stops), back Feb 18 5:00 PM POP, arr YYZ 11:11 AM Feb 19 (1 stop), bags: bag allowance not verified",
+    "Airport transfers not included.",
+    "Tourist tax: Dominican Republic tourist card is included in airfare for Canadians (brief)."
+   ],
+   "bookingUrl": "https://www.booking.com/hotel/do/senator-puerto-plata-spa-resort.html?checkin=2027-02-14&checkout=2027-02-18&group_adults=2&no_rooms=1&group_children=0&selected_currency=CAD",
+   "notVerified": [
+    "bag fees"
+   ],
+   "totalCAD": 2422,
+   "budget": {
+    "stayOverCAD": -429,
+    "flightsOverCAD": 751,
+    "totalOverCAD": 322,
+    "underBoth": false,
+    "flightsNotPriced": false
+   },
+   "researchRound": 2
+  },
+  {
+   "type": "hotel",
+   "includes": "all-inclusive",
+   "seller": "Booking.com",
+   "flightsIncluded": false,
+   "transfersIncluded": false,
+   "startDate": "2027-02-14",
+   "endDate": "2027-02-18",
+   "nights": 4,
+   "region": "Caribbean",
+   "id": "deja-resort-montego-bay-booking-separate-flights",
+   "name": "Deja Resort All Inclusive (Booking.com room rate + separate flights)",
+   "operator": "Deja Resort",
+   "destination": "Montego Bay Hip Strip",
+   "country": "Jamaica",
+   "gatewayAirport": "MBJ",
+   "adultsOnly": false,
+   "stay": {
+    "priceCAD": 1501,
+    "priceOriginal": 1501,
+    "currency": "CAD",
+    "fxRate": null,
+    "roomType": "Superior King Room, 1 king bed, All-inclusive",
+    "includes": [
+     "all-inclusive (food and drinks)",
+     "taxes and fees (Booking.com shows 'Includes taxes and fees')"
+    ],
+    "hiddenCosts": [],
+    "priceCADAllIn": 1501,
+    "source": "booking.com",
+    "url": "https://www.booking.com/hotel/jm/gloustershire-montego-bay.html?checkin=2027-02-14&checkout=2027-02-18&group_adults=2&no_rooms=1&group_children=0&selected_currency=CAD",
+    "checkedAt": "2026-12-06T01:44:23-05:00",
+    "mealPlan": "All-inclusive"
+   },
+   "flights": {
+    "priceCADFor2": 955,
+    "from": "YYZ",
+    "to": "MBJ",
+    "outDate": "2027-02-14",
+    "backDate": "2027-02-18",
+    "airlines": "United (Republic/United Express, 2 stops IAD+ORD) out, dep 7:44 PM arr 1:48 PM next day / Flair nonstop back, dep 2:30 PM arr 6:55 PM",
+    "nonstop": false,
+    "fareNote": "Cheapest = CA$481 out + CA$474 back (Google Flights, taxes included for 2). Out leg is 18h04m with 2 US stops. Nonstop both ways: Flair out CA$642 (9:10 AM to 1:30 PM) + Flair back CA$474 = CA$1,116 for 2; Porter nonstop out CA$671 (11:00 AM to 3:10 PM). Flair base fare = personal item only, bags extra. United Basic bag allowance not verified.",
+    "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20from%20YYZ%20to%20MBJ%20on%202027-02-14%202%20adults&hl=en&curr=CAD&gl=ca and https://www.google.com/travel/flights?q=One%20way%20flights%20from%20MBJ%20to%20YYZ%20on%202027-02-18%202%20adults&hl=en&curr=CAD&gl=ca",
+    "checkedAt": "2026-12-06T01:38:32-05:00",
+    "driveNote": null
+   },
+   "flightDetails": {
+    "airline": "United out (2 stops) / Flair nonstop back; Flair nonstop both ways CA$1,116",
+    "out": "Feb 14 7:44 PM YYZ, arr MBJ 1:48 PM Feb 15 (2 stops) or Flair nonstop 9:10 AM to 1:30 PM for CA$642",
+    "back": "Feb 18 2:30 PM MBJ, arr YYZ 6:55 PM nonstop (Flair)",
+    "bags": "Flair base fare includes personal item only; checked bag extra (price not verified). United Basic not verified."
+   },
+   "touristTax": "Jamaica departure and tourism taxes are normally built into the airfare; nothing extra shown on the Booking page.",
+   "images": [
+    {
+     "url": "img/deja-resort-montego-bay-booking-separate-flights-1.jpg",
+     "caption": "Balcony overlooking Doctor's Cave Beach",
+     "credit": "booking.com",
+     "verified": true
+    },
+    {
+     "url": "img/deja-resort-montego-bay-booking-separate-flights-2.jpg",
+     "caption": "Doctor's Cave Beach across the street",
+     "credit": "booking.com",
+     "verified": true
+    },
+    {
+     "url": "img/deja-resort-montego-bay-booking-separate-flights-3.jpg",
+     "caption": "Superior king room",
+     "credit": "booking.com",
+     "verified": true
+    }
+   ],
+   "ratings": [
+    {
+     "source": "Booking.com",
+     "score": 8,
+     "scale": 10,
+     "count": 710,
+     "url": "https://www.booking.com/hotel/jm/gloustershire-montego-bay.html?checkin=2027-02-14&checkout=2027-02-18&group_adults=2&no_rooms=1&group_children=0&selected_currency=CAD"
+    },
+    {
+     "source": "Google",
+     "score": 3.9,
+     "scale": 5,
+     "count": 1779,
+     "url": "https://www.google.com/maps/place/?q=place_id:ChIJU-bmmZ2A2Y4RKwiyja1i2Ww"
+    }
+   ],
+   "pros": [
+    "Only Montego Bay all-inclusive at or under CA$1,500 on Booking.com for these dates",
+    "Hip Strip location, Doctor's Cave Beach across the street, 10 min from MBJ",
+    "Nonstop Flair both ways possible for CA$1,116 for 2 (4h flights)"
+   ],
+   "cons": [
+    "Stay sits exactly at the CA$1,500 cap, total CA$2,456 even with the cheapest flights",
+    "Not a beachfront resort; beach access is across the road (Doctor's Cave, entry not verified)",
+    "Small city hotel feel, Google 3.9"
+   ],
+   "notes": [
+    "Flights: United out (2 stops) / Flair nonstop back; Flair nonstop both ways CA$1,116, out Feb 14 7:44 PM YYZ, arr MBJ 1:48 PM Feb 15 (2 stops) or Flair nonstop 9:10 AM to 1:30 PM for CA$642, back Feb 18 2:30 PM MBJ, arr YYZ 6:55 PM nonstop (Flair), bags: Flair base fare includes personal item only; checked bag extra (price not verified). United Basic not verified.",
+    "Booking.com also lists 'Palm Haven' at CA$1,507 with the same 710 reviews; appears to be the same property listed twice.",
+    "Airport transfers not included.",
+    "Tourist tax: Jamaica departure and tourism taxes are normally built into the airfare; nothing extra shown on the Booking page."
+   ],
+   "bookingUrl": "https://www.booking.com/hotel/jm/gloustershire-montego-bay.html?checkin=2027-02-14&checkout=2027-02-18&group_adults=2&no_rooms=1&group_children=0&selected_currency=CAD",
+   "notVerified": [
+    "Doctor's Cave Beach entry fee",
+    "Flair bag fees"
+   ],
+   "totalCAD": 2456,
+   "budget": {
+    "stayOverCAD": 1,
+    "flightsOverCAD": 355,
+    "totalOverCAD": 356,
+    "underBoth": false,
+    "flightsNotPriced": false
+   },
+   "researchRound": 2
   },
   {
    "id": "playabachata-puerto-plata-transat-feb15-4n",
@@ -2845,6 +4533,127 @@
    "includes": "room-only"
   },
   {
+   "type": "package",
+   "country": "Dominican Republic",
+   "region": "Caribbean",
+   "gatewayAirport": "YYZ",
+   "includes": "all-inclusive",
+   "flights": null,
+   "flightsIncluded": true,
+   "transfersIncluded": null,
+   "touristTax": "Dominican Republic: no tourist card or entry fee line on the package price; Canadians complete the free DR e-ticket form online before travel",
+   "notVerified": [],
+   "id": "playabachata-transat-direct-feb15-4n",
+   "name": "Playabachata Hotel (Transat direct package)",
+   "operator": "Transat",
+   "seller": "transat.com",
+   "destination": "Puerto Plata (Maimon Bay), Dominican Republic",
+   "startDate": "2027-02-15",
+   "endDate": "2027-02-19",
+   "nights": 4,
+   "adultsOnly": false,
+   "stay": {
+    "priceCAD": 2478,
+    "priceOriginal": 2478,
+    "currency": "CAD",
+    "fxRate": null,
+    "roomType": "Lowest room shown, All Inclusive (Transat '4 days from $1,239 per adult, taxes & fees incl.', total price $2,478)",
+    "includes": [
+     "round trip flights from YYZ",
+     "hotel 4 nights",
+     "all inclusive meals and drinks",
+     "taxes and fees (page states taxes and fees included)"
+    ],
+    "hiddenCosts": [
+     {
+      "label": "Transat package fare: checked bag allowance not shown on results page, bag allowance not verified",
+      "amountCAD": null,
+      "mandatory": false,
+      "includedInPriceCAD": null
+     },
+     {
+      "label": "Resort fee: none shown on the seller page; not verified with the hotel",
+      "amountCAD": null,
+      "mandatory": false,
+      "includedInPriceCAD": null
+     }
+    ],
+    "priceCADAllIn": 2478,
+    "source": "transat.com",
+    "url": "https://www.transat.com/en-CA/Results?search=package&origin=YYZ&dest=Country-DO&date=2027-02-15&duration=4&pax=2-0-0-0-0",
+    "checkedAt": "2026-12-06T01:52:31-05:00",
+    "mealPlan": "All Inclusive"
+   },
+   "flightDetails": {
+    "airline": "Air Transat (package flights operated by Air Transat per Staria note)",
+    "out": "Mon Feb 15, 7:10 AM YYZ to POP",
+    "back": "Fri Feb 19, 1:50 PM POP to YYZ",
+    "bags": "Transat package fare: checked bag allowance not shown on results page, bag allowance not verified"
+   },
+   "images": [
+    {
+     "url": "img/playabachata-transat-direct-feb15-4n-1.jpg",
+     "caption": "Resort aerial with pool and beach",
+     "credit": "transat.com hotel page (wcm.transat.com CDN)",
+     "verified": true
+    },
+    {
+     "url": "img/playabachata-transat-direct-feb15-4n-2.jpg",
+     "caption": "Beach from above",
+     "credit": "transat.com hotel page (wcm.transat.com CDN)",
+     "verified": true
+    },
+    {
+     "url": "img/playabachata-transat-direct-feb15-4n-3.jpg",
+     "caption": "Kids club hut on the beach",
+     "credit": "transat.com hotel page (wcm.transat.com CDN)",
+     "verified": true
+    }
+   ],
+   "ratings": [
+    {
+     "source": "TripAdvisor (score shown on transat.com results card)",
+     "score": 4.2,
+     "scale": 5,
+     "count": 2815,
+     "url": "https://www.transat.com/en-CA/hotels/playabachata-hotel"
+    },
+    {
+     "source": "Expedia",
+     "score": 7.2,
+     "scale": 10,
+     "count": 2193,
+     "url": "https://www.expedia.ca/Puerto-Plata-Hotels-Playabachata-Resort-All-Inclusive.h23089497.Hotel-Information"
+    }
+   ],
+   "pros": [
+    "Cheapest 4 night DR all inclusive found today from any seller, same CA$2,478 as redtag",
+    "Early morning out, early afternoon back: close to 4 full days on the ground",
+    "Beachfront with big pool, 2,800+ TripAdvisor reviews at 4.2"
+   ],
+   "cons": [
+    "Still CA$378 over the CA$2,100 target",
+    "Family resort with kids club, not a couples only vibe",
+    "Expedia guest score is only 7.2/10"
+   ],
+   "notes": [
+    "Flights: Air Transat (package flights operated by Air Transat per Staria note), out Mon Feb 15, 7:10 AM YYZ to POP, back Fri Feb 19, 1:50 PM POP to YYZ, bags: Transat package fare: checked bag allowance not shown on results page, bag allowance not verified",
+    "Same price as the redtag Transat listing; booking direct removes the middleman",
+    "Price is per Transat results page, session based, can change",
+    "Tourist tax: Dominican Republic: no tourist card or entry fee line on the package price; Canadians complete the free DR e-ticket form online before travel"
+   ],
+   "bookingUrl": "https://www.transat.com/en-CA/Results?search=package&origin=YYZ&dest=Country-DO&date=2027-02-15&duration=4&pax=2-0-0-0-0",
+   "researchRound": 2,
+   "totalCAD": 2478,
+   "budget": {
+    "stayOverCAD": 378,
+    "flightsOverCAD": 0,
+    "totalOverCAD": 378,
+    "underBoth": false,
+    "combinedOnly": true
+   }
+  },
+  {
    "type": "hotel",
    "flights": {
     "from": "YYZ",
@@ -2997,6 +4806,127 @@
     "flightsNotPriced": false
    },
    "includes": "all-inclusive"
+  },
+  {
+   "type": "hotel",
+   "includes": "all-inclusive",
+   "seller": "Booking.com",
+   "flightsIncluded": false,
+   "transfersIncluded": false,
+   "startDate": "2027-02-14",
+   "endDate": "2027-02-18",
+   "nights": 4,
+   "region": "Caribbean",
+   "id": "emotions-by-hodelpa-puerto-plata-booking-separate-flights",
+   "name": "Emotions by Hodelpa Puerto Plata (Booking.com room rate + separate flights)",
+   "operator": "Hodelpa",
+   "destination": "Playa Dorada, Puerto Plata",
+   "country": "Dominican Republic",
+   "gatewayAirport": "POP",
+   "adultsOnly": true,
+   "stay": {
+    "priceCAD": 1183,
+    "priceOriginal": 1183,
+    "currency": "CAD",
+    "fxRate": null,
+    "roomType": "Superior Standard, All-inclusive",
+    "includes": [
+     "all-inclusive (food and drinks)",
+     "taxes and fees (Booking.com shows 'Includes taxes and fees')"
+    ],
+    "hiddenCosts": [],
+    "priceCADAllIn": 1183,
+    "source": "booking.com",
+    "url": "https://www.booking.com/hotel/do/emotions-by-hodelpa-playa-dorada.html?checkin=2027-02-14&checkout=2027-02-18&group_adults=2&no_rooms=1&group_children=0&selected_currency=CAD",
+    "checkedAt": "2026-12-06T01:43:41-05:00",
+    "mealPlan": "All-inclusive"
+   },
+   "flights": {
+    "priceCADFor2": 1351,
+    "from": "YYZ",
+    "to": "POP",
+    "outDate": "2027-02-14",
+    "backDate": "2027-02-18",
+    "airlines": "American (Envoy/Piedmont, 2 stops PHL+MIA) out, dep 6:15 PM arr 3:09 PM next day / American (PSA, 1 stop CLT) back, dep 5:00 PM arr 11:11 AM next day",
+    "nonstop": false,
+    "fareNote": "Cheapest = sum of cheapest one-way legs (CA$640 out + CA$711 back, Google Flights, taxes included for 2). Connecting via the US (ESTA not needed for Canadians, but long layovers: 19h54m out, 19h11m back). Nonstop alternative: WestJet out CA$1,134 (11:15 AM to 4:30 PM) + WestJet back CA$1,198 (5:30 PM to 9:00 PM) = CA$2,332 for 2. Bag allowance not verified; cheapest US-carrier fares are usually Basic Economy (carry-on ok, checked bag extra).",
+    "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20from%20YYZ%20to%20POP%20on%202027-02-14%202%20adults&hl=en&curr=CAD&gl=ca and https://www.google.com/travel/flights?q=One%20way%20flights%20from%20POP%20to%20YYZ%20on%202027-02-18%202%20adults&hl=en&curr=CAD&gl=ca",
+    "checkedAt": "2026-12-06T01:38:45-05:00",
+    "driveNote": null
+   },
+   "flightDetails": {
+    "airline": "American out / American back (cheapest); WestJet nonstop alternative",
+    "out": "Feb 14 6:15 PM YYZ, arr POP 3:09 PM Feb 15 (2 stops)",
+    "back": "Feb 18 5:00 PM POP, arr YYZ 11:11 AM Feb 19 (1 stop)",
+    "bags": "bag allowance not verified"
+   },
+   "touristTax": "Dominican Republic tourist card is included in airfare for Canadians (brief).",
+   "images": [
+    {
+     "url": "img/emotions-by-hodelpa-puerto-plata-booking-separate-flights-1.jpg",
+     "caption": "Hotel entrance at night",
+     "credit": "booking.com",
+     "verified": true
+    },
+    {
+     "url": "img/emotions-by-hodelpa-puerto-plata-booking-separate-flights-2.jpg",
+     "caption": "Pool between room blocks",
+     "credit": "booking.com",
+     "verified": true
+    },
+    {
+     "url": "img/emotions-by-hodelpa-puerto-plata-booking-separate-flights-3.jpg",
+     "caption": "Room with balcony and sea view",
+     "credit": "booking.com",
+     "verified": true
+    }
+   ],
+   "ratings": [
+    {
+     "source": "Booking.com",
+     "score": 7.9,
+     "scale": 10,
+     "count": 873,
+     "url": "https://www.booking.com/hotel/do/emotions-by-hodelpa-playa-dorada.html?checkin=2027-02-14&checkout=2027-02-18&group_adults=2&no_rooms=1&group_children=0&selected_currency=CAD"
+    },
+    {
+     "source": "Google",
+     "score": 4.6,
+     "scale": 5,
+     "count": 8192,
+     "url": "https://www.google.com/maps/place/?q=place_id:ChIJde43PaDvsY4RQ8aDF8g3Uls"
+    }
+   ],
+   "pros": [
+    "Highest Google score in the slice (4.6 on 8,192 reviews)",
+    "Adults-only text on the Booking page (couples-friendly), Playa Dorada beachfront",
+    "Modern rooms, close to Puerto Plata town and the cable car"
+   ],
+   "cons": [
+    "Total about CA$2,534, the most expensive of the six",
+    "POP flights are the costly leg (see Playabachata)",
+    "Adults-only status read from page text, exact age policy not verified"
+   ],
+   "notes": [
+    "Flights: American out / American back (cheapest); WestJet nonstop alternative, out Feb 14 6:15 PM YYZ, arr POP 3:09 PM Feb 15 (2 stops), back Feb 18 5:00 PM POP, arr YYZ 11:11 AM Feb 19 (1 stop), bags: bag allowance not verified",
+    "Airport transfers not included.",
+    "Tourist tax: Dominican Republic tourist card is included in airfare for Canadians (brief).",
+    "Adults only resort."
+   ],
+   "bookingUrl": "https://www.booking.com/hotel/do/emotions-by-hodelpa-playa-dorada.html?checkin=2027-02-14&checkout=2027-02-18&group_adults=2&no_rooms=1&group_children=0&selected_currency=CAD",
+   "notVerified": [
+    "adults-only minimum age",
+    "bag fees"
+   ],
+   "totalCAD": 2534,
+   "budget": {
+    "stayOverCAD": -317,
+    "flightsOverCAD": 751,
+    "totalOverCAD": 434,
+    "underBoth": false,
+    "flightsNotPriced": false
+   },
+   "researchRound": 2
   },
   {
    "type": "hotel",
@@ -3259,6 +5189,126 @@
   },
   {
    "type": "package",
+   "country": "Dominican Republic",
+   "region": "Caribbean",
+   "gatewayAirport": "YYZ",
+   "includes": "all-inclusive",
+   "flights": null,
+   "flightsIncluded": true,
+   "transfersIncluded": null,
+   "touristTax": "Dominican Republic: no tourist card or entry fee line on the package price; Canadians complete the free DR e-ticket form online before travel",
+   "notVerified": [],
+   "id": "viva-tangerine-transat-direct-feb15-4n",
+   "name": "Viva Tangerine by Wyndham (Transat direct package)",
+   "operator": "Transat",
+   "seller": "transat.com",
+   "destination": "Cabarete (Puerto Plata), Dominican Republic",
+   "startDate": "2027-02-15",
+   "endDate": "2027-02-19",
+   "nights": 4,
+   "adultsOnly": false,
+   "stay": {
+    "priceCAD": 2698,
+    "priceOriginal": 2698,
+    "currency": "CAD",
+    "fxRate": null,
+    "roomType": "Lowest room shown, All Inclusive ($1,349 per adult, total $2,698)",
+    "includes": [
+     "round trip flights from YYZ",
+     "hotel 4 nights",
+     "all inclusive meals and drinks",
+     "taxes and fees (page states taxes and fees included)"
+    ],
+    "hiddenCosts": [
+     {
+      "label": "Transat package fare: checked bag allowance not shown on results page, bag allowance not verified",
+      "amountCAD": null,
+      "mandatory": false,
+      "includedInPriceCAD": null
+     },
+     {
+      "label": "Resort fee: none shown on the seller page; not verified with the hotel",
+      "amountCAD": null,
+      "mandatory": false,
+      "includedInPriceCAD": null
+     }
+    ],
+    "priceCADAllIn": 2698,
+    "source": "transat.com",
+    "url": "https://www.transat.com/en-CA/Results?search=package&origin=YYZ&dest=Country-DO&date=2027-02-15&duration=4&pax=2-0-0-0-0",
+    "checkedAt": "2026-12-06T01:52:31-05:00",
+    "mealPlan": "All Inclusive"
+   },
+   "flightDetails": {
+    "airline": "Air Transat",
+    "out": "Mon Feb 15, 7:10 AM YYZ to POP",
+    "back": "Fri Feb 19, 1:50 PM POP to YYZ",
+    "bags": "Transat package fare: checked bag allowance not shown on results page, bag allowance not verified"
+   },
+   "images": [
+    {
+     "url": "img/viva-tangerine-transat-direct-feb15-4n-1.jpg",
+     "caption": "Pool and kite beach aerial",
+     "credit": "transat.com hotel page (wcm.transat.com CDN)",
+     "verified": true
+    },
+    {
+     "url": "img/viva-tangerine-transat-direct-feb15-4n-2.jpg",
+     "caption": "Cabarete bay aerial",
+     "credit": "transat.com hotel page (wcm.transat.com CDN)",
+     "verified": true
+    },
+    {
+     "url": "img/viva-tangerine-transat-direct-feb15-4n-3.jpg",
+     "caption": "Pool at dusk",
+     "credit": "transat.com hotel page (wcm.transat.com CDN)",
+     "verified": true
+    }
+   ],
+   "ratings": [
+    {
+     "source": "TripAdvisor (score shown on transat.com results card)",
+     "score": 4.1,
+     "scale": 5,
+     "count": 4950,
+     "url": "https://www.transat.com/en-CA/hotels/viva-tangerine-by-wyndham"
+    },
+    {
+     "source": "Expedia",
+     "score": 7,
+     "scale": 10,
+     "count": 1008,
+     "url": "https://www.expedia.ca/Puerto-Plata-Hotels-Viva-Wyndham-Tangerine-Resort-All-Inclusive.h995926.Hotel-Information"
+    }
+   ],
+   "pros": [
+    "On Cabarete beach, walkable to town bars and restaurants",
+    "Kite and windsurf scene right off the beach",
+    "Nearly 5,000 TripAdvisor reviews at 4.1"
+   ],
+   "cons": [
+    "CA$598 over target",
+    "Expedia score 7.0/10, dated rooms in reviews",
+    "Windy beach, not calm swimming"
+   ],
+   "notes": [
+    "Flights: Air Transat, out Mon Feb 15, 7:10 AM YYZ to POP, back Fri Feb 19, 1:50 PM POP to YYZ, bags: Transat package fare: checked bag allowance not shown on results page, bag allowance not verified",
+    "Same CA$2,698 as the redtag listing",
+    "Tourist tax: Dominican Republic: no tourist card or entry fee line on the package price; Canadians complete the free DR e-ticket form online before travel"
+   ],
+   "bookingUrl": "https://www.transat.com/en-CA/Results?search=package&origin=YYZ&dest=Country-DO&date=2027-02-15&duration=4&pax=2-0-0-0-0",
+   "researchRound": 2,
+   "totalCAD": 2698,
+   "budget": {
+    "stayOverCAD": 598,
+    "flightsOverCAD": 0,
+    "totalOverCAD": 598,
+    "underBoth": false,
+    "combinedOnly": true
+   }
+  },
+  {
+   "type": "package",
    "region": "Mexico",
    "country": "Mexico",
    "gatewayAirport": "YYZ",
@@ -3385,6 +5435,12 @@
       "amountCAD": 241.9,
       "mandatory": true,
       "includedInPriceCAD": false
+     },
+     {
+      "label": "CHEERS! drinks package for two, 5 nights (optional, pre-cruise price, 20% gratuity included)",
+      "amountCAD": 1024.75,
+      "mandatory": false,
+      "includedInPriceCAD": false
      }
     ],
     "priceCADAllIn": 1203.8,
@@ -3509,7 +5565,16 @@
     "underBoth": false,
     "flightsNotPriced": false
    },
-   "includes": "cruise"
+   "includes": "cruise",
+   "drinksPackage": {
+    "label": "CHEERS!",
+    "cadFor2": 1024.75,
+    "pricePerPersonPerDayUSD": 59.99,
+    "gratuityPct": 20,
+    "url": "https://www.carnival.com/drink-packages/cheers-package/cheers-SUM",
+    "checkedAt": "2026-12-06T01:54:40-05:00",
+    "note": "Live page shows 'Starting at $59.99 / Person per Day' (pre-cruise, dynamic by sailing) and 'a 20% service charge will be added to all drink package purchases'. CAD figures = (59.99 x 1.20) x 2 adults x nights x 1.4235. Up to 15 alcoholic drinks per day, drinks up to USD 20 menu price; all adults in the cabin must buy it."
+   }
   },
   {
    "id": "viva-heavens-puerto-plata-westjet-feb16-4n",
@@ -3622,6 +5687,127 @@
    "includes": "all-inclusive"
   },
   {
+   "type": "package",
+   "country": "Dominican Republic",
+   "region": "Caribbean",
+   "gatewayAirport": "YYZ",
+   "includes": "all-inclusive",
+   "flights": null,
+   "flightsIncluded": true,
+   "transfersIncluded": null,
+   "touristTax": "Dominican Republic: no tourist card or entry fee line on the package price; Canadians complete the free DR e-ticket form online before travel",
+   "notVerified": [],
+   "id": "viva-heavens-wjv-direct-feb16-4n",
+   "name": "Viva Heavens by Wyndham (WestJet Vacations direct package)",
+   "operator": "WestJet Vacations",
+   "seller": "westjetvacations.com",
+   "destination": "Playa Dorada, Puerto Plata, Dominican Republic",
+   "startDate": "2027-02-16",
+   "endDate": "2027-02-20",
+   "nights": 4,
+   "adultsOnly": false,
+   "stay": {
+    "priceCAD": 2844,
+    "priceOriginal": 2844,
+    "currency": "CAD",
+    "fxRate": null,
+    "roomType": "Lowest room, All Inclusive ($1,422 per adult incl. taxes; flights and hotel 2 x $909 plus taxes and fees 2 x $513)",
+    "includes": [
+     "round trip flights from YYZ",
+     "hotel 4 nights",
+     "all inclusive meals and drinks",
+     "taxes and fees (page states taxes and fees included)"
+    ],
+    "hiddenCosts": [
+     {
+      "label": "WestJet Vacations results page says 'Additional bag or service fees may apply'; checked bag allowance not verified",
+      "amountCAD": null,
+      "mandatory": false,
+      "includedInPriceCAD": null
+     },
+     {
+      "label": "Resort fee: none shown on the seller page; not verified with the hotel",
+      "amountCAD": null,
+      "mandatory": false,
+      "includedInPriceCAD": null
+     }
+    ],
+    "priceCADAllIn": 2844,
+    "source": "vacationbookings.westjet.com",
+    "url": "https://vacationbookings.westjet.com/cgi-bin/handler.cgi?gateway_dep=YYZ&dest_dep=POP&date_dep=20270216&duration=4&price_max=999999&searchtype=PA&code_ag=wes&language=en&nb_rooms=1&nb_adult_forf=2&nb_adult=2&nb_child_forf=0&nb_child=0&alias=wes&occupancy=D",
+    "checkedAt": "2026-12-06T01:55:29-05:00",
+    "mealPlan": "All Inclusive"
+   },
+   "flightDetails": {
+    "airline": "WestJet (package via WestJet Vacations)",
+    "out": "Tue Feb 16 YYZ to POP, times not shown on results page",
+    "back": "Sat Feb 20 POP to YYZ, times not shown on results page",
+    "bags": "WestJet Vacations results page says 'Additional bag or service fees may apply'; checked bag allowance not verified"
+   },
+   "images": [
+    {
+     "url": "img/viva-heavens-wjv-direct-feb16-4n-1.jpg",
+     "caption": "Beach and resort aerial",
+     "credit": "transat.com hotel page (wcm.transat.com CDN)",
+     "verified": true
+    },
+    {
+     "url": "img/viva-heavens-wjv-direct-feb16-4n-2.jpg",
+     "caption": "Resort and Playa Dorada coast aerial",
+     "credit": "transat.com hotel page (wcm.transat.com CDN)",
+     "verified": true
+    },
+    {
+     "url": "img/viva-heavens-wjv-direct-feb16-4n-3.jpg",
+     "caption": "Pool bar",
+     "credit": "transat.com hotel page (wcm.transat.com CDN)",
+     "verified": true
+    }
+   ],
+   "ratings": [
+    {
+     "source": "TripAdvisor (score shown on transat.com results card)",
+     "score": 4.3,
+     "scale": 5,
+     "count": 3710,
+     "url": "https://www.transat.com/en-CA/hotels/viva-heavens-by-wyndham"
+    },
+    {
+     "source": "Expedia",
+     "score": 7.6,
+     "scale": 10,
+     "count": 1003,
+     "url": "https://www.expedia.ca/Puerto-Plata-Hotels-Viva-Wyndham-V-Heavens-All-Inclusive-Resort.h11936647.Hotel-Information"
+    }
+   ],
+   "pros": [
+    "Cheapest WestJet Vacations DR package inside the window",
+    "Feb 16 is the cheapest departure day on WJV; Feb 14 is $170 pp more",
+    "4 star, 3,700 TripAdvisor reviews at 4.3"
+   ],
+   "cons": [
+    "CA$744 over target",
+    "Flight times not shown until hotel selection step",
+    "Feb 18 departure is cheaper ($1,352 pp) but ends Feb 22, outside the window"
+   ],
+   "notes": [
+    "Flights: WestJet (package via WestJet Vacations), out Tue Feb 16 YYZ to POP, times not shown on results page, back Sat Feb 20 POP to YYZ, times not shown on results page, bags: WestJet Vacations results page says 'Additional bag or service fees may apply'; checked bag allowance not verified",
+    "Alternate dates shown on the page (per adult): Feb 14 $1,592, Feb 15 $1,482, Feb 16 $1,422, Feb 17 $1,532",
+    "redtag earlier today showed the same hotel via WestJet Vacations at CA$2,824 for Feb 16",
+    "Tourist tax: Dominican Republic: no tourist card or entry fee line on the package price; Canadians complete the free DR e-ticket form online before travel"
+   ],
+   "bookingUrl": "https://vacationbookings.westjet.com/cgi-bin/handler.cgi?gateway_dep=YYZ&dest_dep=POP&date_dep=20270216&duration=4&price_max=999999&searchtype=PA&code_ag=wes&language=en&nb_rooms=1&nb_adult_forf=2&nb_adult=2&nb_child_forf=0&nb_child=0&alias=wes&occupancy=D",
+   "researchRound": 2,
+   "totalCAD": 2844,
+   "budget": {
+    "stayOverCAD": 744,
+    "flightsOverCAD": 0,
+    "totalOverCAD": 744,
+    "underBoth": false,
+    "combinedOnly": true
+   }
+  },
+  {
    "id": "bluebay-villas-doradas-westjet-feb16-4n",
    "type": "package",
    "name": "BlueBay Villas Doradas, adults only (WestJet Vacations package via redtag)",
@@ -3730,6 +5916,128 @@
     "combinedOnly": true
    },
    "includes": "all-inclusive"
+  },
+  {
+   "type": "package",
+   "country": "Dominican Republic",
+   "region": "Caribbean",
+   "gatewayAirport": "YYZ",
+   "includes": "all-inclusive",
+   "flights": null,
+   "flightsIncluded": true,
+   "transfersIncluded": null,
+   "touristTax": "Dominican Republic: no tourist card or entry fee line on the package price; Canadians complete the free DR e-ticket form online before travel",
+   "notVerified": [],
+   "id": "bluebay-villas-doradas-wjv-direct-feb16-4n",
+   "name": "BlueBay Villas Doradas, adults only (WestJet Vacations direct package)",
+   "operator": "WestJet Vacations",
+   "seller": "westjetvacations.com",
+   "destination": "Playa Dorada, Puerto Plata, Dominican Republic",
+   "startDate": "2027-02-16",
+   "endDate": "2027-02-20",
+   "nights": 4,
+   "adultsOnly": true,
+   "stay": {
+    "priceCAD": 2904,
+    "priceOriginal": 2904,
+    "currency": "CAD",
+    "fxRate": null,
+    "roomType": "Lowest room, All Inclusive ($1,452 per adult incl. taxes)",
+    "includes": [
+     "round trip flights from YYZ",
+     "hotel 4 nights",
+     "all inclusive meals and drinks",
+     "taxes and fees (page states taxes and fees included)"
+    ],
+    "hiddenCosts": [
+     {
+      "label": "WestJet Vacations results page says 'Additional bag or service fees may apply'; checked bag allowance not verified",
+      "amountCAD": null,
+      "mandatory": false,
+      "includedInPriceCAD": null
+     },
+     {
+      "label": "Resort fee: none shown on the seller page; not verified with the hotel",
+      "amountCAD": null,
+      "mandatory": false,
+      "includedInPriceCAD": null
+     }
+    ],
+    "priceCADAllIn": 2904,
+    "source": "vacationbookings.westjet.com",
+    "url": "https://vacationbookings.westjet.com/cgi-bin/handler.cgi?gateway_dep=YYZ&dest_dep=POP&date_dep=20270216&duration=4&price_max=999999&searchtype=PA&code_ag=wes&language=en&nb_rooms=1&nb_adult_forf=2&nb_adult=2&nb_child_forf=0&nb_child=0&alias=wes&occupancy=D",
+    "checkedAt": "2026-12-06T01:55:29-05:00",
+    "mealPlan": "All Inclusive"
+   },
+   "flightDetails": {
+    "airline": "WestJet (package via WestJet Vacations)",
+    "out": "Tue Feb 16 YYZ to POP, times not shown on results page",
+    "back": "Sat Feb 20 POP to YYZ, times not shown on results page",
+    "bags": "WestJet Vacations results page says 'Additional bag or service fees may apply'; checked bag allowance not verified"
+   },
+   "images": [
+    {
+     "url": "img/bluebay-villas-doradas-wjv-direct-feb16-4n-1.jpg",
+     "caption": "Resort aerial with bay",
+     "credit": "transat.com hotel page (wcm.transat.com CDN)",
+     "verified": true
+    },
+    {
+     "url": "img/bluebay-villas-doradas-wjv-direct-feb16-4n-2.jpg",
+     "caption": "Pools from above",
+     "credit": "transat.com hotel page (wcm.transat.com CDN)",
+     "verified": true
+    },
+    {
+     "url": "img/bluebay-villas-doradas-wjv-direct-feb16-4n-3.jpg",
+     "caption": "Spa lounge",
+     "credit": "transat.com hotel page (wcm.transat.com CDN)",
+     "verified": true
+    }
+   ],
+   "ratings": [
+    {
+     "source": "Expedia",
+     "score": 7.6,
+     "scale": 10,
+     "count": 1000,
+     "url": "https://www.expedia.ca/Puerto-Plata-Hotels-BlueBay-Villas-Doradas-Adults-Only-All-Inclusive.h1339973.Hotel-Information"
+    },
+    {
+     "source": "WestJet Vacations star rating",
+     "score": 4,
+     "scale": 5,
+     "count": null,
+     "url": "https://vacationbookings.westjet.com/cgi-bin/handler.cgi?gateway_dep=YYZ&dest_dep=POP&date_dep=20270216&duration=4&price_max=999999&searchtype=PA&code_ag=wes&language=en&nb_rooms=1&nb_adult_forf=2&nb_adult=2&nb_child_forf=0&nb_child=0&alias=wes&occupancy=D"
+    }
+   ],
+   "pros": [
+    "Adults only, the cheapest adults only DR package found today",
+    "Playa Dorada beach, golf course next door",
+    "Only CA$60 more than Viva Heavens on the same dates"
+   ],
+   "cons": [
+    "CA$804 over target",
+    "No TripAdvisor score captured today (Transat does not sell it)",
+    "Smaller resort, fewer restaurants than the big chains"
+   ],
+   "notes": [
+    "Flights: WestJet (package via WestJet Vacations), out Tue Feb 16 YYZ to POP, times not shown on results page, back Sat Feb 20 POP to YYZ, times not shown on results page, bags: WestJet Vacations results page says 'Additional bag or service fees may apply'; checked bag allowance not verified",
+    "Transat hotel page describes it as a comfortable adults-only resort",
+    "Only Feb 16, 17 and 18 departures shown on WJV for this hotel",
+    "Tourist tax: Dominican Republic: no tourist card or entry fee line on the package price; Canadians complete the free DR e-ticket form online before travel",
+    "Adults only resort."
+   ],
+   "bookingUrl": "https://vacationbookings.westjet.com/cgi-bin/handler.cgi?gateway_dep=YYZ&dest_dep=POP&date_dep=20270216&duration=4&price_max=999999&searchtype=PA&code_ag=wes&language=en&nb_rooms=1&nb_adult_forf=2&nb_adult=2&nb_child_forf=0&nb_child=0&alias=wes&occupancy=D",
+   "researchRound": 2,
+   "totalCAD": 2904,
+   "budget": {
+    "stayOverCAD": 804,
+    "flightsOverCAD": 0,
+    "totalOverCAD": 804,
+    "underBoth": false,
+    "combinedOnly": true
+   }
   },
   {
    "id": "emotions-hodelpa-puerto-plata-transat-feb15-4n",
@@ -3841,6 +6149,249 @@
     "combinedOnly": true
    },
    "includes": "all-inclusive"
+  },
+  {
+   "type": "package",
+   "country": "Dominican Republic",
+   "region": "Caribbean",
+   "gatewayAirport": "YYZ",
+   "includes": "all-inclusive",
+   "flights": null,
+   "flightsIncluded": true,
+   "transfersIncluded": null,
+   "touristTax": "Dominican Republic: no tourist card or entry fee line on the package price; Canadians complete the free DR e-ticket form online before travel",
+   "notVerified": [
+    "Expedia property URL for Emotions not opened directly"
+   ],
+   "id": "emotions-hodelpa-pop-wjv-direct-feb15-4n",
+   "name": "Emotions by Hodelpa Puerto Plata (WestJet Vacations direct package)",
+   "operator": "WestJet Vacations",
+   "seller": "westjetvacations.com",
+   "destination": "Playa Dorada, Puerto Plata, Dominican Republic",
+   "startDate": "2027-02-15",
+   "endDate": "2027-02-19",
+   "nights": 4,
+   "adultsOnly": false,
+   "stay": {
+    "priceCAD": 3004,
+    "priceOriginal": 3004,
+    "currency": "CAD",
+    "fxRate": null,
+    "roomType": "Lowest room, All Inclusive ($1,502 per adult incl. taxes)",
+    "includes": [
+     "round trip flights from YYZ",
+     "hotel 4 nights",
+     "all inclusive meals and drinks",
+     "taxes and fees (page states taxes and fees included)"
+    ],
+    "hiddenCosts": [
+     {
+      "label": "WestJet Vacations results page says 'Additional bag or service fees may apply'; checked bag allowance not verified",
+      "amountCAD": null,
+      "mandatory": false,
+      "includedInPriceCAD": null
+     },
+     {
+      "label": "Resort fee: none shown on the seller page; not verified with the hotel",
+      "amountCAD": null,
+      "mandatory": false,
+      "includedInPriceCAD": null
+     }
+    ],
+    "priceCADAllIn": 3004,
+    "source": "vacationbookings.westjet.com",
+    "url": "https://vacationbookings.westjet.com/cgi-bin/handler.cgi?gateway_dep=YYZ&dest_dep=POP&date_dep=20270215&duration=4&price_max=999999&searchtype=PA&code_ag=wes&language=en&nb_rooms=1&nb_adult_forf=2&nb_adult=2&nb_child_forf=0&nb_child=0&alias=wes&occupancy=D",
+    "checkedAt": "2026-12-06T01:54:26-05:00",
+    "mealPlan": "All Inclusive"
+   },
+   "flightDetails": {
+    "airline": "WestJet (package via WestJet Vacations)",
+    "out": "Mon Feb 15 YYZ to POP, times not shown on results page",
+    "back": "Fri Feb 19 POP to YYZ, times not shown on results page",
+    "bags": "WestJet Vacations results page says 'Additional bag or service fees may apply'; checked bag allowance not verified"
+   },
+   "images": [
+    {
+     "url": "img/emotions-hodelpa-pop-wjv-direct-feb15-4n-1.jpg",
+     "caption": "Resort and beach aerial",
+     "credit": "transat.com hotel page (wcm.transat.com CDN)",
+     "verified": true
+    },
+    {
+     "url": "img/emotions-hodelpa-pop-wjv-direct-feb15-4n-2.jpg",
+     "caption": "Beach aerial",
+     "credit": "transat.com hotel page (wcm.transat.com CDN)",
+     "verified": true
+    },
+    {
+     "url": "img/emotions-hodelpa-pop-wjv-direct-feb15-4n-3.jpg",
+     "caption": "Kids club room",
+     "credit": "transat.com hotel page (wcm.transat.com CDN)",
+     "verified": true
+    }
+   ],
+   "ratings": [
+    {
+     "source": "TripAdvisor (score shown on transat.com results card)",
+     "score": 4.5,
+     "scale": 5,
+     "count": 4366,
+     "url": "https://www.transat.com/en-CA/hotels/emotions-by-hodelpa-puerto-plata"
+    },
+    {
+     "source": "Expedia",
+     "score": 7.8,
+     "scale": 10,
+     "count": 1140,
+     "url": "https://www.expedia.ca/Puerto-Plata-Hotels-Emotions-By-Hodelpa-Puerto-Plata.Hotel-Information"
+    }
+   ],
+   "pros": [
+    "Highest TripAdvisor score of the Puerto Plata set (4.5, 4,366 reviews)",
+    "4.5 star on WJV, modern rooms",
+    "Same price Feb 15 and Feb 16 on WJV"
+   ],
+   "cons": [
+    "CA$904 over target",
+    "Transat sells it for CA$2,938 on Feb 15, cheaper than WJV",
+    "Family oriented, kids club"
+   ],
+   "notes": [
+    "Flights: WestJet (package via WestJet Vacations), out Mon Feb 15 YYZ to POP, times not shown on results page, back Fri Feb 19 POP to YYZ, times not shown on results page, bags: WestJet Vacations results page says 'Additional bag or service fees may apply'; checked bag allowance not verified",
+    "Transat direct Feb 15 to 19 price for 2: CA$2,938 (checked 01:52 EST), so book Transat if choosing this hotel",
+    "Expedia rating link: Expedia card link redirected to login; URL above is the property slug seen in the card",
+    "Tourist tax: Dominican Republic: no tourist card or entry fee line on the package price; Canadians complete the free DR e-ticket form online before travel"
+   ],
+   "bookingUrl": "https://vacationbookings.westjet.com/cgi-bin/handler.cgi?gateway_dep=YYZ&dest_dep=POP&date_dep=20270215&duration=4&price_max=999999&searchtype=PA&code_ag=wes&language=en&nb_rooms=1&nb_adult_forf=2&nb_adult=2&nb_child_forf=0&nb_child=0&alias=wes&occupancy=D",
+   "researchRound": 2,
+   "totalCAD": 3004,
+   "budget": {
+    "stayOverCAD": 904,
+    "flightsOverCAD": 0,
+    "totalOverCAD": 904,
+    "underBoth": false,
+    "combinedOnly": true
+   }
+  },
+  {
+   "type": "package",
+   "country": "Dominican Republic",
+   "region": "Caribbean",
+   "gatewayAirport": "YYZ",
+   "includes": "all-inclusive",
+   "flights": null,
+   "flightsIncluded": true,
+   "transfersIncluded": null,
+   "touristTax": "Dominican Republic: no tourist card or entry fee line on the package price; Canadians complete the free DR e-ticket form online before travel",
+   "notVerified": [],
+   "id": "vh-gran-ventana-transat-direct-feb15-4n",
+   "name": "VH Gran Ventana Beach Resort (Transat direct package)",
+   "operator": "Transat",
+   "seller": "transat.com",
+   "destination": "Playa Dorada, Puerto Plata, Dominican Republic",
+   "startDate": "2027-02-15",
+   "endDate": "2027-02-19",
+   "nights": 4,
+   "adultsOnly": false,
+   "stay": {
+    "priceCAD": 3018,
+    "priceOriginal": 3018,
+    "currency": "CAD",
+    "fxRate": null,
+    "roomType": "Lowest room shown, All Inclusive ($1,509 per adult, total $3,018)",
+    "includes": [
+     "round trip flights from YYZ",
+     "hotel 4 nights",
+     "all inclusive meals and drinks",
+     "taxes and fees (page states taxes and fees included)"
+    ],
+    "hiddenCosts": [
+     {
+      "label": "Transat package fare: checked bag allowance not shown on results page, bag allowance not verified",
+      "amountCAD": null,
+      "mandatory": false,
+      "includedInPriceCAD": null
+     },
+     {
+      "label": "Resort fee: none shown on the seller page; not verified with the hotel",
+      "amountCAD": null,
+      "mandatory": false,
+      "includedInPriceCAD": null
+     }
+    ],
+    "priceCADAllIn": 3018,
+    "source": "transat.com",
+    "url": "https://www.transat.com/en-CA/Results?search=package&origin=YYZ&dest=Country-DO&date=2027-02-15&duration=4&pax=2-0-0-0-0",
+    "checkedAt": "2026-12-06T01:52:31-05:00",
+    "mealPlan": "All Inclusive"
+   },
+   "flightDetails": {
+    "airline": "Air Transat",
+    "out": "Mon Feb 15, 7:10 AM YYZ to POP",
+    "back": "Fri Feb 19, 1:50 PM POP to YYZ",
+    "bags": "Transat package fare: checked bag allowance not shown on results page, bag allowance not verified"
+   },
+   "images": [
+    {
+     "url": "img/vh-gran-ventana-transat-direct-feb15-4n-1.jpg",
+     "caption": "Resort pool and coast aerial",
+     "credit": "transat.com hotel page (wcm.transat.com CDN)",
+     "verified": true
+    },
+    {
+     "url": "img/vh-gran-ventana-transat-direct-feb15-4n-2.jpg",
+     "caption": "Beach loungers aerial",
+     "credit": "transat.com hotel page (wcm.transat.com CDN)",
+     "verified": true
+    },
+    {
+     "url": "img/vh-gran-ventana-transat-direct-feb15-4n-3.jpg",
+     "caption": "Vintage lounge",
+     "credit": "transat.com hotel page (wcm.transat.com CDN)",
+     "verified": true
+    }
+   ],
+   "ratings": [
+    {
+     "source": "TripAdvisor (score shown on transat.com results card)",
+     "score": 4.2,
+     "scale": 5,
+     "count": 8418,
+     "url": "https://www.transat.com/en-CA/hotels/vh-gran-ventana-beach-resort"
+    },
+    {
+     "source": "Expedia",
+     "score": 8,
+     "scale": 10,
+     "count": 1000,
+     "url": "https://www.expedia.ca/Puerto-Plata-Hotels-VH-Gran-Ventana-Beach-Resort-All-Inclusive.h1066599.Hotel-Information"
+    }
+   ],
+   "pros": [
+    "Best Expedia score of the Puerto Plata set (8.0/10)",
+    "8,400 TripAdvisor reviews at 4.2, a known quantity",
+    "Playa Dorada beach, central location"
+   ],
+   "cons": [
+    "CA$918 over target",
+    "WJV sells it for CA$3,084, Transat is the cheaper seller",
+    "Older resort, reviews mention wear"
+   ],
+   "notes": [
+    "Flights: Air Transat, out Mon Feb 15, 7:10 AM YYZ to POP, back Fri Feb 19, 1:50 PM POP to YYZ, bags: Transat package fare: checked bag allowance not shown on results page, bag allowance not verified",
+    "New hotel not in the earlier redtag list",
+    "Tourist tax: Dominican Republic: no tourist card or entry fee line on the package price; Canadians complete the free DR e-ticket form online before travel"
+   ],
+   "bookingUrl": "https://www.transat.com/en-CA/Results?search=package&origin=YYZ&dest=Country-DO&date=2027-02-15&duration=4&pax=2-0-0-0-0",
+   "researchRound": 2,
+   "totalCAD": 3018,
+   "budget": {
+    "stayOverCAD": 918,
+    "flightsOverCAD": 0,
+    "totalOverCAD": 918,
+    "underBoth": false,
+    "combinedOnly": true
+   }
   },
   {
    "id": "senator-puerto-plata-transat-feb15-4n",
@@ -3957,6 +6508,239 @@
     "combinedOnly": true
    },
    "includes": "all-inclusive"
+  },
+  {
+   "type": "package",
+   "country": "Dominican Republic",
+   "region": "Caribbean",
+   "gatewayAirport": "YYZ",
+   "includes": "all-inclusive",
+   "flights": null,
+   "flightsIncluded": true,
+   "transfersIncluded": null,
+   "touristTax": "Dominican Republic: no tourist card or entry fee line on the package price; Canadians complete the free DR e-ticket form online before travel",
+   "notVerified": [],
+   "id": "vik-arena-blanca-transat-direct-feb16-4n",
+   "name": "VIK hotel Arena Blanca (Transat direct package)",
+   "operator": "Transat",
+   "seller": "transat.com",
+   "destination": "Bavaro, Punta Cana, Dominican Republic",
+   "startDate": "2027-02-16",
+   "endDate": "2027-02-20",
+   "nights": 4,
+   "adultsOnly": false,
+   "stay": {
+    "priceCAD": 3198,
+    "priceOriginal": 3198,
+    "currency": "CAD",
+    "fxRate": null,
+    "roomType": "Lowest room shown, All Inclusive ($1,599 per adult, total $3,198)",
+    "includes": [
+     "round trip flights from YYZ",
+     "hotel 4 nights",
+     "all inclusive meals and drinks",
+     "taxes and fees (page states taxes and fees included)"
+    ],
+    "hiddenCosts": [
+     {
+      "label": "Transat package fare: checked bag allowance not shown on results page, bag allowance not verified",
+      "amountCAD": null,
+      "mandatory": false,
+      "includedInPriceCAD": null
+     },
+     {
+      "label": "Resort fee: none shown on the seller page; not verified with the hotel",
+      "amountCAD": null,
+      "mandatory": false,
+      "includedInPriceCAD": null
+     }
+    ],
+    "priceCADAllIn": 3198,
+    "source": "transat.com",
+    "url": "https://www.transat.com/en-CA/Results?search=package&origin=YYZ&dest=Country-DO&date=2027-02-16&duration=4&pax=2-0-0-0-0",
+    "checkedAt": "2026-12-06T01:52:52-05:00",
+    "mealPlan": "All Inclusive"
+   },
+   "flightDetails": {
+    "airline": "Air Transat",
+    "out": "Tue Feb 16, 2:00 PM YYZ to PUJ",
+    "back": "Sat Feb 20, 9:25 PM PUJ to YYZ",
+    "bags": "Transat package fare: checked bag allowance not shown on results page, bag allowance not verified"
+   },
+   "images": [
+    {
+     "url": "img/vik-arena-blanca-transat-direct-feb16-4n-1.jpg",
+     "caption": "Main pool",
+     "credit": "transat.com hotel page (wcm.transat.com CDN)",
+     "verified": true
+    },
+    {
+     "url": "img/vik-arena-blanca-transat-direct-feb16-4n-2.jpg",
+     "caption": "Kids area by the beach",
+     "credit": "transat.com hotel page (wcm.transat.com CDN)",
+     "verified": true
+    },
+    {
+     "url": "img/vik-arena-blanca-transat-direct-feb16-4n-3.jpg",
+     "caption": "Resort pools and beach aerial",
+     "credit": "transat.com hotel page (wcm.transat.com CDN)",
+     "verified": true
+    }
+   ],
+   "ratings": [
+    {
+     "source": "TripAdvisor (score shown on transat.com results card)",
+     "score": 3.6,
+     "scale": 5,
+     "count": 4407,
+     "url": "https://www.transat.com/en-CA/hotels/vik-hotel-arena-blanca"
+    },
+    {
+     "source": "Expedia",
+     "score": 7.2,
+     "scale": 10,
+     "count": 402,
+     "url": "https://www.expedia.ca/Punta-Cana-Hotels-VIK-Hotel-Arena-Blanca.h1109463.Hotel-Information"
+    }
+   ],
+   "pros": [
+    "Cheapest Punta Cana 4 night package from any seller today",
+    "Bavaro beach, 25 km from PUJ",
+    "Afternoon flights, no 5 AM airport run"
+   ],
+   "cons": [
+    "CA$1,098 over target",
+    "TripAdvisor 3.6 is the lowest of this set",
+    "Late 9:25 PM return lands past midnight"
+   ],
+   "notes": [
+    "Flights: Air Transat, out Tue Feb 16, 2:00 PM YYZ to PUJ, back Sat Feb 20, 9:25 PM PUJ to YYZ, bags: Transat package fare: checked bag allowance not shown on results page, bag allowance not verified",
+    "Feb 14 to 18 is CA$3,238 and Feb 13 to 17 is CA$3,358 on Transat for the same hotel",
+    "Sunwing PUJ 4 day packages start at CA$4,330 for 2, WJV at CA$3,804, so Transat is the PUJ price leader",
+    "Tourist tax: Dominican Republic: no tourist card or entry fee line on the package price; Canadians complete the free DR e-ticket form online before travel"
+   ],
+   "bookingUrl": "https://www.transat.com/en-CA/Results?search=package&origin=YYZ&dest=Country-DO&date=2027-02-16&duration=4&pax=2-0-0-0-0",
+   "researchRound": 2,
+   "totalCAD": 3198,
+   "budget": {
+    "stayOverCAD": 1098,
+    "flightsOverCAD": 0,
+    "totalOverCAD": 1098,
+    "underBoth": false,
+    "combinedOnly": true
+   }
+  },
+  {
+   "type": "package",
+   "region": "Caribbean",
+   "gatewayAirport": "YYZ",
+   "flights": null,
+   "flightsIncluded": true,
+   "includes": "all-inclusive",
+   "transfersIncluded": true,
+   "touristTax": "Jamaica departure tax is built into Canadian airfare; page did not mention any extra tax",
+   "notVerified": [
+    "Flight times",
+    "Checked bag allowance"
+   ],
+   "notes": [
+    "Flights: Air Transat, out Feb 14, 2027 YYZ to MBJ, times not shown, back Feb 18, 2027 MBJ to YYZ, times not shown, bags: bag allowance not verified",
+    "Same hotel Feb 16 to 20 via Air Canada Vacations was CA$1,793 pp (CA$3,586 for 2) on the Feb 16 search",
+    "Airport transfers included.",
+    "Tourist tax: Jamaica departure tax is built into Canadian airfare; page did not mention any extra tax"
+   ],
+   "id": "seagarden-montego-bay-4n-feb14-transat",
+   "name": "SeaGarden Beach Resort (Transat package via redtag.ca)",
+   "operator": "Transat",
+   "seller": "redtag.ca",
+   "destination": "Montego Bay",
+   "country": "Jamaica",
+   "startDate": "2027-02-14",
+   "endDate": "2027-02-18",
+   "nights": 4,
+   "adultsOnly": false,
+   "stay": {
+    "priceCAD": 3218,
+    "priceOriginal": 3218,
+    "currency": "CAD",
+    "fxRate": null,
+    "roomType": "Standard room 2 double, All Inclusive",
+    "includes": [
+     "flights",
+     "hotel",
+     "all inclusive meals and drinks",
+     "airport transfers",
+     "taxes and fees"
+    ],
+    "hiddenCosts": [],
+    "priceCADAllIn": 3218,
+    "source": "redtag.ca",
+    "url": "https://secure-res.redtag.ca/vacations/search?dest_dep=18%2C1843%2C4244%2C1341882%2C1341400&sentdest=Jamaica&gateway_dep=yyz%2Cytz&remember_dep=Toronto&date=20270214&duration=4days&dura_name=4%20days&numberOfRooms=1&numberOfAdults=2&numberOfChildren=0&all_inclusive=y&date_format=Ymd",
+    "checkedAt": "2026-12-06T01:47:00-05:00",
+    "mealPlan": "All Inclusive"
+   },
+   "flightDetails": {
+    "airline": "Air Transat",
+    "out": "Feb 14, 2027 YYZ to MBJ, times not shown",
+    "back": "Feb 18, 2027 MBJ to YYZ, times not shown",
+    "bags": "bag allowance not verified"
+   },
+   "images": [
+    {
+     "url": "img/seagarden-montego-bay-4n-feb14-transat-1.jpg",
+     "caption": "Overwater gazebo and swimming cove",
+     "credit": "seagardenjamaica.com",
+     "verified": true
+    },
+    {
+     "url": "img/seagarden-montego-bay-4n-feb14-transat-2.jpg",
+     "caption": "Great house and gardens",
+     "credit": "seagardenjamaica.com",
+     "verified": true
+    },
+    {
+     "url": "img/seagarden-montego-bay-4n-feb14-transat-3.jpg",
+     "caption": "Standard room, four poster bed",
+     "credit": "seagardenjamaica.com",
+     "verified": true
+    }
+   ],
+   "ratings": [
+    {
+     "source": "TripAdvisor",
+     "score": 3.7,
+     "scale": 5,
+     "count": 1086,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g147311-d155359-Reviews-SeaGarden_Beach_Resort-Montego_Bay_Saint_James_Parish_Jamaica.html"
+    },
+    {
+     "source": "Google",
+     "score": 3.9,
+     "scale": 5,
+     "count": 2846,
+     "url": "https://www.google.com/search?q=SeaGarden+Beach+Resort+Montego+Bay"
+    }
+   ],
+   "pros": [
+    "Cheapest 4 night all-inclusive in Jamaica for the window, CA$3,218 for 2",
+    "5 minutes from MBJ airport, short transfer",
+    "Small, quiet, colonial style property with its own swimming cove"
+   ],
+   "cons": [
+    "About CA$1,100 over the CA$2,100 target",
+    "Older 3 star property, ratings 3.7 to 3.9",
+    "Leaves Sunday of Family Day weekend, the priciest departure days"
+   ],
+   "bookingUrl": "https://secure-res.redtag.ca/vacations/search?dest_dep=18%2C1843%2C4244%2C1341882%2C1341400&sentdest=Jamaica&gateway_dep=yyz%2Cytz&remember_dep=Toronto&date=20270214&duration=4days&dura_name=4%20days&numberOfRooms=1&numberOfAdults=2&numberOfChildren=0&all_inclusive=y&date_format=Ymd",
+   "researchRound": 2,
+   "totalCAD": 3218,
+   "budget": {
+    "stayOverCAD": 1118,
+    "flightsOverCAD": 0,
+    "totalOverCAD": 1118,
+    "underBoth": false,
+    "combinedOnly": true
+   }
   },
   {
    "id": "sunscape-coco-punta-cana-transat-feb16-4n",
@@ -4178,6 +6962,341 @@
     "combinedOnly": true
    },
    "includes": "all-inclusive"
+  },
+  {
+   "type": "package",
+   "region": "Caribbean",
+   "gatewayAirport": "YYZ",
+   "flights": null,
+   "flightsIncluded": true,
+   "includes": "all-inclusive",
+   "transfersIncluded": true,
+   "touristTax": "Bahamas departure tax is normally built into the airfare; page did not mention any extra tax",
+   "notVerified": [
+    "Flight times",
+    "Checked bag allowance"
+   ],
+   "notes": [
+    "Flights: Air Transat, out Feb 15, 2027 YYZ to NAS, times not shown, back Feb 19, 2027 NAS to YYZ, times not shown, bags: bag allowance not verified",
+    "Other Bahamas 4 night AI prices Feb 15: Riu Palace Paradise Island CA$2,150 pp, Warwick Paradise Island CA$2,160 pp, Sandals Royal Bahamian CA$3,288 pp",
+    "Airport transfers included.",
+    "Tourist tax: Bahamas departure tax is normally built into the airfare; page did not mention any extra tax"
+   ],
+   "id": "breezes-bahamas-4n-feb15-transat",
+   "name": "Breezes Resort and Spa Bahamas, 14+ (Transat package via redtag.ca)",
+   "operator": "Transat",
+   "seller": "redtag.ca",
+   "destination": "Nassau, Cable Beach",
+   "country": "Bahamas",
+   "startDate": "2027-02-15",
+   "endDate": "2027-02-19",
+   "nights": 4,
+   "adultsOnly": false,
+   "stay": {
+    "priceCAD": 3518,
+    "priceOriginal": 3518,
+    "currency": "CAD",
+    "fxRate": null,
+    "roomType": "Partial oceanview room, All Inclusive",
+    "includes": [
+     "flights",
+     "hotel",
+     "all inclusive meals and drinks",
+     "airport transfers",
+     "taxes and fees"
+    ],
+    "hiddenCosts": [],
+    "priceCADAllIn": 3518,
+    "source": "redtag.ca",
+    "url": "https://secure-res.redtag.ca/vacations/search?dest_dep=182%2C26%2C25%2C188&sentdest=Bahamas&gateway_dep=yyz%2Cytz&remember_dep=Toronto&date=20270215&duration=4days&dura_name=4%20days&numberOfRooms=1&numberOfAdults=2&numberOfChildren=0&all_inclusive=y&date_format=Ymd",
+    "checkedAt": "2026-12-06T01:58:00-05:00",
+    "mealPlan": "All Inclusive"
+   },
+   "flightDetails": {
+    "airline": "Air Transat",
+    "out": "Feb 15, 2027 YYZ to NAS, times not shown",
+    "back": "Feb 19, 2027 NAS to YYZ, times not shown",
+    "bags": "bag allowance not verified"
+   },
+   "images": [
+    {
+     "url": "img/breezes-bahamas-4n-feb15-transat-1.jpg",
+     "caption": "Main pool with Cable Beach behind",
+     "credit": "breezes.com",
+     "verified": true
+    },
+    {
+     "url": "img/breezes-bahamas-4n-feb15-transat-2.jpg",
+     "caption": "Partial ocean view room",
+     "credit": "breezes.com",
+     "verified": true
+    },
+    {
+     "url": "img/breezes-bahamas-4n-feb15-transat-3.jpg",
+     "caption": "Swim up pool bar",
+     "credit": "breezes.com",
+     "verified": true
+    }
+   ],
+   "ratings": [
+    {
+     "source": "TripAdvisor",
+     "score": 3.9,
+     "scale": 5,
+     "count": 11225,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g147416-d147627-Reviews-Breezes_Resort_Spa_All_Inclusive-Nassau_New_Providence_Island_Bahamas.html"
+    },
+    {
+     "source": "Google",
+     "score": 3.8,
+     "scale": 5,
+     "count": 3260,
+     "url": "https://www.google.com/search?q=Breezes+Resort+Spa+Bahamas+Nassau"
+    }
+   ],
+   "pros": [
+    "Cheapest 4 night all-inclusive in the Bahamas for the window",
+    "Mon to Fri dates fit the window exactly",
+    "Transfers included"
+   ],
+   "cons": [
+    "CA$3,518 for 2, about CA$1,400 over target",
+    "14+ only, no kids; middling reviews",
+    "Only 4 all-inclusive packages exist in the Bahamas for 4 nights, so little choice"
+   ],
+   "bookingUrl": "https://secure-res.redtag.ca/vacations/search?dest_dep=182%2C26%2C25%2C188&sentdest=Bahamas&gateway_dep=yyz%2Cytz&remember_dep=Toronto&date=20270215&duration=4days&dura_name=4%20days&numberOfRooms=1&numberOfAdults=2&numberOfChildren=0&all_inclusive=y&date_format=Ymd",
+   "researchRound": 2,
+   "totalCAD": 3518,
+   "budget": {
+    "stayOverCAD": 1418,
+    "flightsOverCAD": 0,
+    "totalOverCAD": 1418,
+    "underBoth": false,
+    "combinedOnly": true
+   }
+  },
+  {
+   "type": "package",
+   "region": "Caribbean",
+   "gatewayAirport": "YYZ",
+   "flights": null,
+   "flightsIncluded": true,
+   "includes": "all-inclusive",
+   "transfersIncluded": true,
+   "touristTax": "Jamaica departure tax is built into Canadian airfare; page did not mention any extra tax",
+   "notVerified": [
+    "Flight times",
+    "Checked bag allowance"
+   ],
+   "notes": [
+    "Flights: Air Canada (Air Canada Vacations), out Feb 16, 2027 YYZ to MBJ, times not shown, back Feb 20, 2027 MBJ to YYZ, times not shown, bags: bag allowance not verified",
+    "Airport transfers included.",
+    "Tourist tax: Jamaica departure tax is built into Canadian airfare; page did not mention any extra tax"
+   ],
+   "id": "seagarden-montego-bay-4n-feb16-acv",
+   "name": "SeaGarden Beach Resort (Air Canada Vacations package via redtag.ca)",
+   "operator": "Air Canada Vacations",
+   "seller": "redtag.ca",
+   "destination": "Montego Bay",
+   "country": "Jamaica",
+   "startDate": "2027-02-16",
+   "endDate": "2027-02-20",
+   "nights": 4,
+   "adultsOnly": false,
+   "stay": {
+    "priceCAD": 3586,
+    "priceOriginal": 3586,
+    "currency": "CAD",
+    "fxRate": null,
+    "roomType": "Standard room, All Inclusive",
+    "includes": [
+     "flights",
+     "hotel",
+     "all inclusive meals and drinks",
+     "airport transfers",
+     "taxes and fees"
+    ],
+    "hiddenCosts": [],
+    "priceCADAllIn": 3586,
+    "source": "redtag.ca",
+    "url": "https://secure-res.redtag.ca/vacations/search?dest_dep=18%2C1843%2C4244%2C1341882%2C1341400&sentdest=Jamaica&gateway_dep=yyz%2Cytz&remember_dep=Toronto&date=20270216&duration=4days&dura_name=4%20days&numberOfRooms=1&numberOfAdults=2&numberOfChildren=0&all_inclusive=y&date_format=Ymd",
+    "checkedAt": "2026-12-06T01:49:00-05:00",
+    "mealPlan": "All Inclusive"
+   },
+   "flightDetails": {
+    "airline": "Air Canada (Air Canada Vacations)",
+    "out": "Feb 16, 2027 YYZ to MBJ, times not shown",
+    "back": "Feb 20, 2027 MBJ to YYZ, times not shown",
+    "bags": "bag allowance not verified"
+   },
+   "images": [
+    {
+     "url": "img/seagarden-montego-bay-4n-feb16-acv-1.jpg",
+     "caption": "Overwater gazebo and swimming cove",
+     "credit": "seagardenjamaica.com",
+     "verified": true
+    },
+    {
+     "url": "img/seagarden-montego-bay-4n-feb16-acv-2.jpg",
+     "caption": "Great house and gardens",
+     "credit": "seagardenjamaica.com",
+     "verified": true
+    },
+    {
+     "url": "img/seagarden-montego-bay-4n-feb16-acv-3.jpg",
+     "caption": "Standard room, four poster bed",
+     "credit": "seagardenjamaica.com",
+     "verified": true
+    }
+   ],
+   "ratings": [
+    {
+     "source": "TripAdvisor",
+     "score": 3.7,
+     "scale": 5,
+     "count": 1086,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g147311-d155359-Reviews-SeaGarden_Beach_Resort-Montego_Bay_Saint_James_Parish_Jamaica.html"
+    },
+    {
+     "source": "Google",
+     "score": 3.9,
+     "scale": 5,
+     "count": 2846,
+     "url": "https://www.google.com/search?q=SeaGarden+Beach+Resort+Montego+Bay"
+    }
+   ],
+   "pros": [
+    "Tue to Sat, avoids the Family Day weekend departure",
+    "Air Canada mainline flights",
+    "Transfers included"
+   ],
+   "cons": [
+    "CA$3,586 for 2, more than the Feb 14 Transat version",
+    "Older 3 star property",
+    "Still far above target"
+   ],
+   "bookingUrl": "https://secure-res.redtag.ca/vacations/search?dest_dep=18%2C1843%2C4244%2C1341882%2C1341400&sentdest=Jamaica&gateway_dep=yyz%2Cytz&remember_dep=Toronto&date=20270216&duration=4days&dura_name=4%20days&numberOfRooms=1&numberOfAdults=2&numberOfChildren=0&all_inclusive=y&date_format=Ymd",
+   "researchRound": 2,
+   "totalCAD": 3586,
+   "budget": {
+    "stayOverCAD": 1486,
+    "flightsOverCAD": 0,
+    "totalOverCAD": 1486,
+    "underBoth": false,
+    "combinedOnly": true
+   }
+  },
+  {
+   "type": "package",
+   "region": "Caribbean",
+   "gatewayAirport": "YYZ",
+   "flights": null,
+   "flightsIncluded": true,
+   "includes": "all-inclusive",
+   "transfersIncluded": true,
+   "touristTax": "Jamaica departure tax is built into Canadian airfare; page did not mention any extra tax",
+   "notVerified": [
+    "Flight times",
+    "Checked bag allowance"
+   ],
+   "notes": [
+    "Flights: WestJet (WestJet Vacations), out Feb 15, 2027 YYZ to MBJ, times not shown, back Feb 19, 2027 MBJ to YYZ, times not shown, bags: bag allowance not verified",
+    "Same resort Feb 14 to 18 via Transat was CA$1,919 pp; Feb 16 to 20 via WestJet Vacations CA$2,020 pp",
+    "Airport transfers included.",
+    "Tourist tax: Jamaica departure tax is built into Canadian airfare; page did not mention any extra tax"
+   ],
+   "id": "bahia-principe-explore-jamaica-4n-feb15-wjv",
+   "name": "Bahia Principe Explore Jamaica (WestJet Vacations package via redtag.ca)",
+   "operator": "WestJet Vacations",
+   "seller": "redtag.ca",
+   "destination": "Runaway Bay",
+   "country": "Jamaica",
+   "startDate": "2027-02-15",
+   "endDate": "2027-02-19",
+   "nights": 4,
+   "adultsOnly": false,
+   "stay": {
+    "priceCAD": 3644,
+    "priceOriginal": 3644,
+    "currency": "CAD",
+    "fxRate": null,
+    "roomType": "Deluxe junior suite double, All Inclusive",
+    "includes": [
+     "flights",
+     "hotel",
+     "all inclusive meals and drinks",
+     "airport transfers",
+     "taxes and fees"
+    ],
+    "hiddenCosts": [],
+    "priceCADAllIn": 3644,
+    "source": "redtag.ca",
+    "url": "https://secure-res.redtag.ca/vacations/search?dest_dep=18%2C1843%2C4244%2C1341882%2C1341400&sentdest=Jamaica&gateway_dep=yyz%2Cytz&remember_dep=Toronto&date=20270215&duration=4days&dura_name=4%20days&numberOfRooms=1&numberOfAdults=2&numberOfChildren=0&all_inclusive=y&date_format=Ymd",
+    "checkedAt": "2026-12-06T01:42:00-05:00",
+    "mealPlan": "All Inclusive"
+   },
+   "flightDetails": {
+    "airline": "WestJet (WestJet Vacations)",
+    "out": "Feb 15, 2027 YYZ to MBJ, times not shown",
+    "back": "Feb 19, 2027 MBJ to YYZ, times not shown",
+    "bags": "bag allowance not verified"
+   },
+   "images": [
+    {
+     "url": "img/bahia-principe-explore-jamaica-4n-feb15-wjv-1.jpg",
+     "caption": "Aerial of pools, main building and beach",
+     "credit": "bahia-principe.com",
+     "verified": true
+    },
+    {
+     "url": "img/bahia-principe-explore-jamaica-4n-feb15-wjv-2.jpg",
+     "caption": "Junior suite",
+     "credit": "bahia-principe.com",
+     "verified": true
+    },
+    {
+     "url": "img/bahia-principe-explore-jamaica-4n-feb15-wjv-3.jpg",
+     "caption": "Junior suite bathroom",
+     "credit": "bahia-principe.com",
+     "verified": true
+    }
+   ],
+   "ratings": [
+    {
+     "source": "Google",
+     "score": 4.5,
+     "scale": 5,
+     "count": 32289,
+     "url": "https://www.google.com/search?q=Bahia+Principe+Explore+Jamaica+Runaway+Bay"
+    },
+    {
+     "source": "TripAdvisor",
+     "score": 2,
+     "scale": 5,
+     "count": 3,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g147317-d629722-Reviews-Bahia_Principe_Explore_Jamaica-Runaway_Bay_Saint_Ann_Parish_Jamaica.html"
+    }
+   ],
+   "pros": [
+    "Cheapest 4 night package at a large 5 star style resort in Jamaica",
+    "Mon to Fri fits the window",
+    "Page showed Was CA$2,396, Save CA$573 per person"
+   ],
+   "cons": [
+    "CA$3,644 for 2, about CA$1,550 over target",
+    "Long transfer from MBJ (about 1.5 h)",
+    "Big resort, can feel crowded"
+   ],
+   "bookingUrl": "https://secure-res.redtag.ca/vacations/search?dest_dep=18%2C1843%2C4244%2C1341882%2C1341400&sentdest=Jamaica&gateway_dep=yyz%2Cytz&remember_dep=Toronto&date=20270215&duration=4days&dura_name=4%20days&numberOfRooms=1&numberOfAdults=2&numberOfChildren=0&all_inclusive=y&date_format=Ymd",
+   "researchRound": 2,
+   "totalCAD": 3644,
+   "budget": {
+    "stayOverCAD": 1544,
+    "flightsOverCAD": 0,
+    "totalOverCAD": 1544,
+    "underBoth": false,
+    "combinedOnly": true
+   }
   },
   {
    "type": "package",
@@ -4732,6 +7851,231 @@
    "includes": "all-inclusive"
   },
   {
+   "type": "package",
+   "region": "Caribbean",
+   "gatewayAirport": "YYZ",
+   "flights": null,
+   "flightsIncluded": true,
+   "includes": "all-inclusive",
+   "transfersIncluded": true,
+   "touristTax": "Bahamas departure tax is normally built into the airfare; page did not mention any extra tax",
+   "notVerified": [
+    "Flight times",
+    "Checked bag allowance"
+   ],
+   "notes": [
+    "Flights: Air Transat, out Feb 16, 2027 YYZ to NAS, times not shown on results page, back Feb 19, 2027 NAS to YYZ, times not shown, bags: bag allowance not verified",
+    "redtag best price finder showed Bahamas 3 day from CA$1,439 pp on Feb 15 but that row was not opened; Feb 16 Breezes CA$1,489 pp is the verified figure",
+    "Price is per adult x2, taxes and fees included, per the results page",
+    "Airport transfers included.",
+    "Tourist tax: Bahamas departure tax is normally built into the airfare; page did not mention any extra tax"
+   ],
+   "id": "breezes-bahamas-3n-feb16-transat",
+   "name": "Breezes Resort and Spa Bahamas, 14+ (Transat package via redtag.ca)",
+   "operator": "Transat",
+   "seller": "redtag.ca",
+   "destination": "Nassau, Cable Beach",
+   "country": "Bahamas",
+   "startDate": "2027-02-16",
+   "endDate": "2027-02-19",
+   "nights": 3,
+   "adultsOnly": false,
+   "stay": {
+    "priceCAD": 2978,
+    "priceOriginal": 2978,
+    "currency": "CAD",
+    "fxRate": null,
+    "roomType": "Partial oceanview room, All Inclusive",
+    "includes": [
+     "flights",
+     "hotel",
+     "all inclusive meals and drinks",
+     "airport transfers",
+     "taxes and fees"
+    ],
+    "hiddenCosts": [],
+    "priceCADAllIn": 2978,
+    "source": "redtag.ca",
+    "url": "https://secure-res.redtag.ca/vacations/search?dest_dep=182%2C26%2C25%2C188&sentdest=Bahamas&gateway_dep=yyz%2Cytz&remember_dep=Toronto&date=20270216&duration=3days&dura_name=3%20days&numberOfRooms=1&numberOfAdults=2&numberOfChildren=0&all_inclusive=y&date_format=Ymd",
+    "checkedAt": "2026-12-06T02:00:00-05:00",
+    "mealPlan": "All Inclusive"
+   },
+   "flightDetails": {
+    "airline": "Air Transat",
+    "out": "Feb 16, 2027 YYZ to NAS, times not shown on results page",
+    "back": "Feb 19, 2027 NAS to YYZ, times not shown",
+    "bags": "bag allowance not verified"
+   },
+   "images": [
+    {
+     "url": "img/breezes-bahamas-3n-feb16-transat-1.jpg",
+     "caption": "Main pool with Cable Beach behind",
+     "credit": "breezes.com",
+     "verified": true
+    },
+    {
+     "url": "img/breezes-bahamas-3n-feb16-transat-2.jpg",
+     "caption": "Partial ocean view room",
+     "credit": "breezes.com",
+     "verified": true
+    },
+    {
+     "url": "img/breezes-bahamas-3n-feb16-transat-3.jpg",
+     "caption": "Swim up pool bar",
+     "credit": "breezes.com",
+     "verified": true
+    }
+   ],
+   "ratings": [
+    {
+     "source": "TripAdvisor",
+     "score": 3.9,
+     "scale": 5,
+     "count": 11225,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g147416-d147627-Reviews-Breezes_Resort_Spa_All_Inclusive-Nassau_New_Providence_Island_Bahamas.html"
+    },
+    {
+     "source": "Google",
+     "score": 3.8,
+     "scale": 5,
+     "count": 3260,
+     "url": "https://www.google.com/search?q=Breezes+Resort+Spa+Bahamas+Nassau"
+    }
+   ],
+   "pros": [
+    "Cheapest all-inclusive package in this slice at CA$2,978 for 2",
+    "Right on Cable Beach, big pool, swim up bar",
+    "Transfers included, book with deposit offered"
+   ],
+   "cons": [
+    "Only 3 nights (fallback, not 4)",
+    "Still about CA$880 over the CA$2,100 target",
+    "Guests must be 14+, ratings are middling (3.8 to 3.9)"
+   ],
+   "bookingUrl": "https://secure-res.redtag.ca/vacations/search?dest_dep=182%2C26%2C25%2C188&sentdest=Bahamas&gateway_dep=yyz%2Cytz&remember_dep=Toronto&date=20270216&duration=3days&dura_name=3%20days&numberOfRooms=1&numberOfAdults=2&numberOfChildren=0&all_inclusive=y&date_format=Ymd",
+   "researchRound": 2,
+   "totalCAD": 2978,
+   "budget": {
+    "stayOverCAD": 878,
+    "flightsOverCAD": 0,
+    "totalOverCAD": 878,
+    "underBoth": false,
+    "combinedOnly": true
+   }
+  },
+  {
+   "type": "package",
+   "region": "Caribbean",
+   "gatewayAirport": "YYZ",
+   "flights": null,
+   "flightsIncluded": true,
+   "includes": "all-inclusive",
+   "transfersIncluded": true,
+   "touristTax": "Jamaica departure tax is built into Canadian airfare; page did not mention any extra tax",
+   "notVerified": [
+    "Flight times",
+    "Checked bag allowance"
+   ],
+   "notes": [
+    "Flights: WestJet (WestJet Vacations), out Feb 17, 2027 YYZ to MBJ, times not shown, back Feb 20, 2027 MBJ to YYZ, times not shown, bags: bag allowance not verified",
+    "Formerly Bahia Principe Grand Jamaica (rebranded Explore), the old TripAdvisor listing had 15k+ reviews",
+    "Airport transfers included.",
+    "Tourist tax: Jamaica departure tax is built into Canadian airfare; page did not mention any extra tax"
+   ],
+   "id": "bahia-principe-explore-jamaica-3n-feb17-wjv",
+   "name": "Bahia Principe Explore Jamaica (WestJet Vacations package via redtag.ca)",
+   "operator": "WestJet Vacations",
+   "seller": "redtag.ca",
+   "destination": "Runaway Bay",
+   "country": "Jamaica",
+   "startDate": "2027-02-17",
+   "endDate": "2027-02-20",
+   "nights": 3,
+   "adultsOnly": false,
+   "stay": {
+    "priceCAD": 3170,
+    "priceOriginal": 3170,
+    "currency": "CAD",
+    "fxRate": null,
+    "roomType": "Deluxe junior suite double, All Inclusive",
+    "includes": [
+     "flights",
+     "hotel",
+     "all inclusive meals and drinks",
+     "airport transfers",
+     "taxes and fees"
+    ],
+    "hiddenCosts": [],
+    "priceCADAllIn": 3170,
+    "source": "redtag.ca",
+    "url": "https://secure-res.redtag.ca/vacations/search?dest_dep=18%2C1843%2C4244%2C1341882%2C1341400&sentdest=Jamaica&gateway_dep=yyz%2Cytz&remember_dep=Toronto&date=20270217&duration=3days&dura_name=3%20days&numberOfRooms=1&numberOfAdults=2&numberOfChildren=0&all_inclusive=y&date_format=Ymd",
+    "checkedAt": "2026-12-06T01:51:00-05:00",
+    "mealPlan": "All Inclusive"
+   },
+   "flightDetails": {
+    "airline": "WestJet (WestJet Vacations)",
+    "out": "Feb 17, 2027 YYZ to MBJ, times not shown",
+    "back": "Feb 20, 2027 MBJ to YYZ, times not shown",
+    "bags": "bag allowance not verified"
+   },
+   "images": [
+    {
+     "url": "img/bahia-principe-explore-jamaica-3n-feb17-wjv-1.jpg",
+     "caption": "Aerial of pools, main building and beach",
+     "credit": "bahia-principe.com",
+     "verified": true
+    },
+    {
+     "url": "img/bahia-principe-explore-jamaica-3n-feb17-wjv-2.jpg",
+     "caption": "Junior suite",
+     "credit": "bahia-principe.com",
+     "verified": true
+    },
+    {
+     "url": "img/bahia-principe-explore-jamaica-3n-feb17-wjv-3.jpg",
+     "caption": "Junior suite bathroom",
+     "credit": "bahia-principe.com",
+     "verified": true
+    }
+   ],
+   "ratings": [
+    {
+     "source": "Google",
+     "score": 4.5,
+     "scale": 5,
+     "count": 32289,
+     "url": "https://www.google.com/search?q=Bahia+Principe+Explore+Jamaica+Runaway+Bay"
+    },
+    {
+     "source": "TripAdvisor",
+     "score": 2,
+     "scale": 5,
+     "count": 3,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g147317-d629722-Reviews-Bahia_Principe_Explore_Jamaica-Runaway_Bay_Saint_Ann_Parish_Jamaica.html"
+    }
+   ],
+   "pros": [
+    "Large 5 star style resort with big pools and a long beach",
+    "Google rating 4.5 on 32k reviews",
+    "Transfers included; Wed to Sat fits inside the window"
+   ],
+   "cons": [
+    "Only 3 nights",
+    "CA$3,170 for 2 is about CA$1,070 over target",
+    "Runaway Bay is about 1.5 h drive from MBJ; TripAdvisor listing was reset after the rebrand (2.0 on 3 reviews)"
+   ],
+   "bookingUrl": "https://secure-res.redtag.ca/vacations/search?dest_dep=18%2C1843%2C4244%2C1341882%2C1341400&sentdest=Jamaica&gateway_dep=yyz%2Cytz&remember_dep=Toronto&date=20270217&duration=3days&dura_name=3%20days&numberOfRooms=1&numberOfAdults=2&numberOfChildren=0&all_inclusive=y&date_format=Ymd",
+   "researchRound": 2,
+   "totalCAD": 3170,
+   "budget": {
+    "stayOverCAD": 1070,
+    "flightsOverCAD": 0,
+    "totalOverCAD": 1070,
+    "underBoth": false,
+    "combinedOnly": true
+   }
+  },
+  {
    "id": "carnival-freedom-port-canaveral-2027-02-13",
    "type": "cruise",
    "name": "Carnival Freedom 5-night Bahamas (Half Moon Cay, Nassau, Celebration Key)",
@@ -4759,6 +8103,12 @@
       "label": "Gratuities USD 17.00/person/day x 2 x 5 = USD 170.00",
       "amountCAD": 241.9,
       "mandatory": true,
+      "includedInPriceCAD": false
+     },
+     {
+      "label": "CHEERS! drinks package for two, 5 nights (optional, pre-cruise price, 20% gratuity included)",
+      "amountCAD": 1024.75,
+      "mandatory": false,
       "includedInPriceCAD": false
      }
     ],
@@ -4845,7 +8195,16 @@
     "underBoth": false,
     "flightsNotPriced": true
    },
-   "includes": "cruise"
+   "includes": "cruise",
+   "drinksPackage": {
+    "label": "CHEERS!",
+    "cadFor2": 1024.75,
+    "pricePerPersonPerDayUSD": 59.99,
+    "gratuityPct": 20,
+    "url": "https://www.carnival.com/drink-packages/cheers-package/cheers-SUM",
+    "checkedAt": "2026-12-06T01:54:40-05:00",
+    "note": "Live page shows 'Starting at $59.99 / Person per Day' (pre-cruise, dynamic by sailing) and 'a 20% service charge will be added to all drink package purchases'. CAD figures = (59.99 x 1.20) x 2 adults x nights x 1.4235. Up to 15 alcoholic drinks per day, drinks up to USD 20 menu price; all adults in the cabin must buy it."
+   }
   },
   {
    "id": "rc-jewel-tampa-2027-02-13",
@@ -6290,7 +9649,7 @@
   },
   {
    "label": "Cruise drinks and specialty dining",
-   "text": "Cruise fares include breakfast, lunch and dinner in the main dining room and buffet, plus water, basic coffee, tea and some juices. Soda, alcohol, specialty coffee and specialty restaurants cost extra. Drinks package prices were not verified live."
+   "text": "Cruise fares include breakfast, lunch and dinner in the main dining room and buffet, plus water, basic coffee, tea and some juices. Soda, alcohol, specialty coffee and specialty restaurants cost extra. Drinks packages checked live today: Carnival CHEERS! about USD 59.99 per person per day (about CA$820 for two for 4 nights); Royal Caribbean Deluxe Beverage Package; MSC Cruises Easy / Easy Plus."
   },
   {
    "label": "Mexico Visitax, tourist cards and departure taxes",
@@ -6416,16 +9775,124 @@
   "Fare class caveats: Flair is a ULCC (carry-on and checked bag each extra, typically CA$50-90 per bag per direction, no free changes). Porter, Air Canada and WestJet cheapest fares are usually Basic (checked bag extra, Porter Basic and AC Basic have no/limited changes). US carriers (American, United, Delta) cheapest = Basic Economy (checked bag extra, no seat selection). Spirit and Frontier did not appear as cheapest on any of these routes/dates.",
   "Flights: Google Flights one-way searches summed (cheapest out + cheapest back); a single round-trip ticket may price differently. Bag fees not included.",
   "Flights to CUN, SJU, PHX, HNL, LAX, MSY, HOU, MBJ, PUJ, NAS from YYZ were only searched for the Feb 13/17 and Feb 16/20 windows.",
-  "Cuba: no Canadian carrier is currently selling Cuba packages (Air Canada, Transat and Sunwing suspended Cuba in June 2026; WestJet pulled its Cuba routes through Oct 2027), so no Cuba option could be priced."
+  "Cuba: no Canadian carrier is currently selling Cuba packages (Air Canada, Transat and Sunwing suspended Cuba in June 2026; WestJet pulled its Cuba routes through Oct 2027), so no Cuba option could be priced.",
+  "vacations.aircanada.com: search widget is a JS form with no deep link I could build; guessed /en/packages/search URLs returned 404. ACV inventory not priced directly today.",
+  "itravel2000.com: vacation search form is JS driven; guessed engine host secure.itravel2000.com timed out (ERR_CONNECTION_TIMED_OUT at 02:05 EST) and the Cuba deals page returned '500 Server Error'. Not priced.",
+  "redtag.ca: secure-res.redtag.ca served an Imperva hCaptcha block page to this browser at 01:47 EST, so no Sunwing or ACV seller rows and no Samana search were possible on redtag today.",
+  "expedia.ca Punta Cana package search landed on a wrong region (Trinidad) and was not redone; only Puerto Plata packages were priced on Expedia.",
+  "Checked bag allowance on Transat and WestJet Vacations package fares not confirmed on a booking page.",
+  "WestJet Vacations flight times are only shown after selecting a hotel; not captured.",
+  "BlueBay Villas Doradas TripAdvisor score not captured (Transat does not list the hotel on results).",
+  "Emotions by Hodelpa Puerto Plata (WestJet Vacations direct package): Expedia property URL for Emotions not opened directly",
+  "Flight times and checked bag allowances for all options: redtag results pages only show a Flight Details link, not opened (hCaptcha block ended the redtag session before I could)",
+  "Roatan (Honduras) and Liberia (Costa Rica) 4 night all-inclusive packages: none found on the sellers I could reach; no price recorded",
+  "Expedia.ca bundles, itravel2000.com, airtransat.com direct, vacations.aircanada.com direct and westjet.com/vacations direct were not searched in the time available (redtag aggregates Transat, ACV, WestJet Vacations and Sunwing inventory and was used instead)",
+  "Breezes Resort and Spa Bahamas, 14+ (Transat package via redtag.ca): Flight times",
+  "Breezes Resort and Spa Bahamas, 14+ (Transat package via redtag.ca): Checked bag allowance",
+  "Bahia Principe Explore Jamaica (WestJet Vacations package via redtag.ca): Flight times",
+  "Bahia Principe Explore Jamaica (WestJet Vacations package via redtag.ca): Checked bag allowance",
+  "SeaGarden Beach Resort (Transat package via redtag.ca): Flight times",
+  "SeaGarden Beach Resort (Transat package via redtag.ca): Checked bag allowance",
+  "SeaGarden Beach Resort (Air Canada Vacations package via redtag.ca): Flight times",
+  "SeaGarden Beach Resort (Air Canada Vacations package via redtag.ca): Checked bag allowance",
+  "Quintana Roo Visitax: visitax.gob.mx returned 404/blank through web_fetch; amount for Feb 2027 not verified. Third party sites (yesmytransfer.com, cancuniairport.com, mrplayas.com, flycunairport.com) report 2.5 UMA, about MXN 285 to 294 per person in 2026.",
+  "Expedia base flights: only the Dos Playas listing was walked to the flight step (American Airlines 1 stop via DFW at the base price). Other Expedia listings share the same search but were not individually walked.",
+  "Expedia checked bag allowance: the flight filter shows 'Carry-on bag included' at the base price; checked bag fee not verified.",
+  "Expedia prices are per Expedia 'not final until you complete your purchase'; the hotel page for Dos Playas reproduced the CA$1,112 per traveller price.",
+  "redtag.ca Feb 15 PV listings: flight times not captured because redtag's bot protection (Incapsula) blanked the tab after about 6 searches.",
+  "Huatulco, Mazatlan and Ixtapa-Zihuatanejo: no dedicated 4 night searches completed. The redtag.ca Mexico-wide 4 day all inclusive searches (Feb 13, 14, 15, 16) did not surface any of these in the cheapest 10 results on any date.",
+  "Krystal Vallarta All Inclusive (Expedia flight + hotel): Specific flight in the base price (airline, times, bags) for this listing",
+  "Krystal Vallarta All Inclusive (Expedia flight + hotel): Room type name beyond the cheapest listed rate",
+  "Costa Club Punta Arena Hotel All Inclusive (Expedia flight + hotel): Flight in base price",
+  "Costa Club Punta Arena Hotel All Inclusive (Expedia flight + hotel): Bag allowance",
+  "Dos Playas by Faranda All Inclusive, Cancun (Expedia flight + hotel): Return flight time",
+  "Dos Playas by Faranda All Inclusive, Cancun (Expedia flight + hotel): Checked bag fee",
+  "Dos Playas by Faranda All Inclusive, Cancun (Expedia flight + hotel): Visitax amount for Feb 2027",
+  "Plaza Pelicanos Club Beach Resort All Inclusive (Expedia flight + hotel): Flight in base price",
+  "Plaza Pelicanos Club Beach Resort All Inclusive (Expedia flight + hotel): Bag allowance",
+  "Vamar Vallarta All Inclusive Marina and Beach Resort (Expedia flight + hotel): Flight in base price",
+  "Vamar Vallarta All Inclusive Marina and Beach Resort (Expedia flight + hotel): Bag allowance",
+  "Oasis Palm All Inclusive, Cancun (Expedia flight + hotel): Flight in base price",
+  "Oasis Palm All Inclusive, Cancun (Expedia flight + hotel): Bag allowance",
+  "Oasis Palm All Inclusive, Cancun (Expedia flight + hotel): Visitax amount",
+  "Occidental Costa Cancun All Inclusive (Expedia flight + hotel): Flight in base price",
+  "Occidental Costa Cancun All Inclusive (Expedia flight + hotel): Bag allowance",
+  "Occidental Costa Cancun All Inclusive (Expedia flight + hotel): Visitax amount",
+  "Occidental Tucancun All Inclusive (Expedia flight + hotel): Flight in base price",
+  "Occidental Tucancun All Inclusive (Expedia flight + hotel): Bag allowance",
+  "Occidental Tucancun All Inclusive (Expedia flight + hotel): Visitax amount",
+  "Royal Caribbean Deluxe Beverage Package price (login-only Cruise Planner)",
+  "MSC Easy / Easy Plus price (not on live MSC pages)",
+  "Quintana Roo Visitax amount (brief says about USD 20 pp)",
+  "Checked bag fees on the cheapest US-carrier and Flair fares",
+  "Airport transfer costs (none of the Booking.com rates include transfers)",
+  "Expedia.ca and hotel-direct room rates were not checked (time); Booking.com was the only room-rate seller priced",
+  "Playabachata (Booking.com room rate + separate flights): airport transfer cost",
+  "Playabachata (Booking.com room rate + separate flights): checked bag fees on American Basic Economy",
+  "El Cozumeleno Beach Resort (Booking.com room rate + separate flights to Cancun): room type for the CA$832 rate",
+  "El Cozumeleno Beach Resort (Booking.com room rate + separate flights to Cancun): Visitax amount",
+  "El Cozumeleno Beach Resort (Booking.com room rate + separate flights to Cancun): ferry and bus cost",
+  "Cancun Bay All Inclusive Hotel (Booking.com room rate + separate flights): Visitax amount",
+  "Cancun Bay All Inclusive Hotel (Booking.com room rate + separate flights): United Basic Economy bag fees",
+  "Senator Puerto Plata Spa Resort (Booking.com room rate + separate flights): bag fees",
+  "Deja Resort All Inclusive (Booking.com room rate + separate flights): Doctor's Cave Beach entry fee",
+  "Deja Resort All Inclusive (Booking.com room rate + separate flights): Flair bag fees",
+  "Emotions by Hodelpa Puerto Plata (Booking.com room rate + separate flights): adults-only minimum age",
+  "Emotions by Hodelpa Puerto Plata (Booking.com room rate + separate flights): bag fees",
+  "CUBA: not bookable from Canada for Feb 13 to 20, 2027 on any seller I could load. Evidence, all live today (America/Toronto): (1) Sunwing book.sunwing.ca YYZ to VRA 7 days Feb 13 returned NO AVAILABILITY at 01:44 EST (https://book.sunwing.ca/cgi-bin/handler.cgi?gateway_dep=YYZ&dest_dep=VRA&date_dep=20270213&duration=7&searchtype=PA&nb_adult=2 plus standard params); the all-destination YYZ Feb 13 7 day search (290 packages) at 01:45 EST listed only Bahamas, Dominican Republic, Jamaica, Mexico and Panama, zero Cuba. (2) Transat: the package destination picker on transat.com/en-CA/Results at 01:51 EST lists 104 destinations in 24 countries and Cuba is not among them (no Varadero, Holguin, Cayo or Havana entries), although a marketing page https://www.transat.com/en-CA/destinations/south/cuba still exists. (3) WestJet Vacations vacationbookings.westjet.com YYZ to Varadero Feb 13 to 20, 2 adults, returned 'No availability' at 01:57 EST (https://vacationbookings.westjet.com/cgi-bin/handler.cgi?gateway_dep=YYZ&dest_dep=VRA&date_dep=20270213&duration=7&searchtype=PA&code_ag=wes&nb_adult=2 plus standard params); the page footer still carries the US travel restrictions to Cuba notice but no inventory. (4) itravel2000 Cuba deals page https://www.itravel2000.com/vacation-deals/cuba returned '500 Server Error' at 02:02 EST. (5) redtag and Air Canada Vacations could not be loaded (captcha / no deep link). Earlier worker note today cites news that Air Canada, Transat and Sunwing suspended Cuba in June 2026 and WestJet pulled Cuba through at least October 2027. Cuba tourist card question is moot.",
+  "No new DR package beats the CA$2,478 Playabachata floor. Transat direct matches redtag exactly (CA$2,478 Feb 15 to 19). WestJet Vacations direct is CA$2,844 and up. Sunwing direct from YYZ does not sell 4 day Puerto Plata at all (NO AVAILABILITY for durations 3 and 4; Samana AZS also no availability) and its Punta Cana 4 day packages start at CA$4,330 for 2 (Whala Bavaro, Feb 16, 68 packages, checked 01:42 EST) or CA$4,670 on Feb 14. Sunwing La Romana search returned Santo Domingo hotels from CA$4,190 for 2.",
+  "Expedia.ca flight plus hotel bundles for Puerto Plata Feb 15 to 19, 2 adults, all inclusive filter, checked 01:59 EST: Playabachata CA$1,589 per traveller (CA$3,178 for 2), Cofresi Palm CA$1,928 pt, Senator CA$1,930 pt, Lifestyle Tropical CA$2,030 pt, Emotions CA$2,054 pt, Viva Heavens CA$2,328 pt. All 'Includes stay and flight'. Expedia is CA$700 or more above the charter sellers; flights likely connect via the US. URL: https://www.expedia.ca/Hotel-Search?packageType=fh&searchProduct=hotel&adults=2&sort=PRICE_LOW_TO_HIGH&tripType=ROUND_TRIP&cabinClass=COACH&startDate=2027-02-15&endDate=2027-02-19&regionId=6048790&destination=Puerto%20Plata%2C%20Puerto%20Plata%2C%20Dominican%20Republic&origin=Toronto%2C%20ON%2C%20Canada%20%28YYZ-Pearson%20Intl.%29&originId=5921113&originAirportCode=YYZ&mealPlan=ALL_INCLUSIVE",
+  "Transat direct DR 4 day totals for 2 by departure day: Feb 13 (73 packages) from CA$3,358 (VIK Arena Blanca, PUJ); Feb 14 (76) from CA$3,238 (VIK); Feb 15 (80) from CA$2,478 (Playabachata, POP); Feb 16 (71) from CA$3,198 (VIK). Puerto Plata flights on Transat only run Mon Feb 15 in the window (7:10 AM out, 1:50 PM back Fri).",
+  "WestJet Vacations direct Punta Cana Feb 15 to 19 (19 packages, 01:55 EST) starts at CA$3,804 for 2 (VIK Arena Blanca); Puerto Plata Feb 15 (6 packages) from CA$2,964 (Viva Heavens), Feb 16 from CA$2,844.",
+  "All prices CAD, taxes and fees included per the seller pages, 2 adults, session based; transfers: Sunwing states Flight + Hotel + Transfers; Transat and WJV results pages do not state transfers, so transfersIncluded left null.",
+  "Nothing in this slice (Jamaica, Bahamas, Roatan, Costa Rica) beats the existing CA$2,478 Playabachata / Tukan packages. Cheapest here is Breezes Bahamas 3 nights Feb 16 to 19 at CA$2,978 for 2; cheapest 4 night is SeaGarden Montego Bay Feb 14 to 18 at CA$3,218 for 2.",
+  "redtag.ca Jamaica 4 day all-inclusive lowest per person: Feb 12 CA$1,439, Feb 13 CA$1,789, Feb 14 CA$1,609 (SeaGarden, Transat), Feb 15 CA$1,822 (Bahia Principe Explore, WestJet Vacations), Feb 16 CA$1,793 (SeaGarden, ACV), Feb 17 CA$1,379 (ends Feb 21, outside window). Jamaica 3 day lowest: Feb 14 CA$1,279 (SeaGarden, already in the Mexico/Jamaica file), Feb 15 CA$1,515, Feb 16 CA$1,449, Feb 17 CA$1,585.",
+  "redtag.ca Bahamas all-inclusive (only Nassau has AI packages; Freeport showed none): 4 day lowest Feb 13 CA$2,180, Feb 14 CA$1,929, Feb 15 CA$1,759, Feb 16 CA$1,921, Feb 17 CA$1,819; 3 day lowest Feb 13 CA$1,659, Feb 14 CA$1,659, Feb 15 CA$1,439, Feb 16 CA$1,489, Feb 17 CA$1,602. Only 4 AI hotels: Breezes, Riu Palace Paradise Island, Warwick Paradise Island, Sandals Royal Bahamian.",
+  "Honduras (Roatan) on redtag.ca: the search form only offers 7 or 8 days, 5 to 10 days, or 7 days durations for Honduras (no 3 or 4 day option), checked 2026-12-06T02:05:00-05:00. A forced 3 or 4 day URL triggered an Imperva hCaptcha, which I did not solve, so no Roatan result was loaded.",
+  "Sunwing.ca direct (book.sunwing.ca, YYZ, 2 adults): Roatan (RTB) 4 days Feb 15 returned NO AVAILABILITY at 2026-12-06T02:12:00-05:00; Roatan 7 days Feb 13 also NO AVAILABILITY; Liberia (LIR) 4 days Feb 15 NO AVAILABILITY at 02:14. Control search Montego Bay 4 days Feb 16 worked (12 packages, from CA$2,018 pp Ocean Coral Spring), so the URL format was valid. Nassau (NAS) and Liberia 7 day requests then returned blank pages (possible rate limiting), not retried.",
+  "All redtag prices are per adult, taxes and fees included, double occupancy, Airport Transfer Included, Book with deposit; totals for 2 are per adult x 2. Live quotes, change daily. Feb 13 and 14 (Family Day weekend) are the most expensive departures.",
+  "Mexico Visitax, DR tourist card and Cuba rules do not apply to this slice. Jamaica and Bahamas departure taxes are collected in the airfare; none of the pages showed an extra fee.",
+  "Headline: Expedia.ca flight + hotel bundles for 2 adults (2 travellers, 1 room) were far cheaper than the tour operators for 4 night all inclusive stays: Krystal Vallarta CA$2,123, Costa Club Punta Arena CA$2,222, Dos Playas Cancun CA$2,223, Plaza Pelicanos Club CA$2,231, Vamar CA$2,240, Decameron Los Cocos CA$2,255, Oasis Palm CA$2,308, Decameron La Marina CA$2,320, Occidental Costa Cancun CA$2,351, Occidental Tucancun CA$2,408, Grand Oasis Cancun CA$2,511, BlueBay Grand Esmeralda CA$2,511, Krystal Cancun CA$2,539, Marina El Cid CA$2,609, Ventus at Marina El Cid CA$2,612 (all Feb 15 to 19, 4 nights, taxes in, transfers not included).",
+  "Expedia gotcha: the /go/package URL ignores adults=2 and prices for 1 traveller; the 2 traveller misId was created through the on page traveller picker (Edit > Travellers > + adult > Done > Search). The 'per traveller' price on the cards is half the 'package total'.",
+  "The cheapest Expedia flight at the base price is American Airlines via Dallas (1 stop, through the USA). Nonstop options (Flair, Porter, Air Transat, Air Canada) add CA$143 to CA$322 per person; WestJet +CA$808 pp. With Flair nonstop the Dos Playas package would be about CA$2,509 for 2.",
+  "redtag.ca (aggregates Transat, ACV, Sunwing, WestJet Vacations, Sunquest) 4 night all inclusive, 2 adults, Mexico wide, cheapest per person: Feb 13 BlueBay Grand Esmeralda (Sunquest) $1,529; Feb 14 Hotel Dos Playas Faranda (ACV) $1,459; Feb 15 Krystal Puerto Vallarta (WestJet Vacations) $1,351; Feb 16 BlueBay Grand Esmeralda (Transat) $1,619. Other Feb 15 PV listings (WestJet Vacations, transfers included): Plaza Pelicanos Club $1,391, Hacienda Buenaventura $1,401, Las Palmas by the Sea $1,401, Decameron Isla Coral / La Marina Guayabitos $1,431, Canto del Sol $1,441, Grand Decameron Complex Bucerias $1,450, Crown Paradise Club $1,470, Plaza Pelicanos Grand $1,470. Checked 01:46 to 01:52 EST.",
+  "Sunwing.ca direct (book.sunwing.ca, Feb 15, 4 days, 2 adults, checked about 01:57 EST): PVR cheapest all inclusive Las Palmas by the Sea $2,025 pp = $4,050; Decameron Guayabitos $2,055 pp. CUN cheapest all inclusive Riu Lupita $2,385 pp = $4,770, BlueBay $2,415 pp = $4,830. 'First checked bag free' shown on all Sunwing listings. Not competitive.",
+  "transat.com direct (Feb 15, 4 days, 2 passengers, Cancun/Riviera Maya, checked about 01:58 EST): BlueBay $1,569 pp = $3,138 total, Catalonia Yucatan Beach $1,609 pp, Bahia Principe Explore Coba $1,629 pp, Catalonia Riviera Maya $1,669 pp. TS flight out 2:50 PM, back 9:20 PM. Higher than the same Transat inventory on redtag.ca for Feb 14 and far above Expedia.",
+  "Feb 15 Family Day (Ontario) long weekend makes Feb 13 and 14 departures the priciest; Feb 15 and 16 departures are cheaper across every seller.",
+  "No em dashes used. All prices CAD, taxes and fees included as shown on each page.",
+  "Flights: Google Flights one-way legs, 2 adults, taxes in, Feb 14 out / Feb 18 back, cheapest out + cheapest back per the flight-price-lookup skill. The cheapest legs are US-carrier connections with very long layovers; nonstop alternatives are recorded in each fareNote.",
+  "YYZ to CUN round trip for 2 today: CA$959 connecting (United) or CA$1,775 nonstop (Flair), vs the CA$1,071 quoted in the task brief.",
+  "Punta Cana: cheapest all-inclusive on Booking.com was VIK hotel Arena Blanca CA$1,543 taxes in + flights CA$1,279 = CA$2,822, so no PUJ option made the list.",
+  "Only El Cozumeleno (about CA$1,966) lands under the CA$2,100 combo target, and only with a 15h layover and island transfer; Playabachata (CA$2,196) is the next best and beats its own redtag package (CA$2,478).",
+  "Nothing in this slice beats CA$2,100 with nonstop flights.",
+  "Seller check, expedia.ca (flight + hotel): Loaded. POP packages from CA$1,589 per traveller (Playabachata, CA$3,178 for 2). Not competitive. Checked 01:59 EST. (https://www.expedia.ca/Hotel-Search?packageType=fh&searchProduct=hotel&adults=2&sort=PRICE_LOW_TO_HIGH&startDate=2027-02-15&endDate=2027-02-19&regionId=6048790&destination=Puerto%20Plata%2C%20Puerto%20Plata%2C%20Dominican%20Republic&originAirportCode=YYZ&mealPlan=ALL_INCLUSIVE)",
+  "Seller check, redtag.ca: BLOCKED: Imperva hCaptcha 'Additional security check is required' at 01:47 EST. Not solved. (https://secure-res.redtag.ca/vacations/search?dest_dep=10%2C710451%2C8%2C13%2C73%2C12%2C14%2C40&sentdest=Dominican%20Republic&gateway_dep=yyz%2Cytz&date=20270215&duration=4days&numberOfAdults=2)",
+  "Seller check, vacations.aircanada.com: Home page loaded; no deep link for package search, guessed result URLs 404. Not priced. (https://vacations.aircanada.com/en/)",
+  "Seller check, itravel2000.com: Cuba deals page: 500 Server Error at 02:02 EST. DR page loaded but the search form is JS only; guessed engine host timed out. Not priced. (https://www.itravel2000.com/vacation-deals/cuba)",
+  "Seller check, redtag.ca: Honduras 3 or 4 days Feb 15: form only offers 5 to 10 / 7 / 7 or 8 day durations; forced URL hit Imperva hCaptcha, not solved, no results (02:05 to 02:10) (https://secure-res.redtag.ca/vacations/search?dest_dep=83&sentdest=Honduras&gateway_dep=yyz%2Cytz&remember_dep=Toronto&date=20270215&duration=3days%2C4days&dura_name=3%20or%204%20days&numberOfRooms=1&numberOfAdults=2&numberOfChildren=0&all_inclusive=y&date_format=Ymd)",
+  "Seller check, westjet.com/vacations: Not searched directly; WestJet Vacations inventory appeared via redtag.ca (same company as Sunwing per the earlier worker)",
+  "Seller check, vacations.aircanada.com: Not searched directly; ACV packages appeared via redtag.ca",
+  "Seller check, airtransat.com: Not searched directly; Transat packages appeared via redtag.ca",
+  "Seller check, itravel2000.com: Not searched, out of time",
+  "Seller check, expedia.ca bundles: Not searched, out of time",
+  "Seller check, expedia.ca (flight + hotel bundles): Worked after fixing the traveller count. Cancun Feb 15-19 and Puerto Vallarta Feb 15-19 priced for 2 adults; Cancun Feb 16-20 run was interrupted (tab closed) and not repeated. (https://www.expedia.ca/Hotel-Search?misId=AgjMh7WwtuHXm7YBELfTr87Y3oeFtQEYASCu_q93~ARIIGgIIAiCb_goaMggBEhYKA1lZWhjZsukCKgoyMDI3LTAyLTE1EhYKA0NVThjDqrkCKgoyMDI3LTAyLTE5&packageType=fh&searchProduct=hotel&adults=2&sort=PRICE_LOW_TO_HIGH&tripType=ROUND_TRIP&cabinClass=COACH&startDate=2027-02-15&endDate=2027-02-19&regionId=179995&destination=Cancun%2C%20Quintana%20Roo%2C%20Mexico&origin=Toronto%2C%20ON%2C%20Canada%20%28YYZ-Pearson%20Intl.%29&paandi=true&useRewards=false&partialStay=false&mealPlan=ALL_INCLUSIVE)",
+  "Seller check, redtag.ca: Worked for 4 day all inclusive searches on Feb 13, 14, 15, 16 (Mexico wide), then Incapsula bot wall blanked the tab; flight details per listing not captured. (https://secure-res.redtag.ca/vacations/search?dest_dep=2%2C7%2C17%2C44%2C69%2C254%2C3049105%2C277%2C2478%2C9%2C24%2C77%2C156%2C3049111&sentdest=Mexico&gateway_dep=yyz%2Cytz&remember_dep=Toronto&date=20270215&duration=4days&dura_name=4%20days&numberOfRooms=1&numberOfAdults=2&numberOfChildren=0&all_inclusive=y&date_format=Ymd&hotel_no=&alias=engine&sentalias=api&lang=en)",
+  "Seller check, sunwing.ca (book.sunwing.ca): Worked. PVR 35 packages, CUN 141 packages. All inclusive from $4,050 (PVR) and $4,770 (CUN) for 2. Not competitive. (https://book.sunwing.ca/cgi-bin/handler.cgi?gateway_dep=YYZ&dest_dep=PVR&date_dep=20270215&duration=4&searchtype=PA&nb_adult=2)",
+  "Seller check, westjet.com/vacations: Not re-run tonight; earlier worker found identical inventory and prices to Sunwing (same company). WestJet Vacations inventory was captured through redtag.ca instead. (https://vacationbookings.westjet.com)",
+  "Seller check, vacations.aircanada.com: Guessed search URL returned 404; search form not driven. ACV inventory captured via redtag.ca (Hotel Dos Playas Faranda Feb 14, 4 days, $1,459 pp = $2,918). (https://vacations.aircanada.com/en/packages/search?gateway=YYZ&destination=CUN&departureDate=2027-02-15&duration=4&adults=2)",
+  "Seller check, itravel2000.com: Homepage loaded; the secure-res search URL pattern redirected to the homepage. Not searched (same Red Label engine family as redtag.ca). (https://www.itravel2000.com/)",
+  "Seller check, visitax.gob.mx: Returned 404/blank through web_fetch; amount not verified. (https://www.visitax.gob.mx/)",
+  "Seller check, msccruises.co.uk: loads; Easy/Easy Plus not listed, no prices (https://www.msccruises.co.uk/onboard/dining/drinks-packages)",
+  "Seller check, Expedia.ca / hotel direct: not checked (time budget)"
  ],
  "sources": [
   {
    "label": "carnival.com",
-   "url": "https://www.carnival.com/booking?embkCode=MIA&itinCode=BHR&durDays=4&shipCode=CQ&subRegionCode=BH&sailingID=22272&sailDate=02152027&numGuests=2&isMilitary=N&isOver55=N&isPastGuest=N&locality=1&currency=USD"
+   "url": "https://www.carnival.com/drink-packages/cheers-package/cheers-SUM"
   },
   {
    "label": "royalcaribbean.com",
-   "url": "https://www.royalcaribbean.com/booking/landing?groupId=VY04LAX-3628863837&sailDate=2027-02-15&shipCode=VY&packageCode=VY04X062&destinationCode=MEXCO&selectedCurrencyCode=USD&country=USA"
+   "url": "https://www.royalcaribbean.com/faq/questions/what-is-the-deluxe-beverage-package"
   },
   {
    "label": "msccruisesusa.com",
@@ -6433,11 +9900,11 @@
   },
   {
    "label": "expedia.ca",
-   "url": "https://www.expedia.ca/Las-Vegas-Hotels-Flamingo-Las-Vegas-Hotel-Casino.h13945.Hotel-Information?chkin=2027-02-15&chkout=2027-02-19&rm1=a2"
+   "url": "https://www.expedia.ca/Hotel-Search?misId=AgjMh7WwtuHXm7YBELfTr87Y3oeFtQEYASCu_q93~ARIIGgIIAiCb_goaMggBEhYKA1lZWhjZsukCKgoyMDI3LTAyLTE1EhYKA0NVThjDqrkCKgoyMDI3LTAyLTE5&packageType=fh&searchProduct=hotel&adults=2&sort=PRICE_LOW_TO_HIGH&tripType=ROUND_TRIP&cabinClass=COACH&startDate=2027-02-15&endDate=2027-02-19&regionId=179995&destination=Cancun%2C%20Quintana%20Roo%2C%20Mexico&origin=Toronto%2C%20ON%2C%20Canada%20%28YYZ-Pearson%20Intl.%29&paandi=true&useRewards=false&partialStay=false&mealPlan=ALL_INCLUSIVE"
   },
   {
    "label": "booking.com",
-   "url": "https://www.booking.com/hotel/us/the-deauville.html?checkin=2027-02-14&checkout=2027-02-18&group_adults=2&no_rooms=1&group_children=0&selected_currency=CAD"
+   "url": "https://www.booking.com/hotel/do/emotions-by-hodelpa-playa-dorada.html?checkin=2027-02-14&checkout=2027-02-18&group_adults=2&no_rooms=1&group_children=0&selected_currency=CAD"
   },
   {
    "label": "redtag.ca (operator: Transat)",
@@ -6449,11 +9916,11 @@
   },
   {
    "label": "redtag.ca",
-   "url": "https://secure-res.redtag.ca/vacations/search?dest_dep=2%2C7%2C17%2C44%2C69%2C254%2C3049105%2C277%2C2478%2C9%2C24%2C77%2C156%2C3049111&sentdest=Mexico&gateway_dep=yyz%2Cytz&remember_dep=Toronto&date=20270215&duration=3days&dura_name=3%20days&numberOfRooms=1&numberOfAdults=2&numberOfChildren=0&all_inclusive=y&date_format=Ymd&hotel_no=&alias=engine&sentalias=api&lang=en"
+   "url": "https://secure-res.redtag.ca/vacations/search?dest_dep=2%2C7%2C17%2C44%2C69%2C254%2C3049105%2C277%2C2478%2C9%2C24%2C77%2C156%2C3049111&sentdest=Mexico&gateway_dep=yyz%2Cytz&remember_dep=Toronto&date=20270215&duration=4days&dura_name=4%20days&numberOfRooms=1&numberOfAdults=2&numberOfChildren=0&all_inclusive=y&date_format=Ymd&hotel_no=&alias=engine&sentalias=api&lang=en"
   },
   {
    "label": "Google Flights",
-   "url": "https://www.google.com/travel/flights"
+   "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20from%20YYZ%20to%20CUN%20on%202027-02-14%202%20adults&hl=en&curr=CAD&gl=ca"
   },
   {
    "label": "Expedia.ca",
@@ -6461,7 +9928,7 @@
   },
   {
    "label": "Booking.com",
-   "url": "https://www.booking.com/"
+   "url": "https://www.booking.com/searchresults.en-gb.html?ss=Montego%20Bay&checkin=2027-02-14&checkout=2027-02-18&group_adults=2&no_rooms=1&group_children=0&selected_currency=CAD&nflt=mealplan%3D4&order=price"
   },
   {
    "label": "msccruises.com",
@@ -6482,8 +9949,313 @@
   {
    "label": "FX: xe.com",
    "url": "https://www.xe.com/currencyconverter/convert/?Amount=1&From=USD&To=CAD"
+  },
+  {
+   "label": "transat.com",
+   "url": "https://www.transat.com/en-CA/Results?search=package&origin=YYZ&dest=Country-DO&date=2027-02-16&duration=4&pax=2-0-0-0-0"
+  },
+  {
+   "label": "vacationbookings.westjet.com",
+   "url": "https://vacationbookings.westjet.com/cgi-bin/handler.cgi?gateway_dep=YYZ&dest_dep=POP&date_dep=20270215&duration=4&price_max=999999&searchtype=PA&code_ag=wes&language=en&nb_rooms=1&nb_adult_forf=2&nb_adult=2&nb_child_forf=0&nb_child=0&alias=wes&occupancy=D"
+  },
+  {
+   "label": "sunwing.ca (book.sunwing.ca)",
+   "url": "https://book.sunwing.ca/cgi-bin/handler.cgi?gateway_dep=YYZ&dest_dep=PVR&date_dep=20270215&duration=4&searchtype=PA&nb_adult=2"
+  },
+  {
+   "label": "transat.com (Air Transat packages)",
+   "url": "https://www.transat.com/en-CA/Results?search=package&origin=YYZ&dest=Country-DO&date=2027-02-15&duration=4&pax=2-0-0-0-0"
+  },
+  {
+   "label": "westjetvacations.com (vacationbookings.westjet.com)",
+   "url": "https://vacationbookings.westjet.com/cgi-bin/handler.cgi?gateway_dep=YYZ&dest_dep=POP&date_dep=20270216&duration=4&price_max=999999&searchtype=PA&code_ag=wes&language=en&nb_rooms=1&nb_adult_forf=2&nb_adult=2&nb_child_forf=0&nb_child=0&alias=wes&occupancy=D"
+  },
+  {
+   "label": "expedia.ca (flight + hotel)",
+   "url": "https://www.expedia.ca/Hotel-Search?packageType=fh&searchProduct=hotel&adults=2&sort=PRICE_LOW_TO_HIGH&startDate=2027-02-15&endDate=2027-02-19&regionId=6048790&destination=Puerto%20Plata%2C%20Puerto%20Plata%2C%20Dominican%20Republic&originAirportCode=YYZ&mealPlan=ALL_INCLUSIVE"
+  },
+  {
+   "label": "vacations.aircanada.com",
+   "url": "https://vacations.aircanada.com/en/packages/search?gateway=YYZ&destination=CUN&departureDate=2027-02-15&duration=4&adults=2"
+  },
+  {
+   "label": "itravel2000.com",
+   "url": "https://www.itravel2000.com/"
+  },
+  {
+   "label": "sunwing.ca",
+   "url": "https://book.sunwing.ca/cgi-bin/handler.cgi?gateway_dep=YYZ&dest_dep=NAS&date_dep=20270215&duration=4&searchtype=PA&nb_adult=2&nb_child=0&nb_rooms=1&lang=en"
+  },
+  {
+   "label": "expedia.ca (flight + hotel bundles)",
+   "url": "https://www.expedia.ca/Hotel-Search?misId=AgjMh7WwtuHXm7YBELfTr87Y3oeFtQEYASCu_q93~ARIIGgIIAiCb_goaMggBEhYKA1lZWhjZsukCKgoyMDI3LTAyLTE1EhYKA0NVThjDqrkCKgoyMDI3LTAyLTE5&packageType=fh&searchProduct=hotel&adults=2&sort=PRICE_LOW_TO_HIGH&tripType=ROUND_TRIP&cabinClass=COACH&startDate=2027-02-15&endDate=2027-02-19&regionId=179995&destination=Cancun%2C%20Quintana%20Roo%2C%20Mexico&origin=Toronto%2C%20ON%2C%20Canada%20%28YYZ-Pearson%20Intl.%29&paandi=true&useRewards=false&partialStay=false&mealPlan=ALL_INCLUSIVE"
+  },
+  {
+   "label": "westjet.com/vacations",
+   "url": "https://vacationbookings.westjet.com"
+  },
+  {
+   "label": "airtransat.com / transat.com",
+   "url": "https://www.transat.com/en-CA/Results?search=package&origin=YYZ&dest=City-26&date=2027-02-15&duration=4"
+  },
+  {
+   "label": "visitax.gob.mx",
+   "url": "https://www.visitax.gob.mx/"
+  },
+  {
+   "label": "msccruisesusa.com / msccruises.ca",
+   "url": "https://www.msccruisesusa.com/plan-your-cruise/drink-packages"
+  },
+  {
+   "label": "msccruises.co.uk",
+   "url": "https://www.msccruises.co.uk/onboard/dining/drinks-packages"
   }
  ],
- "sellersChecked": [],
- "cruiseDrinks": []
+ "sellersChecked": [
+  {
+   "seller": "sunwing.ca (book.sunwing.ca)",
+   "url": "https://book.sunwing.ca/cgi-bin/handler.cgi?gateway_dep=YYZ&dest_dep=PUJ&date_dep=20270216&duration=4&price_max=999999&searchtype=PA&code_ag=rds&language=en&swg_engine=1&nb_rooms=1&nb_adult_forf=2&nb_adult=2&nb_child_forf=0&nb_child=0&alias=btd",
+   "result": "Loaded. POP 3 and 4 day: NO AVAILABILITY. PUJ 4 day Feb 14: 71 packages from CA$4,670 for 2; Feb 16: 68 from CA$4,330. AZS 4 day: NO AVAILABILITY. LRM 4 day: 16 from CA$4,190. VRA 7 day Feb 13: NO AVAILABILITY. First checked bag free stated. Checked 01:41 to 01:45 EST."
+  },
+  {
+   "seller": "transat.com (Air Transat packages)",
+   "url": "https://www.transat.com/en-CA/Results?search=package&origin=YYZ&dest=Country-DO&date=2027-02-15&duration=4&pax=2-0-0-0-0",
+   "result": "Loaded. DR 4 day Feb 15: 80 packages, cheapest Playabachata CA$2,478 for 2. Cuba absent from destination list. Checked 01:51 to 01:53 EST."
+  },
+  {
+   "seller": "westjetvacations.com (vacationbookings.westjet.com)",
+   "url": "https://vacationbookings.westjet.com/cgi-bin/handler.cgi?gateway_dep=YYZ&dest_dep=POP&date_dep=20270216&duration=4&price_max=999999&searchtype=PA&code_ag=wes&language=en&nb_rooms=1&nb_adult_forf=2&nb_adult=2&nb_child_forf=0&nb_child=0&alias=wes&occupancy=D",
+   "result": "Loaded. POP 4 day Feb 16: 6 packages from CA$2,844; Feb 15 from CA$2,964. PUJ Feb 15: 19 from CA$3,804. VRA Feb 13 7 day: No availability. Checked 01:54 to 01:57 EST."
+  },
+  {
+   "seller": "expedia.ca (flight + hotel)",
+   "url": "https://www.expedia.ca/Hotel-Search?packageType=fh&searchProduct=hotel&adults=2&sort=PRICE_LOW_TO_HIGH&startDate=2027-02-15&endDate=2027-02-19&regionId=6048790&destination=Puerto%20Plata%2C%20Puerto%20Plata%2C%20Dominican%20Republic&originAirportCode=YYZ&mealPlan=ALL_INCLUSIVE",
+   "result": "Loaded. POP packages from CA$1,589 per traveller (Playabachata, CA$3,178 for 2). Not competitive. Checked 01:59 EST."
+  },
+  {
+   "seller": "redtag.ca",
+   "url": "https://secure-res.redtag.ca/vacations/search?dest_dep=10%2C710451%2C8%2C13%2C73%2C12%2C14%2C40&sentdest=Dominican%20Republic&gateway_dep=yyz%2Cytz&date=20270215&duration=4days&numberOfAdults=2",
+   "result": "BLOCKED: Imperva hCaptcha 'Additional security check is required' at 01:47 EST. Not solved."
+  },
+  {
+   "seller": "vacations.aircanada.com",
+   "url": "https://vacations.aircanada.com/en/",
+   "result": "Home page loaded; no deep link for package search, guessed result URLs 404. Not priced."
+  },
+  {
+   "seller": "itravel2000.com",
+   "url": "https://www.itravel2000.com/vacation-deals/cuba",
+   "result": "Cuba deals page: 500 Server Error at 02:02 EST. DR page loaded but the search form is JS only; guessed engine host timed out. Not priced."
+  },
+  {
+   "seller": "redtag.ca",
+   "url": "https://secure-res.redtag.ca/vacations/search?dest_dep=18%2C1843%2C4244%2C1341882%2C1341400&sentdest=Jamaica&gateway_dep=yyz%2Cytz&remember_dep=Toronto&date=20270215&duration=4days&dura_name=4%20days&numberOfRooms=1&numberOfAdults=2&numberOfChildren=0&all_inclusive=y&date_format=Ymd",
+   "result": "Jamaica 4 days Feb 15: 37 results, cheapest Bahia Principe Explore Jamaica CA$1,822 pp (01:42)"
+  },
+  {
+   "seller": "redtag.ca",
+   "url": "https://secure-res.redtag.ca/vacations/search?dest_dep=18%2C1843%2C4244%2C1341882%2C1341400&sentdest=Jamaica&gateway_dep=yyz%2Cytz&remember_dep=Toronto&date=20270214&duration=4days&dura_name=4%20days&numberOfRooms=1&numberOfAdults=2&numberOfChildren=0&all_inclusive=y&date_format=Ymd",
+   "result": "Jamaica 4 days Feb 14: 32 results, cheapest SeaGarden CA$1,609 pp (01:47)"
+  },
+  {
+   "seller": "redtag.ca",
+   "url": "https://secure-res.redtag.ca/vacations/search?dest_dep=18%2C1843%2C4244%2C1341882%2C1341400&sentdest=Jamaica&gateway_dep=yyz%2Cytz&remember_dep=Toronto&date=20270216&duration=4days&dura_name=4%20days&numberOfRooms=1&numberOfAdults=2&numberOfChildren=0&all_inclusive=y&date_format=Ymd",
+   "result": "Jamaica 4 days Feb 16: cheapest SeaGarden (ACV) CA$1,793 pp (01:49)"
+  },
+  {
+   "seller": "redtag.ca",
+   "url": "https://secure-res.redtag.ca/vacations/search?dest_dep=18%2C1843%2C4244%2C1341882%2C1341400&sentdest=Jamaica&gateway_dep=yyz%2Cytz&remember_dep=Toronto&date=20270217&duration=3days&dura_name=3%20days&numberOfRooms=1&numberOfAdults=2&numberOfChildren=0&all_inclusive=y&date_format=Ymd",
+   "result": "Jamaica 3 days Feb 17: 33 results, cheapest Bahia Principe Explore CA$1,585 pp (01:51)"
+  },
+  {
+   "seller": "redtag.ca",
+   "url": "https://secure-res.redtag.ca/vacations/search?dest_dep=182%2C26%2C25%2C188&sentdest=Bahamas&gateway_dep=yyz%2Cytz&remember_dep=Toronto&date=20270215&duration=4days&dura_name=4%20days&numberOfRooms=1&numberOfAdults=2&numberOfChildren=0&all_inclusive=y&date_format=Ymd",
+   "result": "Bahamas 4 days Feb 15: 4 results, cheapest Breezes CA$1,759 pp (01:58)"
+  },
+  {
+   "seller": "redtag.ca",
+   "url": "https://secure-res.redtag.ca/vacations/search?dest_dep=182%2C26%2C25%2C188&sentdest=Bahamas&gateway_dep=yyz%2Cytz&remember_dep=Toronto&date=20270216&duration=3days&dura_name=3%20days&numberOfRooms=1&numberOfAdults=2&numberOfChildren=0&all_inclusive=y&date_format=Ymd",
+   "result": "Bahamas 3 days Feb 16: 4 results, cheapest Breezes CA$1,489 pp (02:00)"
+  },
+  {
+   "seller": "redtag.ca",
+   "url": "https://secure-res.redtag.ca/vacations/search?dest_dep=83&sentdest=Honduras&gateway_dep=yyz%2Cytz&remember_dep=Toronto&date=20270215&duration=3days%2C4days&dura_name=3%20or%204%20days&numberOfRooms=1&numberOfAdults=2&numberOfChildren=0&all_inclusive=y&date_format=Ymd",
+   "result": "Honduras 3 or 4 days Feb 15: form only offers 5 to 10 / 7 / 7 or 8 day durations; forced URL hit Imperva hCaptcha, not solved, no results (02:05 to 02:10)"
+  },
+  {
+   "seller": "sunwing.ca",
+   "url": "https://book.sunwing.ca/cgi-bin/handler.cgi?gateway_dep=YYZ&dest_dep=RTB&date_dep=20270215&duration=4&searchtype=PA&nb_adult=2&nb_child=0&nb_rooms=1&lang=en",
+   "result": "Roatan 4 days Feb 15: NO AVAILABILITY (02:12)"
+  },
+  {
+   "seller": "sunwing.ca",
+   "url": "https://book.sunwing.ca/cgi-bin/handler.cgi?gateway_dep=YYZ&dest_dep=RTB&date_dep=20270213&duration=7&searchtype=PA&nb_adult=2&nb_child=0&nb_rooms=1&lang=en",
+   "result": "Roatan 7 days Feb 13: NO AVAILABILITY (02:13)"
+  },
+  {
+   "seller": "sunwing.ca",
+   "url": "https://book.sunwing.ca/cgi-bin/handler.cgi?gateway_dep=YYZ&dest_dep=LIR&date_dep=20270215&duration=4&searchtype=PA&nb_adult=2&nb_child=0&nb_rooms=1&lang=en",
+   "result": "Liberia Costa Rica 4 days Feb 15: NO AVAILABILITY (02:14)"
+  },
+  {
+   "seller": "sunwing.ca",
+   "url": "https://book.sunwing.ca/cgi-bin/handler.cgi?gateway_dep=YYZ&dest_dep=NAS&date_dep=20270215&duration=4&searchtype=PA&nb_adult=2&nb_child=0&nb_rooms=1&lang=en",
+   "result": "Nassau 4 days Feb 15 and Feb 16: blank page returned twice (02:16 to 02:19), no data"
+  },
+  {
+   "seller": "westjet.com/vacations",
+   "url": null,
+   "result": "Not searched directly; WestJet Vacations inventory appeared via redtag.ca (same company as Sunwing per the earlier worker)"
+  },
+  {
+   "seller": "vacations.aircanada.com",
+   "url": null,
+   "result": "Not searched directly; ACV packages appeared via redtag.ca"
+  },
+  {
+   "seller": "airtransat.com",
+   "url": null,
+   "result": "Not searched directly; Transat packages appeared via redtag.ca"
+  },
+  {
+   "seller": "itravel2000.com",
+   "url": null,
+   "result": "Not searched, out of time"
+  },
+  {
+   "seller": "expedia.ca bundles",
+   "url": null,
+   "result": "Not searched, out of time"
+  },
+  {
+   "seller": "expedia.ca (flight + hotel bundles)",
+   "url": "https://www.expedia.ca/Hotel-Search?misId=AgjMh7WwtuHXm7YBELfTr87Y3oeFtQEYASCu_q93~ARIIGgIIAiCb_goaMggBEhYKA1lZWhjZsukCKgoyMDI3LTAyLTE1EhYKA0NVThjDqrkCKgoyMDI3LTAyLTE5&packageType=fh&searchProduct=hotel&adults=2&sort=PRICE_LOW_TO_HIGH&tripType=ROUND_TRIP&cabinClass=COACH&startDate=2027-02-15&endDate=2027-02-19&regionId=179995&destination=Cancun%2C%20Quintana%20Roo%2C%20Mexico&origin=Toronto%2C%20ON%2C%20Canada%20%28YYZ-Pearson%20Intl.%29&paandi=true&useRewards=false&partialStay=false&mealPlan=ALL_INCLUSIVE",
+   "result": "Worked after fixing the traveller count. Cancun Feb 15-19 and Puerto Vallarta Feb 15-19 priced for 2 adults; Cancun Feb 16-20 run was interrupted (tab closed) and not repeated."
+  },
+  {
+   "seller": "redtag.ca",
+   "url": "https://secure-res.redtag.ca/vacations/search?dest_dep=2%2C7%2C17%2C44%2C69%2C254%2C3049105%2C277%2C2478%2C9%2C24%2C77%2C156%2C3049111&sentdest=Mexico&gateway_dep=yyz%2Cytz&remember_dep=Toronto&date=20270215&duration=4days&dura_name=4%20days&numberOfRooms=1&numberOfAdults=2&numberOfChildren=0&all_inclusive=y&date_format=Ymd&hotel_no=&alias=engine&sentalias=api&lang=en",
+   "result": "Worked for 4 day all inclusive searches on Feb 13, 14, 15, 16 (Mexico wide), then Incapsula bot wall blanked the tab; flight details per listing not captured."
+  },
+  {
+   "seller": "sunwing.ca (book.sunwing.ca)",
+   "url": "https://book.sunwing.ca/cgi-bin/handler.cgi?gateway_dep=YYZ&dest_dep=PVR&date_dep=20270215&duration=4&searchtype=PA&nb_adult=2",
+   "result": "Worked. PVR 35 packages, CUN 141 packages. All inclusive from $4,050 (PVR) and $4,770 (CUN) for 2. Not competitive."
+  },
+  {
+   "seller": "westjet.com/vacations",
+   "url": "https://vacationbookings.westjet.com",
+   "result": "Not re-run tonight; earlier worker found identical inventory and prices to Sunwing (same company). WestJet Vacations inventory was captured through redtag.ca instead."
+  },
+  {
+   "seller": "vacations.aircanada.com",
+   "url": "https://vacations.aircanada.com/en/packages/search?gateway=YYZ&destination=CUN&departureDate=2027-02-15&duration=4&adults=2",
+   "result": "Guessed search URL returned 404; search form not driven. ACV inventory captured via redtag.ca (Hotel Dos Playas Faranda Feb 14, 4 days, $1,459 pp = $2,918)."
+  },
+  {
+   "seller": "airtransat.com / transat.com",
+   "url": "https://www.transat.com/en-CA/Results?search=package&origin=YYZ&dest=City-26&date=2027-02-15&duration=4",
+   "result": "Worked (form submitted from the Cancun destination page). 97 packages Feb 15, 4 days; cheapest all inclusive BlueBay $3,138 for 2."
+  },
+  {
+   "seller": "itravel2000.com",
+   "url": "https://www.itravel2000.com/",
+   "result": "Homepage loaded; the secure-res search URL pattern redirected to the homepage. Not searched (same Red Label engine family as redtag.ca)."
+  },
+  {
+   "seller": "visitax.gob.mx",
+   "url": "https://www.visitax.gob.mx/",
+   "result": "Returned 404/blank through web_fetch; amount not verified."
+  },
+  {
+   "seller": "Booking.com",
+   "url": "https://www.booking.com/searchresults.en-gb.html?ss=Puerto%20Plata&checkin=2027-02-14&checkout=2027-02-18&group_adults=2&no_rooms=1&group_children=0&selected_currency=CAD&nflt=mealplan%3D4&order=price",
+   "result": "Puerto Plata: 6 all-inclusive rates with prices"
+  },
+  {
+   "seller": "Booking.com",
+   "url": "https://www.booking.com/searchresults.en-gb.html?ss=Cancun&checkin=2027-02-14&checkout=2027-02-18&group_adults=2&no_rooms=1&group_children=0&selected_currency=CAD&nflt=mealplan%3D4&order=price",
+   "result": "Cancun: 5 all-inclusive rates with prices"
+  },
+  {
+   "seller": "Booking.com",
+   "url": "https://www.booking.com/searchresults.en-gb.html?ss=Riviera%20Maya&checkin=2027-02-14&checkout=2027-02-18&group_adults=2&no_rooms=1&group_children=0&selected_currency=CAD&nflt=mealplan%3D4&order=price",
+   "result": "Riviera Maya: 6 rates (cheapest is on Cozumel)"
+  },
+  {
+   "seller": "Booking.com",
+   "url": "https://www.booking.com/searchresults.en-gb.html?ss=Punta%20Cana&checkin=2027-02-14&checkout=2027-02-18&group_adults=2&no_rooms=1&group_children=0&selected_currency=CAD&nflt=mealplan%3D4&order=price",
+   "result": "Punta Cana: 6 rates, all CA$1,543+"
+  },
+  {
+   "seller": "Booking.com",
+   "url": "https://www.booking.com/searchresults.en-gb.html?ss=Montego%20Bay&checkin=2027-02-14&checkout=2027-02-18&group_adults=2&no_rooms=1&group_children=0&selected_currency=CAD&nflt=mealplan%3D4&order=price",
+   "result": "Montego Bay: 5 rates, cheapest CA$1,501"
+  },
+  {
+   "seller": "Google Flights",
+   "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20from%20YYZ%20to%20CUN%20on%202027-02-14%202%20adults&hl=en&curr=CAD&gl=ca",
+   "result": "8 one-way legs priced (CUN, PUJ, MBJ, POP)"
+  },
+  {
+   "seller": "carnival.com",
+   "url": "https://www.carnival.com/drink-packages/cheers-package/cheers-SUM",
+   "result": "CHEERS! price and 20% service charge verified"
+  },
+  {
+   "seller": "royalcaribbean.com",
+   "url": "https://www.royalcaribbean.com/faq/questions/what-is-the-deluxe-beverage-package",
+   "result": "page loads, no price shown; cost FAQ URL 404"
+  },
+  {
+   "seller": "msccruisesusa.com / msccruises.ca",
+   "url": "https://www.msccruisesusa.com/plan-your-cruise/drink-packages",
+   "result": "redirect loop / 404 / timeout"
+  },
+  {
+   "seller": "msccruises.co.uk",
+   "url": "https://www.msccruises.co.uk/onboard/dining/drinks-packages",
+   "result": "loads; Easy/Easy Plus not listed, no prices"
+  },
+  {
+   "seller": "Expedia.ca / hotel direct",
+   "url": null,
+   "result": "not checked (time budget)"
+  }
+ ],
+ "cruiseDrinks": [
+  {
+   "line": "Carnival",
+   "package": "CHEERS!",
+   "pricePerPersonPerDayUSD": 59.99,
+   "gratuityPct": 20,
+   "cadFor2For4Nights": 819.8,
+   "cadFor2For5Nights": 1024.75,
+   "url": "https://www.carnival.com/drink-packages/cheers-package/cheers-SUM",
+   "checkedAt": "2026-12-06T01:54:40-05:00",
+   "note": "Live page shows 'Starting at $59.99 / Person per Day' (pre-cruise, dynamic by sailing) and 'a 20% service charge will be added to all drink package purchases'. CAD figures = (59.99 x 1.20) x 2 adults x nights x 1.4235. Up to 15 alcoholic drinks per day, drinks up to USD 20 menu price; all adults in the cabin must buy it."
+  },
+  {
+   "line": "Royal Caribbean",
+   "package": "Deluxe Beverage Package",
+   "pricePerPersonPerDayUSD": null,
+   "gratuityPct": null,
+   "cadFor2For4Nights": null,
+   "cadFor2For5Nights": null,
+   "url": "https://www.royalcaribbean.com/faq/questions/what-is-the-deluxe-beverage-package",
+   "checkedAt": "2026-12-06T01:53:00-05:00",
+   "note": "not verified. The live royalcaribbean.com FAQ loaded today describes the package (drinks up to USD 14, 40% off bottled wine up to USD 100) but shows no price; pricing lives in the login-only Cruise Planner per sailing. The /faq/questions/deluxe-beverage-package-cost and /booked/beverage-packages URLs returned 404 / timed out. Third-party guides (not cruise-line pages, not verified) cite roughly USD 56 to 120 per person per day plus 18% gratuity."
+  },
+  {
+   "line": "MSC Cruises",
+   "package": "Easy / Easy Plus",
+   "pricePerPersonPerDayUSD": null,
+   "gratuityPct": null,
+   "cadFor2For4Nights": null,
+   "cadFor2For5Nights": null,
+   "url": "https://www.msccruises.co.uk/onboard/dining/drinks-packages",
+   "checkedAt": "2026-12-06T01:55:15-05:00",
+   "note": "not verified. msccruisesusa.com and msccruises.ca drink-package URLs 404'd or timed out; the live msccruises.co.uk drinks page lists only Premium Extra, Alcohol-Free and Minors packages (no Easy or Easy Plus, no prices shown). Easy / Easy Plus appear withdrawn for new bookings; a search summary says they were phased out Dec 18, 2024 (not verified on an MSC page)."
+  }
+ ]
 }

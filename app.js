@@ -100,6 +100,7 @@ async function init() {
     $('#budget-rule').textContent = `${money(b.stayCAD)} stay + ${money(b.flightsCAD)} flights per couple`;
     $('#travel-window').textContent = `${date(data.meta.window.start)} to ${date(data.meta.window.end)} · ${data.meta.travellers}`;
     $('#research-window').textContent = 'Research: ' + data.meta.researchWindow;
+    $('#summary-line').textContent = data.meta.summary || '';
     const pick = options.find(o => o.id === data.picks.topPick?.id) || options[0];
     if (pick) $('#hero-pick').innerHTML = `<img src="${esc(safeUrl(pick.images?.[0]?.url))}" alt="${esc(pick.images?.[0]?.caption || pick.name)}" width="1000" height="1000" fetchpriority="high"><div class="hero-pick-info"><p>OUR TOP PICK · ${esc(pick.destination)}</p><h2>${esc(pick.name)}</h2>${inclLine(pick)}<p>${esc(data.picks.topPick?.rationale || pick.pros?.[0])}</p><span class="price">${displayPrice(pick)}</span> <span class="small">${unpriced(pick) ? 'stay only, flights not priced' : 'for two'}</span><a href="#${esc(pick.id)}">Take a closer look ↗</a><p class="small">${esc(pick.images?.[0]?.credit)}</p></div>`;
     for (const [id, field] of [['region','region'],['destination','country']]) $('#' + id).insertAdjacentHTML('beforeend', [...new Set(options.map(o => o[field]))].sort().map(r => `<option value="${esc(r)}">${esc(r)}</option>`).join(''));
