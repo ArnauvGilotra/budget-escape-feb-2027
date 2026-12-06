@@ -1,0 +1,5 @@
+.DS_Store
+.taste-skill/
+*.tmp
+img/*.download*
+img/*.processing.jpg

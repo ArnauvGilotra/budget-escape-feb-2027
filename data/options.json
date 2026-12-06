@@ -1,0 +1,557 @@
+{
+  "meta": {
+    "title": "Budget Escape, Feb 13 to 20, 2027",
+    "sample": true,
+    "researchedAt": "2026-12-06T15:00:00Z",
+    "budgets": {
+      "stayCAD": 1500,
+      "flightsCAD": 600,
+      "comboCAD": 2100
+    },
+    "fx": {
+      "usdToCad": 1.37,
+      "source": "https://www.bankofcanada.ca/rates/exchange/"
+    },
+    "window": {
+      "start": "2027-02-13",
+      "end": "2027-02-20"
+    },
+    "previousGuideUrl": "https://arnauvgilotra.github.io/mexico-feb-2027/"
+  },
+  "picks": {
+    "topPick": {
+      "id": "bahamas-sample",
+      "rationale": "Sample pick: a shorter sailing leaves room in both budgets. Confirm port fees and gratuities."
+    },
+    "bestCruise": {
+      "id": "bahamas-sample",
+      "rationale": "Sample cruise choice: the lowest illustrative total, with a short flight to Miami."
+    },
+    "bestPackage": {
+      "id": "cuba-sample",
+      "rationale": "Sample package choice: seven nights and flights just below the combined ceiling."
+    }
+  },
+  "options": [
+    {
+      "id": "bahamas-sample",
+      "type": "cruise",
+      "name": "Bahamas short sailing",
+      "operator": "Sample cruise line",
+      "destination": "Nassau",
+      "country": "Bahamas",
+      "region": "Caribbean",
+      "startDate": "2027-02-13",
+      "endDate": "2027-02-17",
+      "nights": 4,
+      "gatewayAirport": "MIA",
+      "stay": {
+        "priceCAD": 1080,
+        "priceOriginal": 1080,
+        "currency": "CAD",
+        "fxRate": 1,
+        "roomType": "Sample interior cabin for two",
+        "includes": [
+          "Accommodation for two",
+          "Illustrative tax allowance"
+        ],
+        "hiddenCosts": [
+          {
+            "label": "Illustrative mandatory fee allowance",
+            "amountCAD": 100,
+            "mandatory": true,
+            "includedInPriceCAD": false
+          },
+          {
+            "label": "Optional luggage allowance",
+            "amountCAD": 80,
+            "mandatory": false,
+            "includedInPriceCAD": false
+          }
+        ],
+        "priceCADAllIn": 1180,
+        "source": "Sample source, not a quote",
+        "url": "https://www.expedia.ca/",
+        "checkedAt": "2026-12-06T15:00:00Z"
+      },
+      "flightsIncluded": false,
+      "flights": {
+        "from": "YYZ",
+        "to": "MIA",
+        "outDate": "2027-02-13",
+        "backDate": "2027-02-17",
+        "priceCADFor2": 520,
+        "airlines": "Sample nonstop fare",
+        "nonstop": true,
+        "fareNote": "Illustrative round-trip price for two. Checked baggage and seat selection extra.",
+        "url": "https://www.google.com/travel/flights?curr=CAD",
+        "checkedAt": "2026-12-06T15:00:00Z",
+        "driveNote": null
+      },
+      "totalCAD": 1700,
+      "budget": {
+        "stayOverCAD": -320,
+        "flightsOverCAD": -80,
+        "totalOverCAD": -400,
+        "underBoth": true
+      },
+      "images": [
+        {
+          "url": "img/placeholder-1.svg",
+          "caption": "Coastal scene, original sample illustration, not a property photo",
+          "credit": "Budget Escape original placeholder illustration",
+          "verified": false
+        },
+        {
+          "url": "img/placeholder-2.svg",
+          "caption": "Pool and palms, sample illustration, not a property photo",
+          "credit": "Budget Escape original placeholder illustration",
+          "verified": false
+        },
+        {
+          "url": "img/placeholder-3.svg",
+          "caption": "Ocean at sunset, sample illustration, not a property photo",
+          "credit": "Budget Escape original placeholder illustration",
+          "verified": false
+        }
+      ],
+      "ratings": [
+        {
+          "source": "Sample guest rating",
+          "score": 4.1,
+          "scale": 5,
+          "count": 820,
+          "url": "https://www.tripadvisor.ca/"
+        },
+        {
+          "source": "Sample booking rating",
+          "score": 8.2,
+          "scale": 10,
+          "count": 430,
+          "url": "https://www.booking.com/"
+        }
+      ],
+      "pros": [
+        "Sample option illustrates a plausible winter escape",
+        "Clear trip total for two travellers"
+      ],
+      "cons": [
+        "Sample data only, not a live fare",
+        "Baggage, transfers and meals may add to the total"
+      ],
+      "notes": [
+        "All dates, prices and review scores in this option are fixtures for testing the design.",
+        "Do not use this sample to make a booking."
+      ],
+      "bookingUrl": "https://www.expedia.ca/",
+      "notVerified": [
+        "Live availability, named property, fare terms and ratings are not verified."
+      ]
+    },
+    {
+      "id": "cuba-sample",
+      "type": "package",
+      "name": "Varadero beach package",
+      "operator": "Sample tour operator",
+      "destination": "Varadero",
+      "country": "Cuba",
+      "region": "Caribbean",
+      "startDate": "2027-02-13",
+      "endDate": "2027-02-20",
+      "nights": 7,
+      "gatewayAirport": "VRA",
+      "stay": {
+        "priceCAD": 1950,
+        "priceOriginal": 1950,
+        "currency": "CAD",
+        "fxRate": 1,
+        "roomType": "Sample double-occupancy room",
+        "includes": [
+          "Accommodation for two",
+          "Illustrative tax allowance",
+          "Round-trip flights"
+        ],
+        "hiddenCosts": [
+          {
+            "label": "Illustrative mandatory fee allowance",
+            "amountCAD": 100,
+            "mandatory": true,
+            "includedInPriceCAD": false
+          },
+          {
+            "label": "Optional luggage allowance",
+            "amountCAD": 80,
+            "mandatory": false,
+            "includedInPriceCAD": false
+          }
+        ],
+        "priceCADAllIn": 2050,
+        "source": "Sample source, not a quote",
+        "url": "https://www.expedia.ca/",
+        "checkedAt": "2026-12-06T15:00:00Z"
+      },
+      "flightsIncluded": true,
+      "flights": null,
+      "totalCAD": 2050,
+      "budget": {
+        "stayOverCAD": 550,
+        "flightsOverCAD": -600,
+        "totalOverCAD": -50,
+        "underBoth": true
+      },
+      "images": [
+        {
+          "url": "img/placeholder-1.svg",
+          "caption": "Coastal scene, original sample illustration, not a property photo",
+          "credit": "Budget Escape original placeholder illustration",
+          "verified": false
+        },
+        {
+          "url": "img/placeholder-2.svg",
+          "caption": "Pool and palms, sample illustration, not a property photo",
+          "credit": "Budget Escape original placeholder illustration",
+          "verified": false
+        },
+        {
+          "url": "img/placeholder-3.svg",
+          "caption": "Ocean at sunset, sample illustration, not a property photo",
+          "credit": "Budget Escape original placeholder illustration",
+          "verified": false
+        }
+      ],
+      "ratings": [
+        {
+          "source": "Sample guest rating",
+          "score": 4.1,
+          "scale": 5,
+          "count": 820,
+          "url": "https://www.tripadvisor.ca/"
+        },
+        {
+          "source": "Sample booking rating",
+          "score": 8.2,
+          "scale": 10,
+          "count": 430,
+          "url": "https://www.booking.com/"
+        }
+      ],
+      "pros": [
+        "Sample option illustrates a plausible winter escape",
+        "Clear trip total for two travellers"
+      ],
+      "cons": [
+        "Sample data only, not a live fare",
+        "Baggage, transfers and meals may add to the total"
+      ],
+      "notes": [
+        "All dates, prices and review scores in this option are fixtures for testing the design.",
+        "Do not use this sample to make a booking."
+      ],
+      "bookingUrl": "https://www.expedia.ca/",
+      "notVerified": [
+        "Live availability, named property, fare terms and ratings are not verified."
+      ]
+    },
+    {
+      "id": "florida-sample",
+      "type": "hotel",
+      "name": "Miami coast base",
+      "operator": "Sample independent hotel",
+      "destination": "Miami",
+      "country": "USA",
+      "region": "USA",
+      "startDate": "2027-02-13",
+      "endDate": "2027-02-18",
+      "nights": 5,
+      "gatewayAirport": "MIA",
+      "stay": {
+        "priceCAD": 1440,
+        "priceOriginal": 1440,
+        "currency": "CAD",
+        "fxRate": 1,
+        "roomType": "Sample double-occupancy room",
+        "includes": [
+          "Accommodation for two",
+          "Illustrative tax allowance"
+        ],
+        "hiddenCosts": [
+          {
+            "label": "Illustrative mandatory fee allowance",
+            "amountCAD": 100,
+            "mandatory": true,
+            "includedInPriceCAD": false
+          },
+          {
+            "label": "Optional luggage allowance",
+            "amountCAD": 80,
+            "mandatory": false,
+            "includedInPriceCAD": false
+          }
+        ],
+        "priceCADAllIn": 1540,
+        "source": "Sample source, not a quote",
+        "url": "https://www.expedia.ca/",
+        "checkedAt": "2026-12-06T15:00:00Z"
+      },
+      "flightsIncluded": false,
+      "flights": {
+        "from": "YYZ",
+        "to": "MIA",
+        "outDate": "2027-02-13",
+        "backDate": "2027-02-18",
+        "priceCADFor2": 570,
+        "airlines": "Sample nonstop fare",
+        "nonstop": true,
+        "fareNote": "Illustrative round-trip price for two. Checked baggage and seat selection extra.",
+        "url": "https://www.google.com/travel/flights?curr=CAD",
+        "checkedAt": "2026-12-06T15:00:00Z",
+        "driveNote": null
+      },
+      "totalCAD": 2110,
+      "budget": {
+        "stayOverCAD": 40,
+        "flightsOverCAD": -30,
+        "totalOverCAD": 10,
+        "underBoth": false
+      },
+      "images": [
+        {
+          "url": "img/placeholder-1.svg",
+          "caption": "Coastal scene, original sample illustration, not a property photo",
+          "credit": "Budget Escape original placeholder illustration",
+          "verified": false
+        },
+        {
+          "url": "img/placeholder-2.svg",
+          "caption": "Pool and palms, sample illustration, not a property photo",
+          "credit": "Budget Escape original placeholder illustration",
+          "verified": false
+        },
+        {
+          "url": "img/placeholder-3.svg",
+          "caption": "Ocean at sunset, sample illustration, not a property photo",
+          "credit": "Budget Escape original placeholder illustration",
+          "verified": false
+        }
+      ],
+      "ratings": [
+        {
+          "source": "Sample guest rating",
+          "score": 4.1,
+          "scale": 5,
+          "count": 820,
+          "url": "https://www.tripadvisor.ca/"
+        },
+        {
+          "source": "Sample booking rating",
+          "score": 8.2,
+          "scale": 10,
+          "count": 430,
+          "url": "https://www.booking.com/"
+        }
+      ],
+      "pros": [
+        "Sample option illustrates a plausible winter escape",
+        "Clear trip total for two travellers"
+      ],
+      "cons": [
+        "Sample data only, not a live fare",
+        "Baggage, transfers and meals may add to the total"
+      ],
+      "notes": [
+        "All dates, prices and review scores in this option are fixtures for testing the design.",
+        "Do not use this sample to make a booking."
+      ],
+      "bookingUrl": "https://www.expedia.ca/",
+      "notVerified": [
+        "Live availability, named property, fare terms and ratings are not verified."
+      ]
+    },
+    {
+      "id": "mexico-sample",
+      "type": "hotel",
+      "name": "A small Cancun hideaway",
+      "operator": "Sample independent hotel",
+      "destination": "Cancun",
+      "country": "Mexico",
+      "region": "Mexico",
+      "startDate": "2027-02-13",
+      "endDate": "2027-02-18",
+      "nights": 5,
+      "gatewayAirport": "CUN",
+      "stay": {
+        "priceCAD": 1540,
+        "priceOriginal": 1540,
+        "currency": "CAD",
+        "fxRate": 1,
+        "roomType": "Sample double-occupancy room",
+        "includes": [
+          "Accommodation for two",
+          "Illustrative tax allowance"
+        ],
+        "hiddenCosts": [
+          {
+            "label": "Illustrative mandatory fee allowance",
+            "amountCAD": 100,
+            "mandatory": true,
+            "includedInPriceCAD": false
+          },
+          {
+            "label": "Optional luggage allowance",
+            "amountCAD": 80,
+            "mandatory": false,
+            "includedInPriceCAD": false
+          }
+        ],
+        "priceCADAllIn": 1640,
+        "source": "Sample source, not a quote",
+        "url": "https://www.expedia.ca/",
+        "checkedAt": "2026-12-06T15:00:00Z"
+      },
+      "flightsIncluded": false,
+      "flights": {
+        "from": "YYZ",
+        "to": "CUN",
+        "outDate": "2027-02-13",
+        "backDate": "2027-02-18",
+        "priceCADFor2": 720,
+        "airlines": "Sample nonstop fare",
+        "nonstop": true,
+        "fareNote": "Illustrative round-trip price for two. Checked baggage and seat selection extra.",
+        "url": "https://www.google.com/travel/flights?curr=CAD",
+        "checkedAt": "2026-12-06T15:00:00Z",
+        "driveNote": null
+      },
+      "totalCAD": 2360,
+      "budget": {
+        "stayOverCAD": 140,
+        "flightsOverCAD": 120,
+        "totalOverCAD": 260,
+        "underBoth": false
+      },
+      "images": [
+        {
+          "url": "img/placeholder-1.svg",
+          "caption": "Coastal scene, original sample illustration, not a property photo",
+          "credit": "Budget Escape original placeholder illustration",
+          "verified": false
+        },
+        {
+          "url": "img/placeholder-2.svg",
+          "caption": "Pool and palms, sample illustration, not a property photo",
+          "credit": "Budget Escape original placeholder illustration",
+          "verified": false
+        },
+        {
+          "url": "img/placeholder-3.svg",
+          "caption": "Ocean at sunset, sample illustration, not a property photo",
+          "credit": "Budget Escape original placeholder illustration",
+          "verified": false
+        }
+      ],
+      "ratings": [
+        {
+          "source": "Sample guest rating",
+          "score": 4.1,
+          "scale": 5,
+          "count": 820,
+          "url": "https://www.tripadvisor.ca/"
+        },
+        {
+          "source": "Sample booking rating",
+          "score": 8.2,
+          "scale": 10,
+          "count": 430,
+          "url": "https://www.booking.com/"
+        }
+      ],
+      "pros": [
+        "Sample option illustrates a plausible winter escape",
+        "Clear trip total for two travellers"
+      ],
+      "cons": [
+        "Sample data only, not a live fare",
+        "Baggage, transfers and meals may add to the total"
+      ],
+      "notes": [
+        "All dates, prices and review scores in this option are fixtures for testing the design.",
+        "Do not use this sample to make a booking."
+      ],
+      "bookingUrl": "https://www.expedia.ca/",
+      "notVerified": [
+        "Live availability, named property, fare terms and ratings are not verified."
+      ]
+    }
+  ],
+  "flightLegs": [
+    {
+      "from": "YYZ",
+      "to": "MIA",
+      "outDate": "2027-02-13",
+      "backDate": "2027-02-17",
+      "priceCADFor2": 520,
+      "airlines": "Sample nonstop fare",
+      "nonstop": true,
+      "fareNote": "Illustrative round-trip price for two. Checked baggage and seat selection extra.",
+      "url": "https://www.google.com/travel/flights?curr=CAD",
+      "checkedAt": "2026-12-06T15:00:00Z"
+    },
+    {
+      "from": "YYZ",
+      "to": "MIA",
+      "outDate": "2027-02-13",
+      "backDate": "2027-02-18",
+      "priceCADFor2": 570,
+      "airlines": "Sample nonstop fare",
+      "nonstop": true,
+      "fareNote": "Illustrative round-trip price for two. Checked baggage and seat selection extra.",
+      "url": "https://www.google.com/travel/flights?curr=CAD",
+      "checkedAt": "2026-12-06T15:00:00Z"
+    },
+    {
+      "from": "YYZ",
+      "to": "CUN",
+      "outDate": "2027-02-13",
+      "backDate": "2027-02-18",
+      "priceCADFor2": 720,
+      "airlines": "Sample nonstop fare",
+      "nonstop": true,
+      "fareNote": "Illustrative round-trip price for two. Checked baggage and seat selection extra.",
+      "url": "https://www.google.com/travel/flights?curr=CAD",
+      "checkedAt": "2026-12-06T15:00:00Z"
+    }
+  ],
+  "hiddenCostsGlossary": [
+    {
+      "label": "Cruise gratuities",
+      "text": "Daily service charges can be added per person. Check whether they are in the quoted total."
+    },
+    {
+      "label": "Baggage and seat selection",
+      "text": "Basic fares may exclude checked luggage, carry-on bags or choosing seats together."
+    },
+    {
+      "label": "Transfers and pre-cruise hotels",
+      "text": "Airport transfers and arriving a night before sailing can change the real trip total."
+    },
+    {
+      "label": "Resort fees, local taxes and meals",
+      "text": "Check which taxes are payable locally and whether meals are included in the selected room rate."
+    }
+  ],
+  "notVerified": [
+    "This entire dataset is an illustrative sample, not booking research.",
+    "Availability, fares, property identities and review scores need replacement.",
+    "Placeholder images are illustrations, not photographs of the options."
+  ],
+  "sources": [
+    {
+      "label": "Sample flight source: Google Flights",
+      "url": "https://www.google.com/travel/flights?curr=CAD"
+    },
+    {
+      "label": "Sample stay source: Expedia",
+      "url": "https://www.expedia.ca/"
+    }
+  ]
+}
