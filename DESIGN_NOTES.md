@@ -23,9 +23,9 @@ Hero: one top pick with its total. Shortlist: costs reconciled against budgets. 
 
 ## Design process
 
-Applied the design-taste-frontend skill for visual direction, Tagore for plain-language copy, browser-automation for live QA and GitHub for deployment. Dealt direction: page-is-the-object. Kept the requested navy and yellow identity. Adapted the ticket composition to the explicit requirement for a ranked interactive research guide. User requirements for rank numbers, detailed comparisons and placeholder imagery take priority over decorative blueprint rules. No visual motion is necessary to understand the data; reduced-motion preference is supported.
+Applied the design-taste-frontend skill for visual direction, Tagore for plain-language copy, browser-automation for live QA and GitHub for deployment. Dealt direction: page-is-the-object. Kept the requested navy and yellow identity. Adapted the ticket composition to the explicit requirement for a ranked interactive research guide. User requirements for rank numbers, detailed comparisons and researched imagery take priority over decorative blueprint rules. No visual motion is necessary to understand the data; reduced-motion preference is supported.
 
-The four sample options are explicitly marked as samples in metadata and on the page. Original flat coastal illustrations are placeholders and carry visible credits. No stock picture is presented as a real property. Replace every sample option before treating the site as research.
+The guide now uses 37 researched options with downloaded property and ship photographs, four editorial picks and 59 flight quotes. The top pick supplies the hero and social preview. Research gaps remain collapsed but accessible. Limited coverage is explicit rather than filled with invented evidence.
 
 ## Budget semantics and accessibility
 
@@ -35,8 +35,12 @@ Native dialog focus handling, Escape dismissal, keyboard gallery navigation, vis
 
 ## Copy self-audit
 
-Specific budgets and dates carry the pitch. No invented urgency, claims of verified sample offers, inflated travel promises or decorative jargon. The text states what is included, what is unknown and what to check. Tagore editorial score: 65/80. Biggest limitation: illustrative data, explicitly labelled throughout.
+Specific budgets and dates carry the pitch. No invented urgency, unsupported verification claims, inflated travel promises or decorative jargon. The text states what is included, what is unknown and what to check. Tagore editorial score: 65/80. Biggest limitation: fares can change, and unresolved checks remain visible.
 
 ## Live QA
 
 Verified live at exact viewport widths 390 and 1440 using an isolated context connected to the managed Chrome browser. Fixed intrinsic image heights overriding the intended mobile aspect ratio and increased mobile hero image space. Filters, budget-only selection, sort order, four-way comparison, gallery buttons and keyboard navigation passed. No horizontal page overflow or browser errors. Full-page captures and a rerunnable browser QA script are in ../site-qa/.
+
+## Final real-data pass
+
+Unpriced flights are never treated as zero. Those cruises sort last and show stay-only pricing and meters. Flight-date mismatches get an amber badge, with itinerary notes in the details. Packages keep a single combined meter. Independent region and country filters, four picks, origin-filtered flight groups and collapsed research gaps support the expanded dataset. The hero reserves visible photo space above its longer researched rationale.
