@@ -25,7 +25,7 @@ Hero: one top pick with its total. Shortlist: costs reconciled against budgets. 
 
 Applied the design-taste-frontend skill for visual direction, Tagore for plain-language copy, browser-automation for live QA and GitHub for deployment. Dealt direction: page-is-the-object. Kept the requested navy and yellow identity. Adapted the ticket composition to the explicit requirement for a ranked interactive research guide. User requirements for rank numbers, detailed comparisons and researched imagery take priority over decorative blueprint rules. No visual motion is necessary to understand the data; reduced-motion preference is supported.
 
-The guide now uses 37 researched options with downloaded property and ship photographs, four editorial picks and 59 flight quotes. The top pick supplies the hero and social preview. Research gaps remain collapsed but accessible. Limited coverage is explicit rather than filled with invented evidence.
+The guide now uses 64 researched options (round 2 added all-inclusive packages, an inclusions line on every card, and an all-inclusive toggle that hides room-only hotels by default) with downloaded property and ship photographs, four editorial picks and 59 flight quotes. The top pick supplies the hero and social preview. Research gaps remain collapsed but accessible. Limited coverage is explicit rather than filled with invented evidence.
 
 ## Budget semantics and accessibility
 
